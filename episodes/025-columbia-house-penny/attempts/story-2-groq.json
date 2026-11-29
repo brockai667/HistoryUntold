@@ -1,15 +1,15 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "spoken words total 175, need 85-150 (aim for 115-135; pauses add about 15%)"
+  "beat 4 PriceList: name \"CD\" is not one of the case names"
  ],
  "plan": {
   "paradox": "A penny gets you a whole music library. And you never see the bill.",
-  "odd_fact": "Members had to buy a minimum number of albums at regular club prices. Sounds generous.",
+  "odd_fact": "A single cent unlocks months of hidden charges. Sounds generous.",
   "twist": "But it does a job: a negative-option trap.",
-  "cause": "The auto-ship clause forces a purchase once the deadline passes, turning the penny into a hidden charge.",
-  "everyday": "Bakery  -  free loaf for $0.99, then mandatory pastry purchase; Gym  -  $1 trial, then monthly plan unless cancelled; Both push the forced-purchase option as the smart choice because the free item disappears.",
-  "rule": "Watch the fine print for hidden obligations. Follow for more."
+  "cause": "The mandatory album purchase forces you to stay subscribed, generating billions of revenue until the 2015 bankruptcy.",
+  "everyday": "Gyms give a free trial month, then auto-renew a $30 membership; coffee shops sell a $1 coupon, then add a $20 weekly plan you must take; the cheap entry seems harmless, yet the hidden commitment makes the larger option feel smarter.",
+  "rule": "If a tiny fee unlocks ongoing costs, treat it as a trap. Follow for more."
  },
  "beats": [
   {
@@ -18,19 +18,19 @@
   },
   {
    "scene": "PriceList",
-   "say": "Choose eight CDs for a penny - the bait."
+   "say": "Sign up, get eight CDs for a penny."
   },
   {
    "scene": "PriceList",
-   "say": "Pick a regular club plan - pay normal price per album."
+   "say": "Then you must buy a set number of albums later."
   },
   {
    "scene": "PriceList",
-   "say": "Select the auto-ship option - you'll get the next pick unless you opt out."
+   "say": "If you ignore the deadline, the next CD ships automatically."
   },
   {
    "scene": "PriceList",
-   "say": "Members had to buy a minimum number of albums at regular club prices. Sounds generous."
+   "say": "A single cent unlocks months of hidden charges. Sounds generous."
   },
   {
    "scene": "PriceList",
@@ -38,31 +38,31 @@
   },
   {
    "scene": "Statement",
-   "say": "The auto-ship clause forces a purchase once the deadline passes, turning the penny into a hidden charge."
+   "say": "The mandatory album purchase forces you to stay subscribed."
   },
   {
    "scene": "Anchor",
-   "say": "Revenue hit $1.4 billion in 1996, proving the model worked at scale."
+   "say": "Columbia House peaked at $1.4 billion in 1996, then fell to $17 million by 2014."
   },
   {
    "scene": "Views",
-   "say": "By 2014 revenue fell to $17 million, and the parent filed for bankruptcy in August 2015."
+   "say": "Those recurring buys kept revenue flowing until the 2015 bankruptcy."
   },
   {
    "scene": "Compare",
-   "say": "You see it everywhere: a bakery offers a free loaf for $0.99, then adds a mandatory pastry purchase."
+   "say": "Gyms give a free trial month, then auto-renew a $30 membership."
   },
   {
    "scene": "Compare",
-   "say": "A gym sells a $1 trial membership, then enrolls you in a monthly plan unless you cancel."
+   "say": "Coffee shops sell a $1 coupon, then add a $20 weekly plan you must take."
   },
   {
    "scene": "Compare",
-   "say": "The forced-purchase option now looks like the smart choice because the free item disappears."
+   "say": "The cheap entry seems harmless, yet the hidden commitment makes the larger option feel smarter."
   },
   {
    "scene": "Outro",
-   "say": "Watch the fine print for hidden obligations. Follow for more."
+   "say": "If a tiny fee unlocks ongoing costs, treat it as a trap. Follow for more."
   }
  ]
 }

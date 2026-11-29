@@ -1,0 +1,295 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "errors": [
+  "beat 7 Statement: kicker too long (63 > 28)",
+  "beat 10 Compare: number 0.50 in say is not in the case facts",
+  "beat 5 PriceList: card 3 title changed from \"Razor + sub\" to \"Year 1 sales\" - cards must stay in place",
+  "red/stamp is used on 3 different cards (max 2, bait only): \"Razor only\", \"Year 1 sales\", \"$3 mug\""
+ ],
+ "plan": {
+  "paradox": "A $5 razor promises forever smooth skin. And it needs endless refills.",
+  "odd_fact": "First-year sales were tiny  -  hardly any razors left shelves. Odd.",
+  "twist": "It locks you into blade buying",
+  "cause": "The bundle that includes blades forces repeat purchases, driving razor sales up once the lock is clear",
+  "everyday": "Coffee shop offers a $3 mug with a separate $0.50 lid, a $4 mug with a free lid, and a $5 premium mug; the $4 mug wins because the lid cost disappears",
+  "rule": "Watch for a cheap front that hides a recurring cost. Follow for more."
+ },
+ "id": "gillette-blades",
+ "case": "RAZOR BLADE",
+ "title": "A $5 Razor That Keeps You Buying",
+ "caption": "The cheap front hides endless blade costs. Follow for more insights.",
+ "source": "Gillette company history (Encyclopedia.com)",
+ "beats": [
+  {
+   "say": "A $5 razor promises forever smooth skin. And it needs endless refills.",
+   "scene": "Hero",
+   "props": {
+    "art": "scissors",
+    "tag": "PARADOX",
+    "title": "Blade Habit",
+    "sub": ""
+   }
+  },
+  {
+   "say": "Option A: the razor alone, no blades.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor only",
+      "sub": "",
+      "price": "$5",
+      "priceRed": true,
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Option B: razor plus a handful of blades, enough for a few shaves.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor only",
+      "sub": "",
+      "price": "$5",
+      "priceRed": true,
+      "art": "scissors"
+     },
+     {
+      "title": "Razor + blades",
+      "sub": "few shaves",
+      "price": "$5",
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Option C: razor plus a subscription of blades, you never run out.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Razor only",
+      "sub": "",
+      "price": "$5",
+      "priceRed": true,
+      "art": "scissors"
+     },
+     {
+      "title": "Razor + blades",
+      "sub": "few shaves",
+      "price": "$5",
+      "art": "scissors"
+     },
+     {
+      "title": "Razor + sub",
+      "sub": "endless blades",
+      "price": "$5",
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "First-year sales were tiny - hardly any razors left shelves. Odd.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Razor only",
+      "sub": "",
+      "price": "$5",
+      "priceRed": true,
+      "art": "scissors"
+     },
+     {
+      "title": "Razor + blades",
+      "sub": "few shaves",
+      "price": "$5",
+      "art": "scissors"
+     },
+     {
+      "title": "Year 1 sales",
+      "sub": "51 razors, 168 blades",
+      "price": "",
+      "art": "scissors",
+      "stamp": "LOCK"
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "But it does a job: lock you into blade buying.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Razor only",
+      "sub": "",
+      "price": "$5",
+      "priceRed": true,
+      "art": "scissors"
+     },
+     {
+      "title": "Razor + blades",
+      "sub": "few shaves",
+      "price": "$5",
+      "art": "scissors"
+     },
+     {
+      "title": "Year 1 sales",
+      "sub": "51 razors, 168 blades",
+      "price": "",
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The bundle that includes blades forces you to keep buying them.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE BUNDLE THAT INCLUDES BLADES FORCES YOU TO KEEP BUYING THEM.",
+    "tags": [
+     "TRICK"
+    ]
+   }
+  },
+  {
+   "say": "Year two sales jumped to 90,884 razors once the blade lock was clear.",
+   "scene": "Anchor",
+   "props": {
+    "job": "YEAR 2 BOOST",
+    "price": "$5",
+    "at": 0.6,
+    "split": 0.8,
+    "art": "lock",
+    "anchor": {
+     "label": "Lock revealed",
+     "art": "lock"
+    }
+   }
+  },
+  {
+   "say": "Each razor sold pulls a steady stream of blade purchases.",
+   "scene": "Views",
+   "props": {
+    "job": "BLADE REVENUE",
+    "label": "BLADES",
+    "value": 168,
+    "from": 0,
+    "prefix": "",
+    "suffix": "",
+    "grid": 2,
+    "thumbLabel": "BLADES",
+    "art": "scissors"
+   }
+  },
+  {
+   "say": "Coffee shop offers a $3 mug with a separate $0.50 lid, a $4 mug with a free lid, and a $5 premium mug.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "$4 mug",
+      "price": "$4",
+      "art": "cup-soda"
+     },
+     {
+      "title": "$5 premium",
+      "price": "$5",
+      "art": "cup-soda"
+     }
+    ],
+    "after": [
+     {
+      "title": "$3 mug",
+      "price": "$3",
+      "art": "cup-soda",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      }
+     },
+     {
+      "title": "$4 mug",
+      "price": "$4",
+      "art": "cup-soda"
+     },
+     {
+      "title": "$5 premium",
+      "price": "$5",
+      "art": "cup-soda"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "The $4 mug feels smarter because the lid cost disappears.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "$4 mug",
+      "price": "$4",
+      "art": "cup-soda"
+     },
+     {
+      "title": "$5 premium",
+      "price": "$5",
+      "art": "cup-soda"
+     }
+    ],
+    "after": [
+     {
+      "title": "$3 mug",
+      "price": "$3",
+      "art": "cup-soda",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      }
+     },
+     {
+      "title": "$4 mug",
+      "price": "$4",
+      "art": "cup-soda",
+      "badge": {
+       "text": "SMART CHOICE",
+       "tone": "green"
+      }
+     },
+     {
+      "title": "$5 premium",
+      "price": "$5",
+      "art": "cup-soda"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "Watch for a cheap front that hides a recurring cost. Follow for more.",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

@@ -1,61 +1,69 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "11 beats, need 12-15",
-  "beat 7 Statement: name \"CD\" is not one of the case names"
+  "spoken words total 157, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "beat 6 PriceList: repeats the phrase \"albums at regular club prices\" from beat 3"
  ],
  "plan": {
-  "paradox": "A penny buys a whole music library. The bill follows later.",
-  "odd_fact": "No deadline shown. Looks like a mistake.",
-  "twist": "But it does a job: a negative-option trap",
-  "cause": "The auto-ship clause triggers; you forget the penny once the next CD arrives",
-  "everyday": "A bakery sells a $1 loaf, then adds a $0.99 auto-renew pastry. The auto-renew looks cheap, so you accept it",
-  "rule": "If a tiny upfront fee hides an automatic charge, skip it. Follow for more."
+  "paradox": "A penny gets you a whole music library. And you keep paying.",
+  "odd_fact": "Members had to buy a minimum number of albums at regular club prices. Sounds generous.",
+  "twist": "But it does a job: forces a recurring bill.",
+  "cause": "If you don't decline before the deadline, the next selection ships and you are charged, driving revenue to $1.4 billion in 1996 and falling to $17 million by 2014.",
+  "everyday": "Streaming app  -  free month then $9.99 auto-renew; Gym  -  $1 sign-up then $39 monthly; Coffee club  -  first bag $1 then $12 weekly delivery; each pushes the recurring option as the smart choice.",
+  "rule": "Check for hidden next-step charges before you say yes. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A penny buys a whole music library. The bill follows later."
+   "say": "A penny gets you a whole music library. And you keep paying."
   },
   {
    "scene": "PriceList",
-   "say": "Eight CDs for a penny, but you must keep ordering."
+   "say": "Grab eight CDs for a penny."
   },
   {
    "scene": "PriceList",
-   "say": "Buy a set number of albums at regular prices."
+   "say": "Buy the rest of your albums at regular club prices."
   },
   {
    "scene": "PriceList",
-   "say": "If you don't decline, the next selection ships automatically."
+   "say": "Select a new title each month, or it arrives automatically."
   },
   {
    "scene": "PriceList",
-   "say": "No deadline shown. Looks like a mistake."
+   "say": "Cancel anytime, if you remember."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: a negative-option trap."
+   "say": "Members had to buy a minimum number of albums at regular club prices. Sounds generous."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job: forces a recurring bill."
   },
   {
    "scene": "Statement",
-   "say": "The auto-ship clause triggers; you forget the penny once the next CD arrives."
+   "say": "If you don't decline before the deadline, the next selection ships and you are charged."
   },
   {
    "scene": "Views",
-   "say": "Revenue peaked at $1.4 billion in 1996 and fell to $17 million by 2014."
+   "say": "That automatic shipment drove revenue to $1.4 billion in 1996, then collapsed to $17 million by 2014."
   },
   {
    "scene": "Compare",
-   "say": "A bakery sells a $1 loaf, then adds a $0.99 auto-renew pastry."
+   "say": "You see it everywhere: a streaming app offers a free month, then auto-renews at $9.99."
   },
   {
    "scene": "Compare",
-   "say": "The auto-renew looks cheap, so you accept it."
+   "say": "A gym sells a $1 enrollment, then locks you into $39 monthly dues."
+  },
+  {
+   "scene": "Compare",
+   "say": "A coffee club gives the first bag for $1, then delivers a new bag each week for $12."
   },
   {
    "scene": "Outro",
-   "say": "If a tiny upfront fee hides an automatic charge, skip it. Follow for more."
+   "say": "Check for hidden next-step charges before you say yes. Follow for more."
   }
  ]
 }

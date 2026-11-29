@@ -1,61 +1,68 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "11 beats, need 12-15",
-  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means"
+  "spoken words total 182, need 85-150 (aim for 115-135; pauses add about 15%)"
  ],
  "plan": {
-  "paradox": "A penny signs you up for a music library. The bill follows later.",
-  "odd_fact": "Revenue peaked at $1.4 billion in 1996, fell to $17 million in 2014. Odd.",
-  "twist": "It does a job: a negative-option trap.",
-  "cause": "The auto-ship clause forces a purchase unless you opt out, so most members keep paying.",
-  "everyday": "Coffee club offers free mug for $1, then $15 monthly unless you cancel  -  the cheap starter hides a recurring fee.",
-  "rule": "A tiny upfront cost can hide a big bill. Follow for more."
+  "paradox": "A penny gets you a whole library. And you never see the bill.",
+  "odd_fact": "Members had to buy a minimum number of albums at regular club prices. Sounds generous.",
+  "twist": "It's a trap: automatic shipments until you say no.",
+  "cause": "The penny teaser lures sign-ups; the required minimum purchases and auto-shipments generate the bulk of revenue, shown by $1.4 billion in 1996.",
+  "everyday": "Gym  -  $1 sign-up, then $30/month membership; Streaming app  -  free month, then $12 auto-renew; Both make the cheap entry look like a steal, so the recurring charge feels like the smart choice.",
+  "rule": "A tiny upfront price can hide a bigger bill. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A penny signs you up for a music library. The bill follows later."
+   "say": "A penny gets you a whole library. And you never see the bill."
   },
   {
    "scene": "PriceList",
-   "say": "Eight CDs for a penny."
+   "say": "Choose the teaser: eight discs for a penny, no commitment shown."
   },
   {
    "scene": "PriceList",
-   "say": "Then you must buy a minimum number of albums at regular prices."
+   "say": "Or pick the regular plan: pay full price for each disc you keep."
   },
   {
    "scene": "PriceList",
-   "say": "If you miss the deadline, the next selection ships automatically."
+   "say": "Or sign up for the club: receive monthly selections you must buy or decline."
   },
   {
    "scene": "PriceList",
-   "say": "Revenue peaked at $1.4 billion in 1996, fell to $17 million in 2014. Odd."
+   "say": "Members had to buy a minimum number of albums at regular club prices. Sounds generous."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: a negative-option trap."
+   "say": "But it does a trap: automatic shipments until you say no."
   },
   {
    "scene": "Statement",
-   "say": "The auto-ship clause forces a purchase unless you opt out."
+   "say": "The penny offer is just a hook; the real revenue comes from the required minimum purchases."
   },
   {
    "scene": "Anchor",
-   "say": "Most members never opt out, so the club keeps billing."
+   "say": "In 1996 the club pulled $1.4 billion, mostly from those ongoing buys."
   },
   {
    "scene": "Views",
-   "say": "That flow kept revenue high until a 2015 bankruptcy filing."
+   "say": "When a member missed the decline deadline, the next disc shipped and was billed, inflating the bill."
   },
   {
    "scene": "Compare",
-   "say": "A coffee club gives a free mug for $1, then $15 monthly unless you cancel."
+   "say": "You see it everywhere: a gym sells a $1 sign-up fee, then forces a $30 monthly membership."
+  },
+  {
+   "scene": "Compare",
+   "say": "A streaming app offers a free month, then auto-renews at $12 unless cancelled."
+  },
+  {
+   "scene": "Compare",
+   "say": "The cheap entry feels like a steal, but the recurring charge makes the pushed option the smart choice."
   },
   {
    "scene": "Outro",
-   "say": "A tiny upfront cost can hide a big bill. Follow for more."
+   "say": "A tiny upfront price can hide a bigger bill. Follow for more."
   }
  ]
 }
