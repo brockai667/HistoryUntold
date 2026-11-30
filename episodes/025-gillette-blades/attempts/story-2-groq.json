@@ -1,71 +1,68 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
-  "beat 10 Compare: say has 25 words (need 3-20)",
-  "beat 4 PriceList: repeats the phrase \"buy the razor plus a\" from beat 3",
-  "number 5 is spoken in 3 beats (1, 10, 11) - max 2, the card already shows it"
+  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means"
  ],
  "plan": {
-  "paradox": "A $5 razor sells itself forever",
-  "odd_fact": "First year only 51 razors sold, yet 168 blades shipped. Sounds generous.",
-  "twist": "But it forces you to keep buying blades",
-  "cause": "The handle is a one-time purchase, but every new shave needs a blade, and Gillette sold 90,884 razors in year two, turning blade demand into endless revenue",
-  "everyday": "Coffee shop offers a $2 reusable cup, a $2 cup with a disposable lid, and a $5 cup with a branded sleeve; the $5 sleeve cup is pushed because the cheap cup still works, making the sleeve feel like a smart upgrade",
-  "rule": "Watch the first purchase  -  if the real cost is hidden in consumables, think twice. Follow for more."
+  "paradox": "A $5 razor promises forever smooth skin. And it never needs a refill.",
+  "odd_fact": "First year: 51 razors, 168 blades. Odd.",
+  "twist": "But it does a job  -  forces blade buying.",
+  "cause": "The razor is a one-time $5 purchase; the blades are sold repeatedly, driving massive repeat sales.",
+  "everyday": "A bakery offers a plain loaf, a loaf with a free bag, and a loaf with a bag plus a year of butter. The middle option feels cheap because the bag costs $1 elsewhere. You end up buying the butter subscription, not the loaf.",
+  "rule": "If a product bundles consumables, expect the consumable to be the real profit. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A $5 razor sells itself forever."
+   "say": "A $5 razor promises forever smooth skin. And it never needs a refill."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor handle, no blades."
+   "say": "Razor only, no blades."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor plus a few starter blades."
+   "say": "Razor plus a few blades."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor plus a huge bundle of blades."
+   "say": "Razor plus a year's worth of blades."
   },
   {
    "scene": "PriceList",
-   "say": "First year only 51 razors sold, yet 168 blades shipped. Sounds generous."
+   "say": "First year: 51 razors, 168 blades. Odd."
   },
   {
    "scene": "PriceList",
-   "say": "But it forces you to keep buying blades."
+   "say": "But it does a job - forces blade buying."
   },
   {
    "scene": "Statement",
-   "say": "The handle is a one-time purchase."
+   "say": "The handle is a one-time buy; the blades keep costing."
   },
   {
    "scene": "Anchor",
-   "say": "Every new shave needs a blade, and Gillette sold 90,884 razors in year two."
+   "say": "Year two: 90,884 razors sold, each demanding new blades."
   },
   {
    "scene": "Views",
-   "say": "That blade demand turns the cheap handle into a lifelong revenue stream."
+   "say": "More razors mean more blade customers."
   },
   {
    "scene": "Compare",
-   "say": "You see it at the coffee shop: a $2 reusable cup, a $2 cup with a disposable lid, a $5 cup with a branded sleeve."
+   "say": "A bakery sells a plain loaf, a loaf with a free bag, and a loaf with a bag plus a year of butter."
   },
   {
    "scene": "Compare",
-   "say": "The cafe pushes the $5 sleeve cup; the lid version is a decoy."
+   "say": "The middle option feels cheap because the bag costs $1 elsewhere."
   },
   {
    "scene": "Compare",
-   "say": "Because the cheap cup still works, the sleeve feels like a smart upgrade."
+   "say": "You end up buying the butter subscription, not the loaf."
   },
   {
    "scene": "Outro",
-   "say": "Watch the first purchase - if the real cost is hidden in consumables, think twice. Follow for more."
+   "say": "If a product bundles consumables, expect the consumable to be the real profit. Follow for more."
   }
  ]
 }

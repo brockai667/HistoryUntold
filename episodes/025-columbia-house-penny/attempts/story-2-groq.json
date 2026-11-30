@@ -1,68 +1,71 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "beat 4 PriceList: name \"CD\" is not one of the case names"
+  "beat 3 PriceList: name \"CD\" is not one of the case names",
+  "beat 11 Views: name \"CD\" is not one of the case names",
+  "beat 12 Compare: say has 31 words (need 3-20)",
+  "spoken words total 157, need 85-150 (aim for 115-135; pauses add about 15%)"
  ],
  "plan": {
-  "paradox": "A penny gets you a whole music library. And you never see the bill.",
-  "odd_fact": "A single cent unlocks months of hidden charges. Sounds generous.",
-  "twist": "But it does a job: a negative-option trap.",
-  "cause": "The mandatory album purchase forces you to stay subscribed, generating billions of revenue until the 2015 bankruptcy.",
-  "everyday": "Gyms give a free trial month, then auto-renew a $30 membership; coffee shops sell a $1 coupon, then add a $20 weekly plan you must take; the cheap entry seems harmless, yet the hidden commitment makes the larger option feel smarter.",
-  "rule": "If a tiny fee unlocks ongoing costs, treat it as a trap. Follow for more."
+  "paradox": "A penny gets you a whole music library. And you never stop paying.",
+  "odd_fact": "Members must buy a minimum number of albums at regular club prices. Sounds generous.",
+  "twist": "But it does a job: it locks you into recurring shipments.",
+  "cause": "The penny option triggers a required purchase quota; if you don't decline, the next selection ships and is billed, driving revenue that peaked at $1.4 billion in 1996.",
+  "everyday": "Gym: $1 trial, then mandatory five $20 classes; Café: $1 coffee coupon, then daily $3 pastry; Streaming app: $1 month, then auto-renew at $12. The cheap entry now feels smart because the hidden cost is buried.",
+  "rule": "Watch the fine print for hidden commitments. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A penny gets you a whole music library. And you never see the bill."
+   "say": "A penny gets you a whole music library. And you never stop paying."
   },
   {
    "scene": "PriceList",
-   "say": "Sign up, get eight CDs for a penny."
+   "say": "Sign up and get a bundle of CDs for a penny."
   },
   {
    "scene": "PriceList",
-   "say": "Then you must buy a set number of albums later."
+   "say": "Or pay full price for a single CD now."
   },
   {
    "scene": "PriceList",
-   "say": "If you ignore the deadline, the next CD ships automatically."
+   "say": "Or join the club with no upfront cost, just a membership fee."
   },
   {
    "scene": "PriceList",
-   "say": "A single cent unlocks months of hidden charges. Sounds generous."
+   "say": "The penny deal looks like a giveaway."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: a negative-option trap."
+   "say": "Members must buy a minimum number of albums at regular club prices."
+  },
+  {
+   "scene": "PriceList",
+   "say": "If you don't decline in time, the next selection ships automatically."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Looks generous."
   },
   {
    "scene": "Statement",
-   "say": "The mandatory album purchase forces you to stay subscribed."
+   "say": "But it does a job: it locks you into recurring shipments."
   },
   {
    "scene": "Anchor",
-   "say": "Columbia House peaked at $1.4 billion in 1996, then fell to $17 million by 2014."
+   "say": "The required purchase quota is the hidden engine; it pushed $1.4 billion revenue in 1996."
   },
   {
    "scene": "Views",
-   "say": "Those recurring buys kept revenue flowing until the 2015 bankruptcy."
+   "say": "When you miss the deadline, the club bills you for the next CD."
   },
   {
    "scene": "Compare",
-   "say": "Gyms give a free trial month, then auto-renew a $30 membership."
-  },
-  {
-   "scene": "Compare",
-   "say": "Coffee shops sell a $1 coupon, then add a $20 weekly plan you must take."
-  },
-  {
-   "scene": "Compare",
-   "say": "The cheap entry seems harmless, yet the hidden commitment makes the larger option feel smarter."
+   "say": "Gym: $1 trial, then mandatory five $20 classes. Café: $1 coffee, then daily $3 pastry. Streaming app: $1 month, then $12 auto-renew. The cheap entry now feels like a smart deal."
   },
   {
    "scene": "Outro",
-   "say": "If a tiny fee unlocks ongoing costs, treat it as a trap. Follow for more."
+   "say": "Watch the fine print for hidden commitments. Follow for more."
   }
  ]
 }

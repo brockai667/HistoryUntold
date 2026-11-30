@@ -1,15 +1,18 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "spoken words total 182, need 85-150 (aim for 115-135; pauses add about 15%)"
+  "beat 10 Compare: say has 25 words (need 3-20)",
+  "beat 11 Compare: say has 27 words (need 3-20)",
+  "spoken words total 191, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "beat 5 PriceList: repeats the phrase \"number of albums at regular\" from beat 3"
  ],
  "plan": {
   "paradox": "A penny gets you a whole library. And you never see the bill.",
   "odd_fact": "Members had to buy a minimum number of albums at regular club prices. Sounds generous.",
-  "twist": "It's a trap: automatic shipments until you say no.",
-  "cause": "The penny teaser lures sign-ups; the required minimum purchases and auto-shipments generate the bulk of revenue, shown by $1.4 billion in 1996.",
-  "everyday": "Gym  -  $1 sign-up, then $30/month membership; Streaming app  -  free month, then $12 auto-renew; Both make the cheap entry look like a steal, so the recurring charge feels like the smart choice.",
-  "rule": "A tiny upfront price can hide a bigger bill. Follow for more."
+  "twist": "But it does a job  -  it forces a recurring purchase.",
+  "cause": "The \"minimum purchase\" option triggers automatic shipments; if you don't decline, the next selection ships and you're charged, turning the penny into a hidden bill. Revenue peaked at $1.4 billion in 1996 then collapsed to $17 million by 2014.",
+  "everyday": "A coffee shop offers: free pastry with first drink, buy one get one free, and a loyalty card that auto-adds a drink each week unless you cancel. The auto-add option feels smart because you already pay for the first drink. A streaming service shows: free trial month, $9.99 basic plan, and $14.99 premium that includes automatic monthly movie rentals you must opt out of. The premium feels like a better deal because the rentals are already bundled.",
+  "rule": "If something starts with a penny, check what you'll be billed later. Follow for more."
  },
  "beats": [
   {
@@ -18,51 +21,51 @@
   },
   {
    "scene": "PriceList",
-   "say": "Choose the teaser: eight discs for a penny, no commitment shown."
+   "say": "Eight albums for a penny, no commitment."
   },
   {
    "scene": "PriceList",
-   "say": "Or pick the regular plan: pay full price for each disc you keep."
+   "say": "Buy a set number of albums at regular prices, later."
   },
   {
    "scene": "PriceList",
-   "say": "Or sign up for the club: receive monthly selections you must buy or decline."
+   "say": "Select a new album each month, automatically shipped."
   },
   {
    "scene": "PriceList",
-   "say": "Members had to buy a minimum number of albums at regular club prices. Sounds generous."
+   "say": "Members then had to buy a minimum number of albums at regular club prices. Sounds generous."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a trap: automatic shipments until you say no."
+   "say": "But it does a job - it forces a recurring purchase."
   },
   {
    "scene": "Statement",
-   "say": "The penny offer is just a hook; the real revenue comes from the required minimum purchases."
+   "say": "The minimum-purchase clause triggers automatic shipments; if you don't decline, the next selection ships and you're billed."
   },
   {
    "scene": "Anchor",
-   "say": "In 1996 the club pulled $1.4 billion, mostly from those ongoing buys."
+   "say": "Revenue peaked at $1.4 billion in 1996, then fell to $17 million by 2014."
   },
   {
    "scene": "Views",
-   "say": "When a member missed the decline deadline, the next disc shipped and was billed, inflating the bill."
+   "say": "The auto-ship option turns a penny into a hidden ongoing cost."
   },
   {
    "scene": "Compare",
-   "say": "You see it everywhere: a gym sells a $1 sign-up fee, then forces a $30 monthly membership."
+   "say": "A coffee shop offers a free pastry with first drink, a buy-one-get-one, and a loyalty card that auto-adds a drink each week unless you cancel."
   },
   {
    "scene": "Compare",
-   "say": "A streaming app offers a free month, then auto-renews at $12 unless cancelled."
+   "say": "A streaming service shows a free trial month, a $9.99 basic plan, and a $14.99 premium that includes automatic monthly movie rentals you must opt out of."
   },
   {
    "scene": "Compare",
-   "say": "The cheap entry feels like a steal, but the recurring charge makes the pushed option the smart choice."
+   "say": "Both pushed options feel smart because the recurring add-on is already bundled with what you already pay."
   },
   {
    "scene": "Outro",
-   "say": "A tiny upfront price can hide a bigger bill. Follow for more."
+   "say": "If something starts with a penny, check what you'll be billed later. Follow for more."
   }
  ]
 }

@@ -1,62 +1,69 @@
 {
  "model": "groq:openai/gpt-oss-120b",
- "errors": [],
+ "errors": [
+  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "beat 4 PriceList: repeats the phrase \"buy the razor with a\" from beat 3"
+ ],
  "plan": {
-  "paradox": "A $5 razor promises forever smooth skin. And it needs endless refills.",
-  "odd_fact": "First-year sales were tiny  -  hardly any razors left shelves. Odd.",
-  "twist": "It locks you into blade buying",
-  "cause": "The bundle that includes blades forces repeat purchases, driving razor sales up once the lock is clear",
-  "everyday": "Coffee shop offers a $3 mug with a separate $0.50 lid, a $4 mug with a free lid, and a $5 premium mug; the $4 mug wins because the lid cost disappears",
-  "rule": "Watch for a cheap front that hides a recurring cost. Follow for more."
+  "paradox": "A razor costs $5. And you keep paying for blades.",
+  "odd_fact": "First year sales: 51 razors, 168 blades. Looks mismatched.",
+  "twist": "It locks you into blade purchases",
+  "cause": "The cheap razor is a one-time $5 handle; the blade pack generates repeat revenue, evident from 90,884 razors sold in year two",
+  "everyday": "Printer: $30 printer alone, $30 printer + $15 cartridge pack, $80 printer + $50 cartridge bundle  -  the bundle feels like the smart choice; Gaming console: $300 console alone, $300 console + $60 game bundle, $500 console + $150 premium bundle  -  the middle option wins",
+  "rule": "Watch for a cheap upfront item that forces recurring purchases. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A $5 razor promises forever smooth skin. And it needs endless refills."
+   "say": "A razor costs $5. And you keep paying for blades."
   },
   {
    "scene": "PriceList",
-   "say": "Option A: the razor alone, no blades."
+   "say": "Buy the razor alone, no blades included."
   },
   {
    "scene": "PriceList",
-   "say": "Option B: razor plus a handful of blades, enough for a few shaves."
+   "say": "Buy the razor with a starter pack of a few blades."
   },
   {
    "scene": "PriceList",
-   "say": "Option C: razor plus a subscription of blades, you never run out."
+   "say": "Buy the razor with a subscription of endless blades."
   },
   {
    "scene": "PriceList",
-   "say": "First-year sales were tiny - hardly any razors left shelves. Odd."
+   "say": "First year sales: 51 razors, 168 blades. Looks mismatched."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: lock you into blade buying."
+   "say": "But it does a job: lock you into blade purchases."
   },
   {
    "scene": "Statement",
-   "say": "The bundle that includes blades forces you to keep buying them."
+   "say": "The razor is a one-time $5 handle; the blade pack is the real revenue."
   },
   {
    "scene": "Anchor",
-   "say": "Year two sales jumped to 90,884 razors once the blade lock was clear."
+   "say": "Year two you sold 90,884 razors, each demanding new blades."
   },
   {
    "scene": "Views",
-   "say": "Each razor sold pulls a steady stream of blade purchases."
+   "say": "Every razor sold forces future blade buys, turning a cheap handle into a profit machine."
   },
   {
    "scene": "Compare",
-   "say": "Coffee shop offers a $3 mug with a separate $0.50 lid, a $4 mug with a free lid, and a $5 premium mug."
+   "say": "A printer costs $30 alone, but you need $15 cartridges."
   },
   {
    "scene": "Compare",
-   "say": "The $4 mug feels smarter because the lid cost disappears."
+   "say": "A printer bundle with a $50 cartridge pack looks like a better deal."
+  },
+  {
+   "scene": "Compare",
+   "say": "The cartridge bundle feels smart because the cheap printer forces repeat ink purchases."
   },
   {
    "scene": "Outro",
-   "say": "Watch for a cheap front that hides a recurring cost. Follow for more."
+   "say": "Watch for a cheap upfront item that forces recurring purchases. Follow for more."
   }
  ]
 }

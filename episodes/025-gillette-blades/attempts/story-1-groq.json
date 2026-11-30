@@ -2,72 +2,68 @@
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
   "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
-  "number 5 is spoken in 3 beats (1, 7, 12) - max 2, the card already shows it"
+  "spoken words total 156, need 85-150 (aim for 115-135; pauses add about 15%)"
  ],
  "plan": {
-  "paradox": "A $5 razor that makes you pay forever",
-  "odd_fact": "First year only 51 razors sold, 168 blades. Sounds generous.",
-  "twist": "But it forces repeat purchases",
-  "cause": "The cheap razor is the hook; the blade pack sells millions. Year two 90,884 razors drove blade demand",
-  "everyday": "Gym: free trial, $30 monthly pass, $200 annual membership; Coffee shop: single cup $3, refill card $20 for ten refills, subscription $30 for unlimited; Barber: basic shave $5, deluxe $25, loyalty card $100 for 20 shaves  -  the recurring option feels like a smart deal",
-  "rule": "Watch for the cheap entry that's selling future costs. Follow for more."
+  "paradox": "A razor costs $5. And you pay forever.",
+  "odd_fact": "Year two sold 90,884 razors after only 51 the first year. Sounds absurd.",
+  "twist": "It locks you into blade purchases.",
+  "cause": "The cheap handle is bait; blades are the real revenue stream, proven by 168 blades sold in year one and massive razor sales in year two.",
+  "everyday": "Coffee shop: $5 drip brewer alone, $8 brewer + pod pack, $30 premium espresso machine. The $8 bundle feels smart because it includes the needed pods.",
+  "rule": "Watch for cheap entry that forces recurring purchases. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A $5 razor that makes you pay forever."
+   "say": "A razor costs $5. And you pay forever."
   },
   {
    "scene": "PriceList",
-   "say": "You can buy the razor alone."
+   "say": "Buy the razor alone - a shiny handle, no blades."
   },
   {
    "scene": "PriceList",
-   "say": "You can buy a starter kit with a few blades."
+   "say": "Buy the razor plus a starter pack - you get a few blades to try."
   },
   {
    "scene": "PriceList",
-   "say": "You can buy a bulk blade pack."
+   "say": "Buy the razor, a starter pack, and a subscription - endless blades delivered."
   },
   {
    "scene": "PriceList",
-   "say": "First year only 51 razors sold, 168 blades. Sounds generous."
+   "say": "Year two sold 90,884 razors after only 51 the first year. Sounds absurd."
   },
   {
    "scene": "PriceList",
-   "say": "But it forces repeat purchases."
+   "say": "But it does a job: it locks you into blade purchases."
   },
   {
    "scene": "Statement",
-   "say": "The razor is a one-time $5 purchase."
+   "say": "The cheap handle is bait; blades are the real revenue stream."
   },
   {
    "scene": "Anchor",
-   "say": "Each blade costs extra, and millions were needed."
+   "say": "In year one Gillette sold 168 blades, the recurring profit source."
   },
   {
    "scene": "Views",
-   "say": "In year two sales jumped to 90,884 razors, fueling blade demand."
+   "say": "By year two the razor flooded the market, guaranteeing a steady stream of blade buyers."
   },
   {
    "scene": "Compare",
-   "say": "Gym: free trial, $30 monthly pass, $200 annual membership."
+   "say": "A coffee shop offers a $5 drip brewer with no pods."
   },
   {
    "scene": "Compare",
-   "say": "Coffee shop: single cup $3, refill card $20 for ten refills, subscription $30 for unlimited."
+   "say": "It also offers the brewer plus a pod pack for $8 total."
   },
   {
    "scene": "Compare",
-   "say": "Barber: basic shave $5, deluxe $25, loyalty card $100 for 20 shaves."
-  },
-  {
-   "scene": "Compare",
-   "say": "The recurring option now looks like a smart deal."
+   "say": "Now the $8 bundle feels smart - you get coffee and the beans you need."
   },
   {
    "scene": "Outro",
-   "say": "Spot the cheap entry that's selling you the future cost. Follow for more."
+   "say": "Watch for cheap entry that forces recurring purchases. Follow for more."
   }
  ]
 }
