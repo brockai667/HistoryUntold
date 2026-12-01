@@ -1,17 +1,17 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
-  "beat 9 Views: name \"CD\" is not one of the case names",
-  "spoken words total 163, need 85-150 (aim for 115-135; pauses add about 15%)"
+  "beat 5 PriceList: name \"CD\" is not one of the case names",
+  "beat 11 Compare: say has 27 words (need 3-20)",
+  "spoken words total 187, need 85-150 (aim for 115-135; pauses add about 15%)"
  ],
  "plan": {
   "paradox": "A penny gets you a whole music library. And you never see the bill.",
-  "odd_fact": "Revenue fell from $1.4 billion to $17 million. Sounds generous.",
-  "twist": "But it does a job: a negative-option trap.",
-  "cause": "The automatic shipment is the hidden cost; members who don't decline are billed the regular club price for each CD, inflating revenue to $1.4 billion in 1996.",
-  "everyday": "Streaming service  -  free month, then auto-renews at $9.99; Gym  -  $1 trial, then $49 monthly unless cancelled; Both tie a cheap entry to an expensive recurring fee, making the paid plan feel like a smart upgrade.",
-  "rule": "Watch the fine print for hidden auto-shipments. Follow for more."
+  "odd_fact": "If you don't decline in time, the next CD arrives and is billed. Sounds generous.",
+  "twist": "But it does a job: it forces a recurring charge.",
+  "cause": "The penny-off offer is the bait; the required minimum purchases and auto-ship create the bill, driving revenue to $1.4 billion in 1996 then down to $17 million by 2014.",
+  "everyday": "Bakery: free cookie with $5 loaf, $12 cake bundle, $15 weekly bread club  -  the club feels like a smart deal. Gym: $10 day pass, $30 monthly unlimited pass, $300 annual membership  -  the monthly pass looks like the sensible choice, nudging recurring payment.",
+  "rule": "Watch the fine print; a tiny upfront discount often hides a recurring cost. Follow for more."
  },
  "beats": [
   {
@@ -20,51 +20,47 @@
   },
   {
    "scene": "PriceList",
-   "say": "Sign up, get eight CDs for a penny."
+   "say": "Grab eight CDs for a penny, no strings shown."
   },
   {
    "scene": "PriceList",
-   "say": "Then you must buy a set number of albums at regular club prices."
+   "say": "Pay regular club price for a handful of albums each month."
   },
   {
    "scene": "PriceList",
-   "say": "If you don't decline, the next selection ships automatically."
+   "say": "Commit to a minimum purchase quota or the next selection ships automatically."
   },
   {
    "scene": "PriceList",
-   "say": "Revenue fell from $1.4 billion to $17 million. Sounds generous."
+   "say": "If you don't decline in time, the next CD arrives and is billed. Sounds generous."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: a negative-option trap."
+   "say": "But it does a job: it forces a recurring charge."
   },
   {
    "scene": "Statement",
-   "say": "The automatic shipment is the hidden cost."
+   "say": "The penny is just the hook; the required minimum and auto-ship are the real revenue drivers."
   },
   {
    "scene": "Anchor",
-   "say": "You only pay the regular club price for each album, not the penny."
-  },
-  {
-   "scene": "Views",
-   "say": "When members ignore the deadline, the club bills them for every shipped CD, driving revenue to $1.4 billion in 1996."
+   "say": "That model pushed revenue to $1.4 billion in 1996 before collapsing to $17 million by 2014."
   },
   {
    "scene": "Compare",
-   "say": "You see it everywhere. A streaming service offers a free month, then auto-renews at $9.99."
+   "say": "You see it everywhere. A bakery offers a free cookie with a $5 loaf, a $12 cake bundle, or a $15 weekly bread club."
   },
   {
    "scene": "Compare",
-   "say": "A gym sells a $1 trial, then enrolls you in a $49 monthly contract unless you cancel."
+   "say": "The weekly club feels like a smart deal, so customers sign up and get billed each week."
   },
   {
    "scene": "Compare",
-   "say": "Because the cheap trial is tied to an expensive recurring fee, the paid plan feels like a smart upgrade."
+   "say": "A gym sells a $10 day pass, a $30 monthly pass with unlimited classes, or a $300 annual membership; the monthly pass looks like the sensible choice."
   },
   {
    "scene": "Outro",
-   "say": "Watch the fine print for hidden auto-shipments. Follow for more."
+   "say": "Watch the fine print; a tiny upfront discount often hides a recurring cost. Follow for more."
   }
  ]
 }

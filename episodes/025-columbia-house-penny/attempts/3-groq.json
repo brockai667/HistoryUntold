@@ -1,0 +1,320 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "errors": [
+  "beats must be exactly the 12 approved beats in order (got 23)",
+  "title too long (61 > 60)",
+  "23 beats, need 11-17",
+  "beats 2,4,6,8,10,12,14,16,18,20,22 ?: beat must be an object",
+  "beats 3,5,7,9,11 PriceList: number 8 in props is not in the case facts",
+  "beats 3,5,7,9,11 PriceList: number 0.01 in props is not in the case facts",
+  "beats 5,7,9,11 PriceList: number 9.99 in props is not in the case facts",
+  "beats 7,9,11 PriceList: number 0.00 in props is not in the case facts",
+  "beat 15 Anchor: price too long (14 > 12)",
+  "beat 15 Anchor: anchor art 'chart' is not an available icon",
+  "beat 17 Views: art 'gavel' is not an available icon"
+ ],
+ "plan": {
+  "paradox": "A penny gets you a whole music library, and it never stops",
+  "odd_fact": "Eight for a penny sounds generous",
+  "twist": "It's a negative-option trap",
+  "cause": "The automatic shipment forces continual purchases, driving revenue until bankruptcy",
+  "everyday": "streaming app free month then bills, gym $1 sign-up then $30 monthly, paid plan feels cheap vs hidden cost",
+  "rule": "Watch for a tiny upfront offer that hides a recurring bill"
+ },
+ "id": "columbia-house-penny",
+ "case": "PENNY CLUB",
+ "title": "A penny gets you a whole music library  -  and it never stops",
+ "caption": "The hidden cost of \"free\" offers. #PlainSight #Finance",
+ "source": "AP and NPR on the 2015 bankruptcy filing",
+ "beats": [
+  {
+   "say": "A penny gets you a whole music library. And it never stops.",
+   "scene": "Hero",
+   "props": {
+    "art": "coins",
+    "tag": "PARADOX",
+    "title": "Penny Club",
+    "sub": "Music trap"
+   }
+  },
+  "",
+  {
+   "say": "Grab eight albums for a cent.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "8 CDs",
+      "sub": "for a penny",
+      "price": "$0.01",
+      "priceRed": true,
+      "art": "credit-card",
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "Pay regular club prices for each new pick.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs",
+      "sub": "for a penny",
+      "price": "$0.01",
+      "priceRed": true,
+      "art": "credit-card",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "New Pick",
+      "sub": "regular price",
+      "price": "$9.99",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "Skip the next shipment to avoid the charge.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs",
+      "sub": "for a penny",
+      "price": "$0.01",
+      "priceRed": true,
+      "art": "credit-card",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "New Pick",
+      "sub": "regular price",
+      "price": "$9.99",
+      "art": "credit-card"
+     },
+     {
+      "title": "Skip",
+      "sub": "no charge",
+      "price": "$0.00",
+      "art": "tag"
+     }
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "Eight for a penny sounds generous. Looks like a mistake.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs",
+      "sub": "for a penny",
+      "price": "$0.01",
+      "priceRed": true,
+      "art": "credit-card",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "New Pick",
+      "sub": "regular price",
+      "price": "$9.99",
+      "art": "credit-card"
+     },
+     {
+      "title": "Generous?",
+      "sub": "looks wrong",
+      "price": "$0.00",
+      "art": "tag"
+     }
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "But it does a job - a negative-option trap.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs",
+      "sub": "for a penny",
+      "price": "$0.01",
+      "priceRed": true,
+      "art": "credit-card",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "New Pick",
+      "sub": "regular price",
+      "price": "$9.99",
+      "art": "credit-card"
+     },
+     {
+      "title": "Negative-option",
+      "sub": "trap",
+      "price": "$0.00",
+      "art": "tag"
+     }
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "If you don't decline, the next selection ships automatically.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AUTO-SHIP HIDDEN COST",
+    "tags": [
+     "TRAP",
+     "RECURRING"
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "Revenue hit $1.4 billion in 1996, then $17 million by 2014.",
+   "scene": "Anchor",
+   "props": {
+    "job": "REVENUE TIMELINE",
+    "price": "$1.4 B → $17 M",
+    "at": 0.6,
+    "split": 0.8,
+    "art": "banknote",
+    "anchor": {
+     "label": "Peak to bust",
+     "art": "chart"
+    }
+   }
+  },
+  ",",
+  {
+   "say": "Auto-ship forced endless buys until 2015 bankruptcy.",
+   "scene": "Views",
+   "props": {
+    "job": "IMPACT",
+    "label": "BANKRUPTCY",
+    "value": 2015,
+    "from": 1996,
+    "suffix": "",
+    "grid": 2,
+    "thumbLabel": "2015",
+    "art": "gavel"
+   }
+  },
+  ",",
+  {
+   "say": "You see it everywhere - a streaming app offers a free month, then bills you.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free month",
+      "price": "$0",
+      "art": "smartphone"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "art": "smartphone"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free month",
+      "price": "$0",
+      "top": {
+       "text": "DECOY",
+       "tone": "red"
+      },
+      "art": "smartphone"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "badge": {
+       "text": "SMART CHOICE",
+       "tone": "green"
+      },
+      "art": "smartphone"
+     },
+     {
+      "title": "Hidden fee",
+      "price": "$9.99",
+      "art": "credit-card"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "The paid plan feels cheap next to the hidden recurring cost.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free month",
+      "price": "$0",
+      "art": "smartphone"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "art": "smartphone"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free month",
+      "price": "$0",
+      "top": {
+       "text": "DECOY",
+       "tone": "red"
+      },
+      "art": "smartphone"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "badge": {
+       "text": "SMART CHOICE",
+       "tone": "green"
+      },
+      "art": "smartphone"
+     },
+     {
+      "title": "Hidden fee",
+      "price": "$9.99",
+      "art": "credit-card"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  ",",
+  {
+   "say": "Watch for a tiny upfront offer that hides a recurring bill. Follow for more.",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

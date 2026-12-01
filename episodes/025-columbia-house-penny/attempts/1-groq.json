@@ -1,0 +1,293 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beat 1 Hero: sub too long (59 > 28)",
+  "beats 3,4,5,6 PriceList: number 9.99 in props is not in the case facts",
+  "beat 7 Statement: text has 9 words (max 7)",
+  "beat 7 Statement: text too long (61 > 40)",
+  "beat 8 Anchor: art 'chart' is not an available icon",
+  "beat 8 Anchor: anchor art 'chart' is not an available icon",
+  "beat 9 Views: job too long (29 > 26)",
+  "beat 9 Views: art 'calendar' is not an available icon"
+ ],
+ "plan": {
+  "paradox": "A penny gets you a whole music library, and it never stops",
+  "odd_fact": "Eight for a penny sounds generous",
+  "twist": "It's a negative-option trap",
+  "cause": "The automatic shipment forces continual purchases, driving revenue until bankruptcy",
+  "everyday": "streaming app free month then bills, gym $1 sign-up then $30 monthly, paid plan feels cheap vs hidden cost",
+  "rule": "Watch for a tiny upfront offer that hides a recurring bill"
+ },
+ "id": "columbia-house-penny",
+ "case": "PENNY CLUB",
+ "title": "Penny CD Deals: The Negative Option Trap",
+ "caption": "A penny gets you a whole music library. And it never stops. Watch how it's a trap.\n#PLAIN_SIGHT",
+ "source": "AP and NPR on the 2015 bankruptcy filing",
+ "beats": [
+  {
+   "say": "A penny gets you a whole music library. And it never stops.",
+   "scene": "Hero",
+   "props": {
+    "art": "headphones",
+    "tag": "A PENNY",
+    "title": "PENNY CLUB",
+    "sub": "A penny gets you a whole music library. And it never stops."
+   }
+  },
+  {
+   "say": "Grab eight albums for a cent.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "price": "1¢",
+      "priceRed": true,
+      "art": "headphones",
+      "tags": [
+       "BAIT"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pay regular club prices for each new pick.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "price": "1¢",
+      "priceRed": true,
+      "art": "headphones",
+      "tags": [
+       "BAIT"
+      ]
+     },
+     {
+      "title": "New Pick",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Skip the next shipment to avoid the charge.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "price": "1¢",
+      "priceRed": true,
+      "art": "headphones",
+      "tags": [
+       "BAIT"
+      ]
+     },
+     {
+      "title": "New Pick",
+      "price": "$9.99",
+      "art": "headphones"
+     },
+     {
+      "title": "Next Ship",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eight for a penny sounds generous. Looks like a mistake.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "price": "1¢",
+      "priceRed": true,
+      "art": "headphones",
+      "tags": [
+       "BAIT"
+      ]
+     },
+     {
+      "title": "New Pick",
+      "price": "$9.99",
+      "art": "headphones"
+     },
+     {
+      "title": "Next Ship",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But it does a job - a negative-option trap.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "price": "1¢",
+      "priceRed": true,
+      "art": "headphones",
+      "tags": [
+       "BAIT"
+      ]
+     },
+     {
+      "title": "New Pick",
+      "price": "$9.99",
+      "art": "headphones"
+     },
+     {
+      "title": "Next Ship",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If you don't decline, the next selection ships automatically.",
+   "scene": "Statement",
+   "props": {
+    "text": "If you don't decline, the next selection ships automatically."
+   }
+  },
+  {
+   "say": "Revenue hit $1.4 billion in 1996, then $17 million by 2014.",
+   "scene": "Anchor",
+   "props": {
+    "job": "REVENUE",
+    "price": "$1.4B",
+    "at": 0.6,
+    "split": 0.4,
+    "art": "chart",
+    "anchor": {
+     "label": "Revenue",
+     "art": "chart"
+    }
+   }
+  },
+  {
+   "say": "Auto-ship forced endless buys until 2015 bankruptcy.",
+   "scene": "Views",
+   "props": {
+    "job": "AUTO-SHIP FORCED ENDLESS BUYS",
+    "label": "VIEWS",
+    "value": 2015,
+    "from": 1996,
+    "art": "calendar"
+   }
+  },
+  {
+   "say": "You see it everywhere - a streaming app offers a free month, then bills you.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones"
+     },
+     {
+      "title": "Paid Plan",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      }
+     },
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones"
+     },
+     {
+      "title": "Paid Plan",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "The paid plan feels cheap next to the hidden recurring cost.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones"
+     },
+     {
+      "title": "Paid Plan",
+      "price": "$9.99",
+      "art": "headphones"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      }
+     },
+     {
+      "title": "Free Month",
+      "price": "$0",
+      "art": "headphones"
+     },
+     {
+      "title": "Paid Plan",
+      "price": "$9.99",
+      "art": "headphones",
+      "badge": {
+       "text": "SMART CHOICE",
+       "tone": "green"
+      }
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "Watch for a tiny upfront offer that hides a recurring bill. Follow for more.",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

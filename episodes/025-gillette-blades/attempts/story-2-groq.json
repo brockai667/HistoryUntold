@@ -1,68 +1,65 @@
 {
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
-  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means"
+  "spoken words total 171, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "number 5 is spoken in 3 beats (1, 7, 9) - max 2, the card already shows it"
  ],
  "plan": {
-  "paradox": "A $5 razor promises forever smooth skin. And it never needs a refill.",
-  "odd_fact": "First year: 51 razors, 168 blades. Odd.",
-  "twist": "But it does a job  -  forces blade buying.",
-  "cause": "The razor is a one-time $5 purchase; the blades are sold repeatedly, driving massive repeat sales.",
-  "everyday": "A bakery offers a plain loaf, a loaf with a free bag, and a loaf with a bag plus a year of butter. The middle option feels cheap because the bag costs $1 elsewhere. You end up buying the butter subscription, not the loaf.",
-  "rule": "If a product bundles consumables, expect the consumable to be the real profit. Follow for more."
+  "paradox": "A $5 razor that never stops costing you.",
+  "odd_fact": "In year one only 51 razors sold but 168 blades shipped  -  looks like a mistake.",
+  "twist": "The cheap handle is a loss leader, the blades are the real profit engine.",
+  "cause": "The razor option lures you with a low upfront price; the blade option repeatedly drains cash as you need new blades, proven by 168 blades sold to 51 razors and 90,884 razors sold the next year.",
+  "everyday": "Coffee shop offers a $2 basic cup, a $3 premium cup, and a $5 subscription that includes unlimited refills  -  the subscription wins because you keep buying coffee. Gym sells a $20 day pass, a $30 weekly pass, and a $100 monthly membership that includes weekly classes  -  the monthly feels smart as you keep attending. Smartphone plan shows a $10 basic plan, a $15 plan with extra data, and a $50 unlimited plan  -  unlimited feels reasonable because you'll exceed the data cap each month.",
+  "rule": "Watch for the low-cost starter; the real cost hides in the repeat purchases. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A $5 razor promises forever smooth skin. And it never needs a refill."
+   "say": "A $5 razor that never stops costing you."
   },
   {
    "scene": "PriceList",
-   "say": "Razor only, no blades."
+   "say": "Buy the razor with its handle - the one-time purchase."
   },
   {
    "scene": "PriceList",
-   "say": "Razor plus a few blades."
+   "say": "Get a box of replaceable blades - you'll need them soon."
   },
   {
    "scene": "PriceList",
-   "say": "Razor plus a year's worth of blades."
+   "say": "Choose a premium razor with a built-in blade reservoir - never buy blades again."
   },
   {
    "scene": "PriceList",
-   "say": "First year: 51 razors, 168 blades. Odd."
+   "say": "Only the handle looks cheap. Looks like a mistake."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job - forces blade buying."
+   "say": "But it does a job: the handle lures you, the blades lock the profit."
   },
   {
    "scene": "Statement",
-   "say": "The handle is a one-time buy; the blades keep costing."
+   "say": "In 1903 the razor sold for $5, yet 168 blades followed 51 razors in the first year."
   },
   {
    "scene": "Anchor",
-   "say": "Year two: 90,884 razors sold, each demanding new blades."
-  },
-  {
-   "scene": "Views",
-   "say": "More razors mean more blade customers."
+   "say": "The next year 90,884 razors flew off shelves, each demanding new blades."
   },
   {
    "scene": "Compare",
-   "say": "A bakery sells a plain loaf, a loaf with a free bag, and a loaf with a bag plus a year of butter."
+   "say": "Coffee shop: $2 basic brew, $3 specialty, $5 unlimited refill card - the card wins because you keep buying coffee."
   },
   {
    "scene": "Compare",
-   "say": "The middle option feels cheap because the bag costs $1 elsewhere."
+   "say": "Gym: $20 day pass, $30 weekly, $100 monthly with weekly classes - the monthly feels smart as you keep showing up."
   },
   {
    "scene": "Compare",
-   "say": "You end up buying the butter subscription, not the loaf."
+   "say": "Phone carrier: $10 basic plan, $15 data boost, $50 unlimited - unlimited feels reasonable because you'll exceed the cap."
   },
   {
    "scene": "Outro",
-   "say": "If a product bundles consumables, expect the consumable to be the real profit. Follow for more."
+   "say": "Watch for the low-cost starter; the real cost hides in the repeat purchases. Follow for more."
   }
  ]
 }

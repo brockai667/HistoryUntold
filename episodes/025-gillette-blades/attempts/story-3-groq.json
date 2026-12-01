@@ -2,68 +2,70 @@
  "model": "groq:openai/gpt-oss-120b",
  "errors": [
   "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
-  "beat 4 PriceList: repeats the phrase \"buy the razor with a\" from beat 3"
+  "beat 10 Compare: say has 25 words (need 3-20)",
+  "spoken words total 187, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "beat 4 PriceList: repeats the phrase \"buy the razor plus a\" from beat 3"
  ],
  "plan": {
-  "paradox": "A razor costs $5. And you keep paying for blades.",
-  "odd_fact": "First year sales: 51 razors, 168 blades. Looks mismatched.",
-  "twist": "It locks you into blade purchases",
-  "cause": "The cheap razor is a one-time $5 handle; the blade pack generates repeat revenue, evident from 90,884 razors sold in year two",
-  "everyday": "Printer: $30 printer alone, $30 printer + $15 cartridge pack, $80 printer + $50 cartridge bundle  -  the bundle feels like the smart choice; Gaming console: $300 console alone, $300 console + $60 game bundle, $500 console + $150 premium bundle  -  the middle option wins",
-  "rule": "Watch for a cheap upfront item that forces recurring purchases. Follow for more."
+  "paradox": "A $5 razor that makes you spend more later. And it's just the handle.",
+  "odd_fact": "First year sales: 51 razors, 168 blades  -  looks like a mistake.",
+  "twist": "But the cheap handle fuels a blade empire.",
+  "cause": "The razor costs $5, but the blade pack sells thousands more  -  the handle is a one-time buy, the blades keep coming back.",
+  "everyday": "Coffee shop: single espresso, bulk bean bag, premium roast subscription. The bulk bag costs a little more than the single, so you feel you're saving. Gym: day pass, monthly membership, annual elite plan. The annual plan looks pricey but spreads cost, so it feels like a deal. Both push the recurring option as the smart choice.",
+  "rule": "Watch for cheap one-offs that hide a repeat purchase. Follow for more."
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A razor costs $5. And you keep paying for blades."
+   "say": "A $5 razor that makes you spend more later. And it's just the handle."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor alone, no blades included."
+   "say": "Buy the razor alone - a one-time purchase."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor with a starter pack of a few blades."
+   "say": "Buy the razor plus a starter pack of blades - you get the first shave."
   },
   {
    "scene": "PriceList",
-   "say": "Buy the razor with a subscription of endless blades."
+   "say": "Buy the razor plus a refill box - you never run out."
   },
   {
    "scene": "PriceList",
-   "say": "First year sales: 51 razors, 168 blades. Looks mismatched."
+   "say": "First year sales: 51 razors, 168 blades - looks like a mistake."
   },
   {
    "scene": "PriceList",
-   "say": "But it does a job: lock you into blade purchases."
+   "say": "But the cheap handle fuels a blade empire."
   },
   {
    "scene": "Statement",
-   "say": "The razor is a one-time $5 handle; the blade pack is the real revenue."
-  },
-  {
-   "scene": "Anchor",
-   "say": "Year two you sold 90,884 razors, each demanding new blades."
+   "say": "The razor sold for $5, yet the blade box sold thousands more, turning a single purchase into a recurring revenue stream."
   },
   {
    "scene": "Views",
-   "say": "Every razor sold forces future blade buys, turning a cheap handle into a profit machine."
+   "say": "In year two, sales jumped to 90,884 razors, all needing fresh blades."
+  },
+  {
+   "scene": "Anchor",
+   "say": "Each new razor forces another blade purchase, so the real profit lives in the consumable."
   },
   {
    "scene": "Compare",
-   "say": "A printer costs $30 alone, but you need $15 cartridges."
+   "say": "Coffee shop: single espresso, bulk bean bag, premium subscription - the bulk bag costs a bit more than one cup, so you think you're saving."
   },
   {
    "scene": "Compare",
-   "say": "A printer bundle with a $50 cartridge pack looks like a better deal."
+   "say": "Gym: day pass, monthly membership, annual elite plan - the annual fee spreads out, making it feel cheap."
   },
   {
    "scene": "Compare",
-   "say": "The cartridge bundle feels smart because the cheap printer forces repeat ink purchases."
+   "say": "Both push the repeat option as the smart choice because the upfront price looks low."
   },
   {
    "scene": "Outro",
-   "say": "Watch for a cheap upfront item that forces recurring purchases. Follow for more."
+   "say": "Watch for cheap one-offs that hide a repeat purchase. Follow for more."
   }
  ]
 }

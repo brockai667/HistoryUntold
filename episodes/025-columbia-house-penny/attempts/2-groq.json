@@ -1,0 +1,288 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "errors": [
+  "beats 2,3,4,5,6 PriceList: number 8 in props is not in the case facts",
+  "beats 4,5,6 PriceList: card 3 art 'cancel' is not an available icon"
+ ],
+ "plan": {
+  "paradox": "A penny gets you a whole music library, and it never stops",
+  "odd_fact": "Eight for a penny sounds generous",
+  "twist": "It's a negative-option trap",
+  "cause": "The automatic shipment forces continual purchases, driving revenue until bankruptcy",
+  "everyday": "streaming app free month then bills, gym $1 sign-up then $30 monthly, paid plan feels cheap vs hidden cost",
+  "rule": "Watch for a tiny upfront offer that hides a recurring bill"
+ },
+ "id": "columbia-house-penny",
+ "case": "PENNY CLUB",
+ "title": "A penny gets you a whole music library, and it never stops",
+ "caption": "Tiny upfront offers can hide endless bills. Watch the trick and stay savvy.",
+ "source": "AP and NPR on the 2015 bankruptcy filing",
+ "beats": [
+  {
+   "say": "A penny gets you a whole music library. And it never stops.",
+   "scene": "Hero",
+   "props": {
+    "art": "headphones",
+    "tag": "PARADOX",
+    "title": "Penny Library",
+    "sub": "One cent, endless music"
+   }
+  },
+  {
+   "say": "Grab eight albums for a cent.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "8 CDs for 1¢",
+      "sub": "intro offer",
+      "price": "¢1",
+      "priceRed": true,
+      "art": "gift",
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pay regular club prices for each new pick.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "8 CDs for 1¢",
+      "sub": "intro offer",
+      "price": "¢1",
+      "priceRed": true,
+      "art": "gift",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "Club price per CD",
+      "sub": "regular cost",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Skip the next shipment to avoid the charge.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs for 1¢",
+      "sub": "intro offer",
+      "price": "¢1",
+      "priceRed": true,
+      "art": "gift",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "Club price per CD",
+      "sub": "regular cost",
+      "art": "credit-card"
+     },
+     {
+      "title": "Skip next shipment",
+      "sub": "avoid charge",
+      "art": "cancel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eight for a penny sounds generous. Looks like a mistake.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs for 1¢",
+      "sub": "intro offer",
+      "price": "¢1",
+      "priceRed": true,
+      "art": "gift",
+      "stamp": "BAIT"
+     },
+     {
+      "title": "Club price per CD",
+      "sub": "regular cost",
+      "art": "credit-card"
+     },
+     {
+      "title": "Skip next shipment",
+      "sub": "avoid charge",
+      "art": "cancel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But it does a job - a negative-option trap.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "8 CDs for 1¢",
+      "sub": "intro offer",
+      "price": "¢1",
+      "priceRed": true,
+      "art": "gift",
+      "stamp": "TRAP"
+     },
+     {
+      "title": "Club price per CD",
+      "sub": "regular cost",
+      "art": "credit-card"
+     },
+     {
+      "title": "Skip next shipment",
+      "sub": "avoid charge",
+      "art": "cancel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If you don't decline, the next selection ships automatically.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AUTOMATIC SHIPMENT",
+    "text": "If you don't decline, it ships."
+   }
+  },
+  {
+   "say": "Revenue hit $1.4 billion in 1996, then $17 million by 2014.",
+   "scene": "Anchor",
+   "props": {
+    "job": "REVENUE TIMELINE",
+    "price": "$1.4B",
+    "at": 0.6,
+    "split": 0.4,
+    "art": "banknote",
+    "anchor": {
+     "label": "Revenue drop",
+     "art": "piggy-bank"
+    }
+   }
+  },
+  {
+   "say": "Auto-ship forced endless buys until 2015 bankruptcy.",
+   "scene": "Views",
+   "props": {
+    "job": "BANKRUPTCY AFTER AUTO-SHIP",
+    "label": "2015",
+    "value": 2015,
+    "from": 1996,
+    "prefix": "",
+    "suffix": "",
+    "grid": 0,
+    "thumbLabel": "BANKRUPT",
+    "art": "banknote"
+   }
+  },
+  {
+   "say": "You see it everywhere - a streaming app offers a free month, then bills you.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free month trial",
+      "price": "$0",
+      "art": "smartphone"
+     },
+     {
+      "title": "Gym $1 sign-up",
+      "price": "$1",
+      "art": "dumbbell"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free month trial",
+      "price": "$0",
+      "art": "smartphone",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      }
+     },
+     {
+      "title": "Gym $1 sign-up",
+      "price": "$1",
+      "art": "dumbbell"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "art": "tv"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "The paid plan feels cheap next to the hidden recurring cost.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     null,
+     {
+      "title": "Free month trial",
+      "price": "$0",
+      "art": "smartphone"
+     },
+     {
+      "title": "Gym $1 sign-up",
+      "price": "$1",
+      "art": "dumbbell"
+     }
+    ],
+    "after": [
+     {
+      "title": "Free month trial",
+      "price": "$0",
+      "art": "smartphone",
+      "top": {
+       "text": "BAIT",
+       "tone": "red"
+      },
+      "badge": {
+       "text": "SMART CHOICE",
+       "tone": "green"
+      }
+     },
+     {
+      "title": "Gym $1 sign-up",
+      "price": "$1",
+      "art": "dumbbell"
+     },
+     {
+      "title": "Paid plan",
+      "price": "$9.99",
+      "art": "tv"
+     }
+    ],
+    "labels": [
+     "BEFORE",
+     "AFTER"
+    ]
+   }
+  },
+  {
+   "say": "Watch for a tiny upfront offer that hides a recurring bill. Follow for more.",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

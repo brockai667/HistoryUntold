@@ -1,71 +1,62 @@
 {
  "model": "groq:openai/gpt-oss-120b",
- "errors": [
-  "beat 3 PriceList: name \"CD\" is not one of the case names",
-  "beat 11 Views: name \"CD\" is not one of the case names",
-  "beat 12 Compare: say has 31 words (need 3-20)",
-  "spoken words total 157, need 85-150 (aim for 115-135; pauses add about 15%)"
- ],
+ "errors": [],
  "plan": {
-  "paradox": "A penny gets you a whole music library. And you never stop paying.",
-  "odd_fact": "Members must buy a minimum number of albums at regular club prices. Sounds generous.",
-  "twist": "But it does a job: it locks you into recurring shipments.",
-  "cause": "The penny option triggers a required purchase quota; if you don't decline, the next selection ships and is billed, driving revenue that peaked at $1.4 billion in 1996.",
-  "everyday": "Gym: $1 trial, then mandatory five $20 classes; Café: $1 coffee coupon, then daily $3 pastry; Streaming app: $1 month, then auto-renew at $12. The cheap entry now feels smart because the hidden cost is buried.",
-  "rule": "Watch the fine print for hidden commitments. Follow for more."
+  "paradox": "A penny gets you a whole music library, and it never stops",
+  "odd_fact": "Eight for a penny sounds generous",
+  "twist": "It's a negative-option trap",
+  "cause": "The automatic shipment forces continual purchases, driving revenue until bankruptcy",
+  "everyday": "streaming app free month then bills, gym $1 sign-up then $30 monthly, paid plan feels cheap vs hidden cost",
+  "rule": "Watch for a tiny upfront offer that hides a recurring bill"
  },
  "beats": [
   {
    "scene": "Hero",
-   "say": "A penny gets you a whole music library. And you never stop paying."
+   "say": "A penny gets you a whole music library. And it never stops."
   },
   {
    "scene": "PriceList",
-   "say": "Sign up and get a bundle of CDs for a penny."
+   "say": "Grab eight albums for a cent."
   },
   {
    "scene": "PriceList",
-   "say": "Or pay full price for a single CD now."
+   "say": "Pay regular club prices for each new pick."
   },
   {
    "scene": "PriceList",
-   "say": "Or join the club with no upfront cost, just a membership fee."
+   "say": "Skip the next shipment to avoid the charge."
   },
   {
    "scene": "PriceList",
-   "say": "The penny deal looks like a giveaway."
+   "say": "Eight for a penny sounds generous. Looks like a mistake."
   },
   {
    "scene": "PriceList",
-   "say": "Members must buy a minimum number of albums at regular club prices."
-  },
-  {
-   "scene": "PriceList",
-   "say": "If you don't decline in time, the next selection ships automatically."
-  },
-  {
-   "scene": "PriceList",
-   "say": "Looks generous."
+   "say": "But it does a job - a negative-option trap."
   },
   {
    "scene": "Statement",
-   "say": "But it does a job: it locks you into recurring shipments."
+   "say": "If you don't decline, the next selection ships automatically."
   },
   {
    "scene": "Anchor",
-   "say": "The required purchase quota is the hidden engine; it pushed $1.4 billion revenue in 1996."
+   "say": "Revenue hit $1.4 billion in 1996, then $17 million by 2014."
   },
   {
    "scene": "Views",
-   "say": "When you miss the deadline, the club bills you for the next CD."
+   "say": "Auto-ship forced endless buys until 2015 bankruptcy."
   },
   {
    "scene": "Compare",
-   "say": "Gym: $1 trial, then mandatory five $20 classes. Café: $1 coffee, then daily $3 pastry. Streaming app: $1 month, then $12 auto-renew. The cheap entry now feels like a smart deal."
+   "say": "You see it everywhere - a streaming app offers a free month, then bills you."
+  },
+  {
+   "scene": "Compare",
+   "say": "The paid plan feels cheap next to the hidden recurring cost."
   },
   {
    "scene": "Outro",
-   "say": "Watch the fine print for hidden commitments. Follow for more."
+   "say": "Watch for a tiny upfront offer that hides a recurring bill. Follow for more."
   }
  ]
 }
