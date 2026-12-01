@@ -1,0 +1,312 @@
+{
+ "id": "spirit-bag-fees",
+ "case": "THE BAG FEE",
+ "title": "The bag that cost more later",
+ "caption": "Ever booked a cheap flight and then hated checkout?\nThe base fare is only the start.",
+ "source": "CBS/AP (2010); Spirit release (2014); NPR (2025)",
+ "beats": [
+  {
+   "say": "Ever booked a cheap flight and then hated checkout?",
+   "scene": "Hero",
+   "props": {
+    "art": "plane",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "CHEAP FLIGHT?",
+    "sub": "WAIT FOR CHECKOUT"
+   }
+  },
+  {
+   "say": "The fare looks tiny. Then you add your bag.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "BOOKING A FLIGHT",
+    "text": "THEN YOU ADD YOUR BAG"
+   }
+  },
+  {
+   "say": "In 2010, Spirit became the first US airline to charge for carry-ons.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Spirit Airlines",
+      "art": "plane"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pay for your carry-on ahead of time: $30.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Spirit Airlines",
+      "art": "plane"
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Wait until the gate? $45.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Spirit Airlines",
+      "art": "plane"
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     },
+     {
+      "title": "At the gate",
+      "sub": "Same carry-on",
+      "price": "$45",
+      "art": "briefcase",
+      "priceRed": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Same bag, same plane. Only the moment you pay changes.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Spirit Airlines",
+      "art": "plane"
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     },
+     {
+      "title": "At the gate",
+      "sub": "Same carry-on",
+      "price": "$45",
+      "art": "briefcase",
+      "priceRed": true
+     }
+    ],
+    "point": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "say": "By 2014, Spirit had a name for its stripped-down ticket: Bare Fare.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Stripped-down ticket",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "BARE FARE",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     },
+     {
+      "title": "At the gate",
+      "sub": "Same carry-on",
+      "price": "$45",
+      "art": "briefcase",
+      "priceRed": true
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "The ticket gets you in. The extras come later.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Stripped-down ticket",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "EXTRAS LATER",
+        "tone": "dark"
+       },
+       {
+        "text": "BARE FARE",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     },
+     {
+      "title": "At the gate",
+      "sub": "Same carry-on",
+      "price": "$45",
+      "art": "briefcase",
+      "priceRed": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: what does the whole trip cost?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Base ticket",
+      "sub": "Stripped-down ticket",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "EXTRAS LATER",
+        "tone": "dark"
+       },
+       {
+        "text": "WHOLE TRIP?",
+        "tone": "blue"
+       },
+       {
+        "text": "BARE FARE",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Carry-on",
+      "sub": "Paid in advance",
+      "price": "$30",
+      "art": "briefcase"
+     },
+     {
+      "title": "At the gate",
+      "sub": "Same carry-on",
+      "price": "$45",
+      "art": "briefcase",
+      "priceRed": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "One price split into small pieces is called unbundling.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "ONE PRICE, MANY PIECES",
+    "text": "THAT'S UNBUNDLING"
+   }
+  },
+  {
+   "say": "A bus ticket online: $9. Nice.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Bus ticket",
+      "price": "$9",
+      "art": "bus"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "TICKET",
+     "CHECKOUT"
+    ]
+   }
+  },
+  {
+   "say": "Add a bag, and the same seat costs $16. Like that flight.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Bus ticket",
+      "price": "$9",
+      "art": "bus"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Bus ticket",
+      "price": "$9",
+      "art": "bus"
+     },
+     {
+      "title": "With a bag",
+      "price": "$16",
+      "art": "briefcase",
+      "priceRed": true,
+      "top": {
+       "text": "SAME SEAT",
+       "tone": "red"
+      }
+     }
+    ],
+    "labels": [
+     "TICKET",
+     "CHECKOUT"
+    ]
+   }
+  },
+  {
+   "say": "Cheap fare? Price the bag before you book.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHEAP FARE?",
+    "text": "PRICE THE BAG BEFORE YOU BOOK"
+   }
+  },
+  {
+   "say": "What fee surprised you at checkout?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

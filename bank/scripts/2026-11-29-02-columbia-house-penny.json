@@ -1,0 +1,306 @@
+{
+ "id": "columbia-house-penny",
+ "case": "THE PENNY CLUB",
+ "title": "The club that billed your silence",
+ "caption": "Ever grabbed a free trial and then forgot to cancel?\nA penny up front can hide the real bill.",
+ "source": "AP and NPR on the 2015 bankruptcy filing",
+ "beats": [
+  {
+   "say": "Ever grabbed a free trial, then forgot to cancel?",
+   "scene": "Hero",
+   "props": {
+    "art": "headphones",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "FREE TRIAL?",
+    "sub": "OR A BILL?"
+   }
+  },
+  {
+   "say": "A free month of music. Then a charge you forgot.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE TRIAL",
+    "text": "THEN A CHARGE YOU FORGOT"
+   }
+  },
+  {
+   "say": "Columbia House drew members with eight CDs for a penny.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The catch: you owed a minimum of albums at club prices.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones"
+     },
+     {
+      "title": "Club albums",
+      "sub": "Minimum to buy",
+      "price": "CLUB PRICE",
+      "art": "coins"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Didn't say no in time? The next album shipped anyway.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones"
+     },
+     {
+      "title": "Club albums",
+      "sub": "Minimum to buy",
+      "price": "CLUB PRICE",
+      "art": "coins"
+     },
+     {
+      "title": "Next album",
+      "sub": "If you didn't say no",
+      "price": "BILLED",
+      "art": "mail",
+      "priceRed": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why so cheap? The penny was bait. The bill came later.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones",
+      "tags": [
+       {
+        "text": "THE BAIT",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Club albums",
+      "sub": "Minimum to buy",
+      "price": "CLUB PRICE",
+      "art": "coins"
+     },
+     {
+      "title": "Next album",
+      "sub": "If you didn't say no",
+      "price": "BILLED",
+      "art": "mail",
+      "priceRed": true,
+      "stamp": "BILLED"
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "Joining took a penny. Saying no took work, every time.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones",
+      "tags": [
+       {
+        "text": "THE BAIT",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Club albums",
+      "sub": "Minimum to buy",
+      "price": "CLUB PRICE",
+      "art": "coins"
+     },
+     {
+      "title": "Next album",
+      "sub": "If you didn't say no",
+      "price": "BILLED",
+      "art": "mail",
+      "priceRed": true,
+      "stamp": "BILLED"
+     }
+    ],
+    "point": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: what will this cost in total?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Eight CDs",
+      "sub": "New members",
+      "price": "1 CENT",
+      "art": "headphones",
+      "tags": [
+       {
+        "text": "THE BAIT",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Club albums",
+      "sub": "Minimum to buy",
+      "price": "CLUB PRICE",
+      "art": "coins"
+     },
+     {
+      "title": "Next album",
+      "sub": "If you didn't say no",
+      "price": "BILLED",
+      "art": "mail",
+      "priceRed": true,
+      "stamp": "BILLED",
+      "tags": [
+       {
+        "text": "TOTAL COST?",
+        "tone": "blue"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Revenue peaked at $1.4 billion in 1996.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AT ITS PEAK",
+    "text": "$1.4 BILLION A YEAR",
+    "tags": [
+     {
+      "text": "1996",
+      "tone": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Silence counting as yes is called a negative option.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SILENCE MEANS YES",
+    "text": "THE NEGATIVE OPTION"
+   }
+  },
+  {
+   "say": "A music app: first month $1.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "First month",
+      "price": "$1",
+      "art": "smartphone"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "START",
+     "LATER"
+    ]
+   }
+  },
+  {
+   "say": "Forget to cancel, and month two costs $12.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "First month",
+      "price": "$1",
+      "art": "smartphone"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "First month",
+      "price": "$1",
+      "art": "smartphone"
+     },
+     {
+      "title": "Month two",
+      "price": "$12",
+      "art": "smartphone",
+      "priceRed": true,
+      "top": {
+       "text": "FORGOT",
+       "tone": "red"
+      }
+     }
+    ],
+    "labels": [
+     "START",
+     "LATER"
+    ]
+   }
+  },
+  {
+   "say": "Cheap start? Set a reminder to say no.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHEAP START?",
+    "text": "SET A REMINDER TO SAY NO"
+   }
+  },
+  {
+   "say": "What free trial did you forget to cancel?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "gillette-blades",
+ "case": "THE BLADE HABIT",
+ "title": "The razor that sold the blades",
+ "caption": "The handle is a one-time buy. The blades keep costing.",
+ "source": "Gillette company history (Encyclopedia.com)",
+ "beats": [
+  {
+   "say": "Ever bought a razor and then paid for blades forever?",
+   "scene": "Hero",
+   "props": {
+    "art": "scissors",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "ONE RAZOR?",
+    "sub": "OR A HABIT?"
+   }
+  },
+  {
+   "say": "The handle stays. The blades keep running out.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "IN YOUR BATHROOM",
+    "text": "THE BLADES KEEP RUNNING OUT"
+   }
+  },
+  {
+   "say": "In 1903, King C. Gillette began selling a safety razor.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The set cost $5.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "price": "$5",
+      "art": "scissors"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It needed throwaway blades. Gillette sold those too.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "price": "$5",
+      "art": "scissors"
+     },
+     {
+      "title": "Blades",
+      "sub": "Throwaway",
+      "art": "package"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In year one, only 51 razors sold. But 168 blades did.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FIRST YEAR",
+    "text": "51 RAZORS SOLD",
+    "tags": [
+     {
+      "text": "168 BLADES",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The razor is bought once. Blades never stop.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "price": "$5",
+      "art": "scissors",
+      "tags": [
+       {
+        "text": "BOUGHT ONCE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Blades",
+      "sub": "Throwaway",
+      "art": "package",
+      "tags": [
+       {
+        "text": "AGAIN AND AGAIN",
+        "tone": "red"
+       }
+      ]
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "The razor feels like the whole price. It's only the entry ticket.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "price": "$5",
+      "art": "scissors",
+      "tags": [
+       {
+        "text": "BOUGHT ONCE",
+        "tone": "dark"
+       },
+       {
+        "text": "ENTRY TICKET",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Blades",
+      "sub": "Throwaway",
+      "art": "package",
+      "tags": [
+       {
+        "text": "AGAIN AND AGAIN",
+        "tone": "red"
+       }
+      ],
+      "price": "KEEP PAYING"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: what will blades cost me?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor set",
+      "sub": "King C. Gillette",
+      "price": "$5",
+      "art": "scissors",
+      "tags": [
+       {
+        "text": "BOUGHT ONCE",
+        "tone": "dark"
+       },
+       {
+        "text": "ENTRY TICKET",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Blades",
+      "sub": "Throwaway",
+      "art": "package",
+      "tags": [
+       {
+        "text": "AGAIN AND AGAIN",
+        "tone": "red"
+       },
+       {
+        "text": "TOTAL COST?",
+        "tone": "blue"
+       }
+      ],
+      "price": "KEEP PAYING"
+     }
+    ],
+    "point": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "say": "The next year, 90,884 razors sold. Each one needed blades.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SECOND YEAR",
+    "text": "90,884 RAZORS SOLD",
+    "tags": [
+     {
+      "text": "EACH ONE NEEDS BLADES",
+      "tone": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Selling the handle to sell refills: that's razor and blades.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "BUY ONCE, PAY FOREVER",
+    "text": "RAZOR AND BLADES"
+   }
+  },
+  {
+   "say": "A pod coffee machine: $19. Feels like a deal.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Pod machine",
+      "price": "$19",
+      "art": "coffee"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "DAY ONE",
+     "AGAIN AND AGAIN"
+    ]
+   }
+  },
+  {
+   "say": "Then pods: $8 a box. Again and again, like blades.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Pod machine",
+      "price": "$19",
+      "art": "coffee"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Pod machine",
+      "price": "$19",
+      "art": "coffee"
+     },
+     {
+      "title": "Box of pods",
+      "price": "$8",
+      "art": "package",
+      "priceRed": true,
+      "top": {
+       "text": "AGAIN",
+       "tone": "red"
+      }
+     }
+    ],
+    "labels": [
+     "DAY ONE",
+     "AGAIN AND AGAIN"
+    ]
+   }
+  },
+  {
+   "say": "Buying the handle? Count the refills too.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "BUYING THE HANDLE?",
+    "text": "COUNT THE REFILLS TOO"
+   }
+  },
+  {
+   "say": "What refill do you keep buying?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

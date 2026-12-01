@@ -1,0 +1,280 @@
+{
+ "id": "ninety-nine-cents",
+ "case": "99.99 CENTS",
+ "title": "The price that barely went up",
+ "caption": "A price can rise and still look almost the same.",
+ "source": "Los Angeles Times (2008); NPR (2024)",
+ "beats": [
+  {
+   "say": "Ever missed a price going up?",
+   "scene": "Hero",
+   "props": {
+    "art": "tag",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "DID IT GO UP?",
+    "sub": "LOOKS THE SAME"
+   }
+  },
+  {
+   "say": "Same tag, same shelf. You never check the number.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AT THE SHOP",
+    "text": "SAME TAG, SAME SHELF"
+   }
+  },
+  {
+   "say": "99 Cents Only Stores opened in 1982.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The chain's top price was the name. Nothing cost more.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "For 26 years, that price never moved.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store",
+      "tags": [
+       {
+        "text": "26 YEARS",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2008, it finally went up. To 99.99 cents.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store"
+     },
+     {
+      "title": "New top price",
+      "sub": "From 2008",
+      "price": "99.99 CENTS",
+      "art": "tag"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "The increase: 0.99 cents. Not even one cent.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE INCREASE",
+    "text": "LESS THAN ONE CENT"
+   }
+  },
+  {
+   "say": "Why so tiny? The price still starts the same.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store"
+     },
+     {
+      "title": "New top price",
+      "sub": "From 2008",
+      "price": "99.99 CENTS",
+      "art": "tag",
+      "tags": [
+       {
+        "text": "STILL STARTS 99",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "Your eye stops at the start. The change hides at the end.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store"
+     },
+     {
+      "title": "New top price",
+      "sub": "From 2008",
+      "price": "99.99 CENTS",
+      "art": "tag",
+      "tags": [
+       {
+        "text": "STILL STARTS 99",
+        "tone": "dark"
+       }
+      ]
+     }
+    ],
+    "point": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: did the price go up?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Top price",
+      "sub": "Since 1982",
+      "price": "99 CENTS",
+      "art": "store"
+     },
+     {
+      "title": "New top price",
+      "sub": "From 2008",
+      "price": "99.99 CENTS",
+      "art": "tag",
+      "tags": [
+       {
+        "text": "STILL STARTS 99",
+        "tone": "dark"
+       },
+       {
+        "text": "WENT UP?",
+        "tone": "blue"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Prices ending in 99 have a name: charm pricing.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SAME ENDING, NEW PRICE",
+    "text": "CHARM PRICING"
+   }
+  },
+  {
+   "say": "A sandwich tagged $5.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sandwich",
+      "price": "$5",
+      "art": "sandwich"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "ROUND",
+     "ENDS IN 99"
+    ]
+   }
+  },
+  {
+   "say": "Now tag it $4.99. Feels like four. Just 1 cent less.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sandwich",
+      "price": "$5",
+      "art": "sandwich"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Sandwich",
+      "price": "$5",
+      "art": "sandwich"
+     },
+     {
+      "title": "Sandwich",
+      "price": "$4.99",
+      "art": "sandwich",
+      "badge": {
+       "text": "FEELS CHEAPER",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "ROUND",
+     "ENDS IN 99"
+    ]
+   }
+  },
+  {
+   "say": "Price ends in nines? Round it up first.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "ENDS IN 99?",
+    "text": "ROUND IT UP FIRST"
+   }
+  },
+  {
+   "say": "Which price tag fooled you this week?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

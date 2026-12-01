@@ -1,0 +1,274 @@
+{
+ "id": "dollar-shave-club",
+ "case": "THE $1 RAZOR",
+ "title": "The tiny price that never stops",
+ "caption": "A tiny monthly price turns one sale into a habit.",
+ "source": "TechCrunch, NBC News (2012); Fortune (2016)",
+ "beats": [
+  {
+   "say": "Ever signed up because the price looked too small to matter?",
+   "scene": "Hero",
+   "props": {
+    "art": "mail",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "TOO SMALL?",
+    "sub": "OR A HABIT?"
+   }
+  },
+  {
+   "say": "One dollar feels like nothing.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "ONLY ONE DOLLAR",
+    "text": "FEELS LIKE NOTHING"
+   }
+  },
+  {
+   "say": "In 2012, Dollar Shave Club began mailing blades to subscribers.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "art": "mail"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Plans began at $1 a month.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "price": "$1 A MONTH",
+      "art": "mail"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Plus $2 shipping. So really $3, every month.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "price": "$1 A MONTH",
+      "art": "mail"
+     },
+     {
+      "title": "Shipping",
+      "sub": "Every box",
+      "price": "$2",
+      "art": "truck"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "12,000 people signed up in 48 hours.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "RIGHT AFTER LAUNCH",
+    "text": "12,000 SIGN-UPS",
+    "tags": [
+     {
+      "text": "IN 48 HOURS",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why so small? The dollar isn't the sale. The habit is.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "price": "$1 A MONTH",
+      "art": "mail",
+      "tags": [
+       {
+        "text": "A HABIT",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Shipping",
+      "sub": "Every box",
+      "price": "$2",
+      "art": "truck"
+     }
+    ]
+   },
+   "mode": "blueprint"
+  },
+  {
+   "say": "You decide once. Then it repeats without asking.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "price": "$1 A MONTH",
+      "art": "mail",
+      "tags": [
+       {
+        "text": "A HABIT",
+        "tone": "dark"
+       },
+       {
+        "text": "EVERY MONTH",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Shipping",
+      "sub": "Every box",
+      "price": "$2",
+      "art": "truck"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: what does a year cost?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Razor blades",
+      "sub": "Mailed monthly",
+      "price": "$1 A MONTH",
+      "art": "mail",
+      "tags": [
+       {
+        "text": "A HABIT",
+        "tone": "dark"
+       },
+       {
+        "text": "WHOLE YEAR?",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Shipping",
+      "sub": "Every box",
+      "price": "$2",
+      "art": "truck"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2016, Unilever bought Dollar Shave Club for a reported $1 billion.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "UNILEVER, 2016",
+    "text": "$1 BILLION, REPORTED"
+   }
+  },
+  {
+   "say": "A tiny price that repeats is called subscription pricing.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SMALL, BUT IT REPEATS",
+    "text": "SUBSCRIPTION PRICING"
+   }
+  },
+  {
+   "say": "One app at $3 a month.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "One app",
+      "price": "$3",
+      "art": "smartphone"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "ONE",
+     "FIVE"
+    ]
+   }
+  },
+  {
+   "say": "Five of them: $15 every month. Still feels like nothing?",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "One app",
+      "price": "$3",
+      "art": "smartphone"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "One app",
+      "price": "$3",
+      "art": "smartphone"
+     },
+     {
+      "title": "Five apps",
+      "price": "$15",
+      "art": "smartphone",
+      "priceRed": true,
+      "top": {
+       "text": "ADDS UP",
+       "tone": "red"
+      }
+     }
+    ],
+    "labels": [
+     "ONE",
+     "FIVE"
+    ]
+   }
+  },
+  {
+   "say": "Small monthly price? Check the yearly total.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SMALL MONTHLY PRICE?",
+    "text": "CHECK THE YEARLY TOTAL"
+   }
+  },
+  {
+   "say": "Which tiny subscription are you still paying for?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
