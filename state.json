@@ -1,5 +1,5 @@
 {
- "next_ep": 25,
+ "next_ep": 26,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -24,7 +24,8 @@
   "wendys-dynamic-pricing",
   "moviepass-unlimited",
   "hotel-sites-scarcity",
-  "dollar-tree-price"
+  "dollar-tree-price",
+  "gillette-blades"
  ],
  "episodes": {
   "1": {
@@ -389,7 +390,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-11-21T07:24:00+00:00"
+  },
+  "25": {
+   "id": "gillette-blades",
+   "title": "The razor that sold the blades",
+   "posted_at": "2026-12-02T16:55:00+00:00",
+   "release": "ep-025",
+   "author": "claude-bank",
+   "text": "The handle is a one-time buy. The blades keep costing.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-025/025-gillette-blades.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-03T07:03:00+00:00"
   }
  },
- "buffer_last_due": "2026-11-21T07:24:00+00:00"
+ "buffer_last_due": "2026-12-03T07:03:00+00:00"
 }
