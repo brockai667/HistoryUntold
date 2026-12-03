@@ -1,5 +1,5 @@
 {
- "next_ep": 26,
+ "next_ep": 27,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -25,7 +25,8 @@
   "moviepass-unlimited",
   "hotel-sites-scarcity",
   "dollar-tree-price",
-  "gillette-blades"
+  "gillette-blades",
+  "columbia-house-penny"
  ],
  "episodes": {
   "1": {
@@ -405,7 +406,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-03T07:03:00+00:00"
+  },
+  "26": {
+   "id": "columbia-house-penny",
+   "title": "The club that billed your silence",
+   "posted_at": "2026-12-03T21:04:12+00:00",
+   "release": "ep-026",
+   "author": "claude-bank",
+   "text": "Ever grabbed a free trial and then forgot to cancel?\nA penny up front can hide the real bill.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-026/026-columbia-house-penny.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-04T07:17:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-03T07:03:00+00:00"
+ "buffer_last_due": "2026-12-04T07:17:00+00:00"
 }
