@@ -1,5 +1,5 @@
 {
- "next_ep": 27,
+ "next_ep": 28,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -26,7 +26,8 @@
   "hotel-sites-scarcity",
   "dollar-tree-price",
   "gillette-blades",
-  "columbia-house-penny"
+  "columbia-house-penny",
+  "spirit-bag-fees"
  ],
  "episodes": {
   "1": {
@@ -421,7 +422,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-04T07:17:00+00:00"
+  },
+  "27": {
+   "id": "spirit-bag-fees",
+   "title": "The bag that cost more later",
+   "posted_at": "2026-12-04T10:44:33+00:00",
+   "release": "ep-027",
+   "author": "claude-bank",
+   "text": "Ever booked a cheap flight and then hated checkout?\nThe base fare is only the start.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-027/027-spirit-bag-fees.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-05T07:05:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-04T07:17:00+00:00"
+ "buffer_last_due": "2026-12-05T07:05:00+00:00"
 }
