@@ -1,5 +1,5 @@
 {
- "next_ep": 28,
+ "next_ep": 29,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -27,7 +27,8 @@
   "dollar-tree-price",
   "gillette-blades",
   "columbia-house-penny",
-  "spirit-bag-fees"
+  "spirit-bag-fees",
+  "dollar-shave-club"
  ],
  "episodes": {
   "1": {
@@ -437,7 +438,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-05T07:05:00+00:00"
+  },
+  "28": {
+   "id": "dollar-shave-club",
+   "title": "The tiny price that never stops",
+   "posted_at": "2026-12-05T02:58:57+00:00",
+   "release": "ep-028",
+   "author": "claude-bank",
+   "text": "A tiny monthly price turns one sale into a habit.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-028/028-dollar-shave-club.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-06T07:18:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-05T07:05:00+00:00"
+ "buffer_last_due": "2026-12-06T07:18:00+00:00"
 }
