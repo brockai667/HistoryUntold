@@ -1,5 +1,5 @@
 {
- "next_ep": 29,
+ "next_ep": 30,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -28,7 +28,8 @@
   "gillette-blades",
   "columbia-house-penny",
   "spirit-bag-fees",
-  "dollar-shave-club"
+  "dollar-shave-club",
+  "ninety-nine-cents"
  ],
  "episodes": {
   "1": {
@@ -453,7 +454,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-06T07:18:00+00:00"
+  },
+  "29": {
+   "id": "ninety-nine-cents",
+   "title": "The price that barely went up",
+   "posted_at": "2026-12-06T02:26:55+00:00",
+   "release": "ep-029",
+   "author": "claude-bank",
+   "text": "A price can rise and still look almost the same.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-029/029-ninety-nine-cents.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-07T07:14:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-06T07:18:00+00:00"
+ "buffer_last_due": "2026-12-07T07:14:00+00:00"
 }
