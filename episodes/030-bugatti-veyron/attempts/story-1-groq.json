@@ -1,0 +1,69 @@
+{
+ "model": "groq:openai/gpt-oss-120b",
+ "errors": [
+  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "spoken words total 167, need 85-150 (aim for 115-135; pauses add about 15%)"
+ ],
+ "plan": {
+  "paradox": "Bugatti sells a halo car. And it loses money on each.",
+  "odd_fact": "Analyst Max Warburton said Volkswagen lost €4.6 million on every Veyron. Sounds absurd.",
+  "twist": "It fuels the brand myth.",
+  "cause": "The premium halo car creates a halo effect that justifies the loss and drives sales of other models.",
+  "everyday": "watchmaker: $5,000 limited piece, $2,500 classic, $1,200 everyday; café: $30 rare bean brew, $20 specialty, $8 regular cup; premium looks indulgent, making the middle price feel smart",
+  "rule": "Watch for halo tricks hidden in headline prices. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "Bugatti sells a halo car. And it loses money on each."
+  },
+  {
+   "scene": "PriceList",
+   "say": "A limited-edition hypercar, the ultimate status symbol."
+  },
+  {
+   "scene": "PriceList",
+   "say": "A slightly less exclusive model, still exotic but more practical."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The entry-level sports sedan, the one most buyers can afford."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Analyst Max Warburton said Volkswagen lost €4.6 million on every Veyron. Sounds absurd."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But the loss builds the brand's halo, driving sales of every other model."
+  },
+  {
+   "scene": "Statement",
+   "say": "The halo car costs €1 million, yet each sale drags €4.6 million into the books."
+  },
+  {
+   "scene": "Anchor",
+   "say": "With only 450 units sold, the loss is a marketing expense, not a profit goal."
+  },
+  {
+   "scene": "Views",
+   "say": "The myth boosts demand for cheaper Bugatti models and for VW's broader lineup."
+  },
+  {
+   "scene": "Compare",
+   "say": "You see it everywhere: a watchmaker offers a $5,000 limited piece, a $2,500 classic, and a $1,200 everyday watch."
+  },
+  {
+   "scene": "Compare",
+   "say": "A café sells a $30 rare bean brew, a $20 specialty, and an $8 regular cup."
+  },
+  {
+   "scene": "Compare",
+   "say": "The premium option looks indulgent, so the middle price feels like a smart compromise."
+  },
+  {
+   "scene": "Outro",
+   "say": "Watch for halo tricks hidden in headline prices. Follow for more."
+  }
+ ]
+}

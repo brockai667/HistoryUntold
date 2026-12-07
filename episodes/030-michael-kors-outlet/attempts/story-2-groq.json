@@ -1,0 +1,65 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beats 5,7 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "beat 10 Compare: Compare must not mention \"MSRP\" (no brands, no case names)"
+ ],
+ "plan": {
+  "paradox": "Michael Kors outlet tags hide a phantom price that tricks shoppers",
+  "odd_fact": "One tag lists jeans: MSRP $120, outlet $99.99. Looks useless",
+  "twist": "But it does a job: MSRP makes the outlet price seem cheap",
+  "cause": "The trick works because price anchors shoppers, making real price cheap",
+  "everyday": "Bakery lists croissants: MSRP $12, sale $9.99; lists coffee: MSRP $5, sale $4.50. Because bakery's $12 pulls coffee's $5 into view, coffee feels a steal",
+  "rule": "If a price never gets paid, ignore the phantom. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "Michael Kors outlet tags hide a phantom price that tricks shoppers."
+  },
+  {
+   "scene": "PriceList",
+   "say": "First card lists jeans with a bold 'MSRP' beside a lower price."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Second card shows a jacket, again 'MSRP' next to a cheaper tag."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Third card presents a tote bag, the same pattern repeats."
+  },
+  {
+   "scene": "PriceList",
+   "say": "One tag lists jeans: MSRP $120, outlet $99.99. Looks useless."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job: MSRP makes the outlet price seem cheap."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Michael Kors agreed to replace 'MSRP' with 'Value' drop it, after paying $4.88 million."
+  },
+  {
+   "scene": "Statement",
+   "say": "The trick works because price anchors shoppers, making real price cheap."
+  },
+  {
+   "scene": "Compare",
+   "say": "You see it."
+  },
+  {
+   "scene": "Compare",
+   "say": "Bakery lists croissants: MSRP $12, sale $9.99; lists coffee: MSRP $5, sale $4.50."
+  },
+  {
+   "scene": "Compare",
+   "say": "Because bakery's $12 pulls coffee's $5 into view, coffee feels a steal."
+  },
+  {
+   "scene": "Outro",
+   "say": "If a price never gets paid, ignore the phantom. Follow for more."
+  }
+ ]
+}

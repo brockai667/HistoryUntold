@@ -1,0 +1,67 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beat 5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "beat 7 Statement: number 17 is not in the case facts",
+  "spoken words total 171, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "number 120 is spoken in 3 beats (5, 7, 9) - max 2, the card already shows it"
+ ],
+ "plan": {
+  "paradox": "A price tag pretends a higher cost, and the real price hides.",
+  "odd_fact": "The jeans card shows $120 MSRP next to $99.99, and looks useless.",
+  "twist": "But it does a job.",
+  "cause": "The $120 reference tricks shoppers into thinking they save 17%, so the $99.99 feels like a steal.",
+  "everyday": "Gym: Basic $40, Premium $70, Elite $120  -  the $120 appears first, making the $70 seem smart. Coffee shop: Latte $3, Cappuccino $4, Espresso $5  -  the $5 is shown first, so the $4 latte looks good. The pushed option now feels reasonable because the high price sets a reference point.",
+  "rule": "A crossed-out price only counts if someone once paid it. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "A price tag pretends a higher cost, and the real price hides."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The first card shows a jacket with a bold tag that claims a high cost."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The next card lists the same jacket at a lower price, but the high tag still sits beside it."
+  },
+  {
+   "scene": "PriceList",
+   "say": "A third card displays a different item, priced modestly, with no high-cost tag."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The jeans card shows $120 MSRP next to $99.99, and looks useless."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job."
+  },
+  {
+   "scene": "Statement",
+   "say": "The $120 reference tricks shoppers into thinking they save 17%, so the $99.99 feels like a steal."
+  },
+  {
+   "scene": "Views",
+   "say": "The illusion of value makes the lower price feel like a steal, pushing sales."
+  },
+  {
+   "scene": "Compare",
+   "say": "Gym: Basic $40, Premium $70, Elite $120 - the $120 appears first, making the $70 seem smart."
+  },
+  {
+   "scene": "Compare",
+   "say": "Coffee shop: Latte $3, Cappuccino $4, Espresso $5 - the $5 is shown first, so the $4 latte looks good."
+  },
+  {
+   "scene": "Compare",
+   "say": "The pushed option now feels reasonable because the high price sets a reference point."
+  },
+  {
+   "scene": "Outro",
+   "say": "A crossed-out price only counts if someone once paid it. Follow for more."
+  }
+ ]
+}

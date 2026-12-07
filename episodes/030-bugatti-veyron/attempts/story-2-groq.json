@@ -1,0 +1,65 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beats 2,5 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "spoken words total 153, need 85-150 (aim for 115-135; pauses add about 15%)"
+ ],
+ "plan": {
+  "paradox": "The Bugatti Veyron costs a fortune and still loses money. And Volkswagen keeps it.",
+  "odd_fact": "Bugatti sold only 450 cars between 2005 and 2015. Looks like a mistake.",
+  "twist": "But it does a job: it keeps the brand alive.",
+  "cause": "The high price makes the car a halo, attracting attention and justifying premium for other models.",
+  "everyday": "Café: $5 coffee, $5 latte, $25 signature blend  -  the latte feels smart. Gym: $10 class, $10 personal session, $50 monthly pass  -  the pass feels smart. Hotel: $100 room, $100 suite, $300 penthouse  -  the suite feels smart.",
+  "rule": "Use a high-price halo to boost the whole lineup. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "The Bugatti Veyron costs a fortune and still loses money. And Volkswagen keeps it."
+  },
+  {
+   "scene": "PriceList",
+   "say": "First, you get the plain Veyron, a 16-cylinder beast, no extras."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Second, a Veyron with a limited-edition package, same engine, extra chrome."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Third, a Veyron with a racing kit, same engine, more power."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Bugatti sold only 450 cars between 2005 and 2015. Looks like a mistake."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job: it keeps the brand alive."
+  },
+  {
+   "scene": "Statement",
+   "say": "The high price makes the Veyron a halo, drawing attention to all Bugatti models."
+  },
+  {
+   "scene": "Views",
+   "say": "People see the Veyron, they think Bugatti is elite, and they're willing to pay more for the rest."
+  },
+  {
+   "scene": "Compare",
+   "say": "Café: $5 coffee, $5 latte, $25 signature blend - the latte feels smart."
+  },
+  {
+   "scene": "Compare",
+   "say": "Gym: $10 class, $10 personal session, $50 monthly pass - the pass feels smart."
+  },
+  {
+   "scene": "Compare",
+   "say": "Hotel: $100 room, $100 suite, $300 penthouse - the suite feels smart."
+  },
+  {
+   "scene": "Outro",
+   "say": "Use a high-price halo to boost the whole lineup. Follow for more."
+  }
+ ]
+}

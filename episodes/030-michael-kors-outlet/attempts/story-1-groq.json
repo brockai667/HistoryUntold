@@ -1,0 +1,69 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beats 2,3,4 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "beat 10 Compare: say has 29 words (need 3-20)",
+  "spoken words total 161, need 85-150 (aim for 115-135; pauses add about 15%)",
+  "beat 12 Outro: repeats the phrase \"price that never gets paid\" from beat 7",
+  "number 99.99 is spoken in 3 beats (2, 3, 8) - max 2, the card already shows it",
+  "number 120 is spoken in 6 beats (2, 3, 4, 8, 9, 10) - max 2, the card already shows it"
+ ],
+ "plan": {
+  "paradox": "Michael Kors outlet tags show a made-up price. And the real price hides.",
+  "odd_fact": "A phantom MSRP. Looks like a mistake.",
+  "twist": "But it does a job. It pulls the real price up.",
+  "cause": "The trick is a reference price that never gets paid. Because the $120 is never reached, the $99.99 feels like a bargain. The $120 becomes an anchor that makes the outlet price seem cheaper.",
+  "everyday": "A bakery lists a loaf for $3, a sandwich for $5, and a cake for $120. The cake is the decoy; the sandwich feels reasonable next to the $120. Now the sandwich seems smart, even though it's still more than the loaf.",
+  "rule": "Never trust a price that never gets paid. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "Michael Kors outlet tags show a made-up price. And the real price hides."
+  },
+  {
+   "scene": "PriceList",
+   "say": "On the card, a pair of jeans lists an MSRP of $120 and sells for $99.99."
+  },
+  {
+   "scene": "PriceList",
+   "say": "That $99.99 is the only price you pay; the $120 never existed."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The $120 is just a phantom, a figure that never appeared on a paid receipt."
+  },
+  {
+   "scene": "PriceList",
+   "say": "A phantom MSRP. Looks like a mistake."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job. It pulls the real price up."
+  },
+  {
+   "scene": "Statement",
+   "say": "The trick is a reference price that never gets paid."
+  },
+  {
+   "scene": "Anchor",
+   "say": "Because the $120 is never reached, the $99.99 feels like a bargain."
+  },
+  {
+   "scene": "Views",
+   "say": "The $120 becomes an anchor that makes the outlet price seem cheaper."
+  },
+  {
+   "scene": "Compare",
+   "say": "A bakery lists a loaf for $3, a sandwich for $5, and a cake for $120. The cake is the decoy; the sandwich feels reasonable next to the $120."
+  },
+  {
+   "scene": "Compare",
+   "say": "Now the sandwich seems smart, even though it's still more than the loaf."
+  },
+  {
+   "scene": "Outro",
+   "say": "Never trust a price that never gets paid. Follow for more."
+  }
+ ]
+}

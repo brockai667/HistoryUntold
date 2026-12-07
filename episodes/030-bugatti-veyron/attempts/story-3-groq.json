@@ -1,0 +1,70 @@
+{
+ "model": "groq:openai/gpt-oss-20b",
+ "errors": [
+  "beats 5,6 PriceList: no numbers or prices in PriceList beats - the cards show them; say what the option means",
+  "beat 10 Compare: say has 31 words (need 3-20)",
+  "spoken words total 209, need 85-150 (aim for 115-135; pauses add about 15%)"
+ ],
+ "plan": {
+  "paradox": "The Veyron costs a million euros, yet it loses millions per car.",
+  "odd_fact": "Volkswagen lost €4.6 million on each Veyron.",
+  "twist": "But the loss keeps the brand elite.",
+  "cause": "The high price forces buyers to pay a premium, which feeds prestige and justifies the loss.",
+  "everyday": "A boutique hotel offers rooms at €200, €350, €500. The €350 room is the flagship; guests choose it for status, while the €200 is seen as cheap, and the €500 is too much.",
+  "rule": "When a flagship exists, the middle option feels smart. Follow for more."
+ },
+ "beats": [
+  {
+   "scene": "Hero",
+   "say": "The Veyron costs a million euros, yet it loses millions per car."
+  },
+  {
+   "scene": "PriceList",
+   "say": "First, a single-seat luxury. Second, a twin-seat coupe. Third, a convertible with a retractable roof. Fourth, a limited-edition model. Fifth, the standard Veyron."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The single-seat gives pure power, but no space. The twin offers more room, yet keeps the roar."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The convertible lets you feel the wind, but loses traction. The limited-edition has exclusive badges, yet costs the same as the standard."
+  },
+  {
+   "scene": "PriceList",
+   "say": "The standard Veyron delivers the full 1,001-horsepower engine."
+  },
+  {
+   "scene": "PriceList",
+   "say": "Volkswagen lost €4.6 million on each Veyron. Sounds like a mistake."
+  },
+  {
+   "scene": "PriceList",
+   "say": "But it does a job: it keeps the brand elite."
+  },
+  {
+   "scene": "Statement",
+   "say": "The €1 million price forces buyers to accept the loss as a status symbol."
+  },
+  {
+   "scene": "Anchor",
+   "say": "The €1 million price feels absurd alone, but the flagship justifies it."
+  },
+  {
+   "scene": "Compare",
+   "say": "A boutique hotel offers rooms at €200, €350, €500. The €350 room is the flagship; guests choose it for status, while the €200 is cheap, and the €500 is too much."
+  },
+  {
+   "scene": "Compare",
+   "say": "In cafés, a latte costs €3, €5, €7. The €5 latte is the flagship; it feels premium yet reasonable."
+  },
+  {
+   "scene": "Compare",
+   "say": "Because the flagship is surrounded by a cheaper and a more expensive option, the middle price feels smart."
+  },
+  {
+   "scene": "Outro",
+   "say": "When a flagship exists, the middle option feels smart. Follow for more."
+  }
+ ]
+}
