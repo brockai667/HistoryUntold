@@ -1,0 +1,66 @@
+{
+ "id": "pink-tax-nyc",
+ "case": "THE PINK TAX",
+ "title": "The price of the pink version",
+ "caption": "New York City compared men's and women's versions of similar products. Guess which cost more.",
+ "source": "NYC Consumer Affairs, From Cradle to Cane (2015)",
+ "beats": [
+  {"say": "Ever checked if the men's version of your shampoo is cheaper?", "scene": "Hero",
+   "props": {"art": "droplets", "tag": {"text": "CHECK THE SHELF", "tone": "yellow"}, "title": "SAME SHAMPOO?", "sub": "DIFFERENT PRICE?"}},
+  {"say": "Almost the same bottle. Not the same price.", "scene": "Statement",
+   "props": {"kicker": "IN THE SHAMPOO AISLE", "text": "ALMOST THE SAME BOTTLE"}},
+  {"say": "In 2015, New York City's consumer agency compared 794 products.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"}]}},
+  {"say": "Similar products. One for men, one for women.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "art": "tag"},
+    {"title": "Women's version", "sub": "Similar product", "art": "flower-2"}]}},
+  {"say": "On average, the women's version cost 7 percent more.", "scene": "PriceList",
+   "props": {"slots": 3, "point": [1, 2], "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "price": "PRICE", "art": "tag"},
+    {"title": "Women's version", "sub": "Similar product", "price": "PRICE + MORE", "priceRed": true, "art": "flower-2", "tags": [{"text": "7% MORE", "tone": "red"}]}]}},
+  {"say": "For personal care products, it was 13 percent more.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "price": "PRICE", "art": "tag"},
+    {"title": "Women's version", "sub": "Similar product", "price": "PRICE + MORE", "priceRed": true, "art": "flower-2", "tags": [{"text": "7% MORE", "tone": "red"}, {"text": "CARE: 13% MORE", "tone": "dark"}]}]}},
+  {"say": "Women's versions cost more 42 percent of the time. Men's, 18 percent.", "scene": "Crowd",
+   "props": {"job": "WHICH VERSION COST MORE?", "total": 100, "options": [
+    {"label": "Women's more", "art": "flower-2", "value": 42},
+    {"label": "Men's more", "art": "tag", "value": 18}]}},
+  {"say": "Girls' toys and accessories cost more 55 percent of the time. Boys', 8.", "scene": "Crowd",
+   "props": {"job": "TOYS: WHICH COST MORE?", "total": 100, "options": [
+    {"label": "Girls' more", "art": "gift", "value": 55},
+    {"label": "Boys' more", "art": "gamepad-2", "value": 8}]}},
+  {"say": "So the price can depend on who it's for.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "price": "PRICE", "art": "tag"},
+    {"title": "Women's version", "sub": "Similar product", "price": "PRICE + MORE", "priceRed": true, "art": "flower-2", "tags": [{"text": "7% MORE", "tone": "red"}, {"text": "CARE: 13% MORE", "tone": "dark"}, {"text": "WHO IT'S FOR", "tone": "yellow"}]}]}},
+  {"say": "It only works if you never compare.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "point": [2, 1], "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "price": "PRICE", "art": "tag", "tags": [{"text": "NEVER COMPARED", "tone": "blue"}]},
+    {"title": "Women's version", "sub": "Similar product", "price": "PRICE + MORE", "priceRed": true, "art": "flower-2", "tags": [{"text": "7% MORE", "tone": "red"}, {"text": "CARE: 13% MORE", "tone": "dark"}, {"text": "WHO IT'S FOR", "tone": "yellow"}]}]}},
+  {"say": "When did you last check the other version?", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "cards": [
+    {"title": "794 products", "sub": "New York City, 2015", "art": "shopping-cart"},
+    {"title": "Men's version", "sub": "Similar product", "price": "PRICE", "art": "tag", "tags": [{"text": "NEVER COMPARED", "tone": "blue"}, {"text": "LAST CHECKED?", "tone": "yellow"}]},
+    {"title": "Women's version", "sub": "Similar product", "price": "PRICE + MORE", "priceRed": true, "art": "flower-2", "tags": [{"text": "7% MORE", "tone": "red"}, {"text": "CARE: 13% MORE", "tone": "dark"}, {"text": "WHO IT'S FOR", "tone": "yellow"}]}]}},
+  {"say": "People call it the pink tax.", "scene": "Statement",
+   "props": {"kicker": "SAME THING, HIGHER PRICE", "text": "THE PINK TAX"}},
+  {"say": "A men's razor pack: $8.", "scene": "Compare",
+   "props": {"before": [{"title": "Men's razors", "price": "$8", "art": "scissors"}, null],
+    "after": [null, null], "labels": ["HIS SHELF", "HER SHELF"]}},
+  {"say": "The women's one, same blades: $9.", "scene": "Compare",
+   "props": {"before": [{"title": "Men's razors", "price": "$8", "art": "scissors"}, null],
+    "after": [{"title": "Men's razors", "price": "$8", "art": "scissors"},
+     {"title": "Women's razors", "price": "$9", "art": "flower-2", "badge": {"text": "SAME BLADES", "tone": "yellow"}}], "labels": ["HIS SHELF", "HER SHELF"]}},
+  {"say": "Same product? Check the other shelf first.", "scene": "Statement",
+   "props": {"kicker": "SAME PRODUCT?", "text": "CHECK THE OTHER SHELF FIRST"}},
+  {"say": "What costs more in your version?", "scene": "Outro", "props": {}}
+ ]
+}

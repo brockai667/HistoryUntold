@@ -1,0 +1,58 @@
+{
+ "id": "hp-printer-ink",
+ "case": "THE LOCKED PRINTER",
+ "title": "The printer that said no",
+ "caption": "HP printers began rejecting cartridges with non-HP chips. Italy fined HP for not making that clear at purchase.",
+ "source": "AGCM (2020); Euroconsumers (2022); The Register",
+ "beats": [
+  {"say": "Ever tried a cheaper ink cartridge and your printer said no?", "scene": "Hero",
+   "props": {"art": "printer", "tag": {"text": "INK RUN", "tone": "yellow"}, "title": "CHEAPER INK?", "sub": "PRINTER SAYS NO"}},
+  {"say": "You own the printer. It still picks your ink.", "scene": "Statement",
+   "props": {"kicker": "AT YOUR DESK", "text": "IT PICKS YOUR INK"}},
+  {"say": "From September 2016, HP used a feature called Dynamic Security.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}]}]}},
+  {"say": "It made printers reject cartridges with non-HP chips.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"}]}},
+  {"say": "Cartridges with HP chips still worked.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"},
+    {"title": "HP-chip cartridge", "sub": "Still works", "art": "droplets", "tags": [{"text": "ACCEPTED", "tone": "green"}]}]}},
+  {"say": "A printer is bought once. Ink is bought again and again.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "point": [0, 2], "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "price": "BOUGHT ONCE", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"},
+    {"title": "HP-chip cartridge", "sub": "Still works", "price": "AGAIN, AGAIN", "art": "droplets", "tags": [{"text": "ACCEPTED", "tone": "green"}]}]}},
+  {"say": "At the shop, you compare printers. Not ink.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "price": "BOUGHT ONCE", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}, {"text": "COMPARED", "tone": "blue"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"},
+    {"title": "HP-chip cartridge", "sub": "Still works", "price": "AGAIN, AGAIN", "art": "droplets", "tags": [{"text": "ACCEPTED", "tone": "green"}, {"text": "NOT COMPARED", "tone": "yellow"}]}]}},
+  {"say": "So you skip the question: which cartridges will this printer accept?", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "point": [2, 0], "cards": [
+    {"title": "HP printer", "sub": "From September 2016", "price": "BOUGHT ONCE", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}, {"text": "COMPARED", "tone": "blue"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"},
+    {"title": "HP-chip cartridge", "sub": "Still works", "price": "AGAIN, AGAIN", "art": "droplets", "tags": [{"text": "ACCEPTED", "tone": "green"}, {"text": "NOT COMPARED", "tone": "yellow"}, {"text": "WHICH ONES FIT?", "tone": "blue"}]}]}},
+  {"say": "In 2020, Italy's competition authority fined HP 10 million euros.", "scene": "Statement",
+   "props": {"kicker": "ITALY, 2020", "text": "€10 MILLION FINE"}},
+  {"say": "The authority said cartridge limits were not made clear at purchase.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "HP printer", "sub": "At purchase", "art": "printer", "tags": [{"text": "DYNAMIC SECURITY", "tone": "dark"}, {"text": "LIMITS NOT CLEAR", "tone": "yellow"}]},
+    {"title": "Other cartridge", "sub": "Non-HP chip", "art": "droplets", "stamp": "REJECTED"}]}},
+  {"say": "Tying the refill to the machine has a name: lock-in.", "scene": "Statement",
+   "props": {"kicker": "REFILL TIED TO MACHINE", "text": "LOCK-IN"}},
+  {"say": "A soap dispenser: $6. Easy buy.", "scene": "Compare",
+   "props": {"before": [{"title": "Soap dispenser", "price": "$6", "art": "droplets"}, null],
+    "after": [null, null], "labels": ["THE MACHINE", "THE REFILLS"]}},
+  {"say": "But only its own $5 refills fit. Any other? The dispenser says no.", "scene": "Compare",
+   "props": {"before": [{"title": "Soap dispenser", "price": "$6", "art": "droplets"}, null],
+    "after": [{"title": "Soap dispenser", "price": "$6", "art": "droplets"},
+     {"title": "Own refill only", "price": "$5", "art": "package", "top": {"text": "NO OTHERS", "tone": "yellow"}}], "labels": ["THE MACHINE", "THE REFILLS"]}},
+  {"say": "Before the machine, price the refills.", "scene": "Statement",
+   "props": {"kicker": "BEFORE THE MACHINE", "text": "PRICE THE REFILLS"}},
+  {"say": "Which gadget locked you in?", "scene": "Outro", "props": {}}
+ ]
+}
