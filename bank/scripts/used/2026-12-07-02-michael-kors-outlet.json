@@ -1,0 +1,64 @@
+{
+ "id": "michael-kors-outlet",
+ "case": "THE MADE-UP TAG",
+ "title": "The outlet tag taken to court",
+ "caption": "A lawsuit said the bigger price on outlet tags was made up. Michael Kors denied wrongdoing and settled.",
+ "source": "Reuters (June 2015); Gattinella v. Michael Kors complaint",
+ "beats": [
+  {"say": "Ever bought outlet clothes because the tag showed a bigger price?", "scene": "Hero",
+   "props": {"art": "shopping-bag", "tag": {"text": "OUTLET TRIP", "tone": "yellow"}, "title": "REAL DISCOUNT?", "sub": "OR JUST A NUMBER?"}},
+  {"say": "Two prices, one tag. You pay the small one.", "scene": "Statement",
+   "props": {"kicker": "ON THE TAG", "text": "TWO PRICES, ONE TAG"}},
+  {"say": "A 2014 lawsuit showed a Michael Kors outlet tag.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}]}]}},
+  {"say": "The jeans showed an MSRP, a suggested price, of $120.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "art": "tag"}]}},
+  {"say": "The outlet price: $99.99.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "art": "tag"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag"}]}},
+  {"say": "The lawsuit said they were sold only in outlets.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}, {"text": "OUTLET ONLY", "tone": "blue"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "art": "tag"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag"}]}},
+  {"say": "It called the MSRP made-up.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}, {"text": "OUTLET ONLY", "tone": "blue"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "priceRed": true, "art": "tag", "stamp": "MADE UP?"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag"}]}},
+  {"say": "A big number makes the outlet price feel smart.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "point": [1, 2], "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}, {"text": "OUTLET ONLY", "tone": "blue"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "priceRed": true, "art": "tag", "stamp": "MADE UP?"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag", "tags": [{"text": "FEELS SMART", "tone": "yellow"}]}]}},
+  {"say": "So you skip the question: are these jeans worth it?", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Michael Kors outlet", "art": "shirt", "tags": [{"text": "2014 LAWSUIT", "tone": "dark"}, {"text": "OUTLET ONLY", "tone": "blue"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "priceRed": true, "art": "tag", "stamp": "MADE UP?"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag", "tags": [{"text": "FEELS SMART", "tone": "yellow"}, {"text": "WORTH IT?", "tone": "blue"}]}]}},
+  {"say": "In June 2015, Michael Kors agreed to pay $4.88 million to settle.", "scene": "Statement",
+   "props": {"kicker": "JUNE 2015", "text": "$4.88 MILLION SETTLEMENT"}},
+  {"say": "It denied wrongdoing, but agreed to drop MSRP from outlet-only tags.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Outlet jeans", "sub": "Denied wrongdoing", "art": "shirt", "tags": [{"text": "OUTLET ONLY", "tone": "blue"}]},
+    {"title": "MSRP", "sub": "Suggested price", "price": "$120", "priceRed": true, "art": "tag", "stamp": "DROPPED"},
+    {"title": "Outlet price", "sub": "What you pay", "price": "$99.99", "art": "tag"}]}},
+  {"say": "That's called a reference price.", "scene": "Statement",
+   "props": {"kicker": "SHOWN TO BE BEATEN", "text": "A REFERENCE PRICE"}},
+  {"say": "A $12 T-shirt. Looks fine.", "scene": "Compare",
+   "props": {"before": [null, {"title": "T-shirt", "price": "$12", "art": "shirt"}],
+    "after": [null, null], "labels": ["PLAIN TAG", "NEW TAG"]}},
+  {"say": "Print 'was $19' above it. Now it feels like a steal.", "scene": "Compare",
+   "props": {"before": [null, {"title": "T-shirt", "price": "$12", "art": "shirt"}],
+    "after": [{"title": "Was", "price": "$19", "art": "tag", "top": {"text": "WAS", "tone": "yellow"}},
+     {"title": "T-shirt", "price": "$12", "art": "shirt"}], "labels": ["PLAIN TAG", "NEW TAG"]}},
+  {"say": "Bigger price on the tag? Ask who ever paid it.", "scene": "Statement",
+   "props": {"kicker": "BIGGER PRICE ON THE TAG?", "text": "ASK WHO EVER PAID IT"}},
+  {"say": "Which tag got you?", "scene": "Outro", "props": {}}
+ ]
+}
