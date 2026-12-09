@@ -1,5 +1,5 @@
 {
- "next_ep": 31,
+ "next_ep": 32,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -30,7 +30,8 @@
   "spirit-bag-fees",
   "dollar-shave-club",
   "ninety-nine-cents",
-  "michael-kors-outlet"
+  "michael-kors-outlet",
+  "pink-tax-nyc"
  ],
  "episodes": {
   "1": {
@@ -485,7 +486,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-09T07:22:00+00:00"
+  },
+  "31": {
+   "id": "pink-tax-nyc",
+   "title": "The price of the pink version",
+   "posted_at": "2026-12-09T05:55:27+00:00",
+   "release": "ep-031",
+   "author": "claude-bank",
+   "text": "New York City compared men's and women's versions of similar products. Guess which cost more.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-031/031-pink-tax-nyc.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-10T07:11:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-09T07:22:00+00:00"
+ "buffer_last_due": "2026-12-10T07:11:00+00:00"
 }
