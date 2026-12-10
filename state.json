@@ -1,5 +1,5 @@
 {
- "next_ep": 32,
+ "next_ep": 33,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -31,7 +31,8 @@
   "dollar-shave-club",
   "ninety-nine-cents",
   "michael-kors-outlet",
-  "pink-tax-nyc"
+  "pink-tax-nyc",
+  "hp-printer-ink"
  ],
  "episodes": {
   "1": {
@@ -501,7 +502,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-10T07:11:00+00:00"
+  },
+  "32": {
+   "id": "hp-printer-ink",
+   "title": "The printer that said no",
+   "posted_at": "2026-12-10T09:48:29+00:00",
+   "release": "ep-032",
+   "author": "claude-bank",
+   "text": "HP printers began rejecting cartridges with non-HP chips. Italy fined HP for not making that clear at purchase.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-032/032-hp-printer-ink.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-11T07:05:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-10T07:11:00+00:00"
+ "buffer_last_due": "2026-12-11T07:05:00+00:00"
 }
