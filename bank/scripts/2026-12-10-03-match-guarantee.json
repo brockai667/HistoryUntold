@@ -1,0 +1,49 @@
+{
+ "id": "match-guarantee",
+ "case": "THE LOVE GUARANTEE",
+ "title": "The love guarantee and its conditions",
+ "caption": "The FTC said the conditions behind Match.com's free six months were not clearly disclosed. Match settled the allegations for $14 million.",
+ "source": "FTC press releases (Sept 2019, Aug 2025)",
+ "beats": [
+  {"say": "Ever signed up because of a guarantee you never read?", "scene": "Hero",
+   "props": {"art": "heart", "tag": {"text": "BE HONEST", "tone": "yellow"}, "title": "GUARANTEED?", "sub": "OR A CATCH?"}},
+  {"say": "The page says guaranteed. So you pay.", "scene": "Statement",
+   "props": {"kicker": "AT SIGN-UP", "text": "GUARANTEED, SO YOU PAY"}},
+  {"say": "In September 2019, the US Federal Trade Commission sued Match Group. It owns Match.com.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "FTC lawsuit", "sub": "September 2019", "art": "landmark", "tags": [{"text": "MATCH GROUP", "tone": "dark"}]}]}},
+  {"say": "The FTC said Match promised six months free. That was if you did not meet someone special.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "FTC lawsuit", "sub": "September 2019", "art": "landmark", "tags": [{"text": "MATCH GROUP", "tone": "dark"}]},
+    {"title": "The promise", "sub": "Six months free", "art": "gift", "tags": [{"text": "FTC SAID", "tone": "blue"}]}]}},
+  {"say": "But the FTC said the conditions were not clearly disclosed.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "FTC lawsuit", "sub": "September 2019", "art": "landmark", "tags": [{"text": "MATCH GROUP", "tone": "dark"}]},
+    {"title": "The promise", "sub": "Six months free", "art": "gift", "tags": [{"text": "FTC SAID", "tone": "blue"}]},
+    {"title": "The conditions", "sub": "Not clearly disclosed", "art": "receipt", "tags": [{"text": "FTC SAID", "tone": "blue"}]}]}},
+  {"say": "These were FTC allegations. In August 2025, Match agreed to pay $14 million to settle.", "scene": "Statement",
+   "props": {"kicker": "FTC ALLEGATIONS, AUGUST 2025", "text": "$14 MILLION TO SETTLE"}},
+  {"say": "With any guarantee, you read the promise. You skip the conditions.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "The promise", "sub": "Any guarantee", "price": "YOU READ", "art": "gift"},
+    {"title": "The conditions", "sub": "Any guarantee", "price": "YOU SKIP", "art": "receipt"}]}},
+  {"say": "You feel safe, so you stop checking.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "The promise", "sub": "Any guarantee", "price": "YOU READ", "art": "gift", "tags": [{"text": "FEELS SAFE", "tone": "green"}]},
+    {"title": "The conditions", "sub": "Any guarantee", "price": "YOU SKIP", "art": "receipt"}]}},
+  {"say": "The part you skipped has a name: the fine print.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "The promise", "sub": "Any guarantee", "price": "YOU READ", "art": "gift", "tags": [{"text": "FEELS SAFE", "tone": "green"}]},
+    {"title": "The conditions", "sub": "Any guarantee", "price": "YOU SKIP", "art": "receipt", "tags": [{"text": "THE FINE PRINT", "tone": "yellow"}]}]}},
+  {"say": "A gym pass for $19: love it or your money back.", "scene": "Compare",
+   "props": {"before": [{"title": "Gym pass", "sub": "Money-back promise", "price": "$19", "art": "dumbbell"}, null],
+    "after": [null, null], "labels": ["THE PROMISE", "THE CONDITIONS"]}},
+  {"say": "The conditions: come 3 times a week, ask in writing.", "scene": "Compare",
+   "props": {"before": [{"title": "Gym pass", "sub": "Money-back promise", "price": "$19", "art": "dumbbell"}, null],
+    "after": [{"title": "Gym pass", "sub": "Money-back promise", "price": "$19", "art": "dumbbell"},
+     {"title": "Money back if", "sub": "3 visits a week", "art": "receipt", "tags": [{"text": "ASK IN WRITING", "tone": "plain"}], "top": {"text": "FINE PRINT", "tone": "yellow"}}], "labels": ["THE PROMISE", "THE CONDITIONS"]}},
+  {"say": "See a guarantee? Read the conditions first.", "scene": "Statement",
+   "props": {"kicker": "SEE A GUARANTEE?", "text": "READ THE CONDITIONS FIRST"}},
+  {"say": "What guarantee did you never read?", "scene": "Outro", "props": {}}
+ ]
+}

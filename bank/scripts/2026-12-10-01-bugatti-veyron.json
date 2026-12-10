@@ -1,0 +1,53 @@
+{
+ "id": "bugatti-veyron",
+ "case": "THE HALO CAR",
+ "title": "Why brands build one showpiece car",
+ "caption": "One analyst estimated Volkswagen lost 4.6 million euros on every Bugatti Veyron. Bugatti rejected the estimate.",
+ "source": "Bernstein (2013) via Irish Times; Bugatti; Auto Bild",
+ "beats": [
+  {"say": "Why does the shop window show the one thing you can't afford?", "scene": "Hero",
+   "props": {"art": "car", "tag": {"text": "LOOK CLOSER", "tone": "yellow"}, "title": "CAN'T AFFORD IT?", "sub": "THAT'S THE POINT"}},
+  {"say": "You stare. Then you walk in.", "scene": "Statement",
+   "props": {"kicker": "AT THE WINDOW", "text": "YOU STARE, THEN WALK IN"}},
+  {"say": "In 2005, Bugatti presented the Veyron. It made 1,001 horsepower.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Bugatti Veyron", "sub": "Presented 2005", "art": "car", "tags": [{"text": "1,001 HP", "tone": "dark"}]}]}},
+  {"say": "At launch, a Veyron cost 1 million euros before tax.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Bugatti Veyron", "sub": "Presented 2005", "art": "car", "tags": [{"text": "1,001 HP", "tone": "dark"}]},
+    {"title": "Price at launch", "sub": "Before tax", "price": "€1 MILLION", "art": "tag"}]}},
+  {"say": "Bugatti sold the last of 450 cars in 2015.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Bugatti Veyron", "sub": "Presented 2005", "art": "car", "tags": [{"text": "1,001 HP", "tone": "dark"}]},
+    {"title": "Price at launch", "sub": "Before tax", "price": "€1 MILLION", "art": "tag"},
+    {"title": "450 cars", "sub": "Last one sold 2015", "art": "key"}]}},
+  {"say": "In 2013, analyst Max Warburton ran the numbers.", "scene": "Statement",
+   "props": {"kicker": "BERNSTEIN RESEARCH, 2013", "text": "AN ANALYST RAN THE NUMBERS"}},
+  {"say": "His estimate: owner Volkswagen lost 4.6 million euros on every Veyron.", "scene": "PriceList",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "Price at launch", "sub": "Before tax", "price": "€1 MILLION", "art": "tag"},
+    {"title": "Estimated loss", "sub": "On every car sold", "price": "€4.6 MILLION", "art": "coins", "tags": [{"text": "ESTIMATE", "tone": "yellow"}]}]}},
+  {"say": "Bugatti rejected the estimate.", "scene": "Statement",
+   "props": {"kicker": "BUGATTI'S REPLY", "text": "ESTIMATE REJECTED"}},
+  {"say": "So why build it? A showpiece can matter more than its profit.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "The showpiece", "sub": "The one you stare at", "price": "LOOKS", "art": "crown"},
+    {"title": "Everything else", "sub": "The ones you buy", "price": "SALES", "art": "key"}]}},
+  {"say": "The showpiece gets the stares. The cheaper ones get your money.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "The showpiece", "sub": "The one you stare at", "price": "LOOKS", "art": "crown"},
+    {"title": "Everything else", "sub": "The ones you buy", "price": "SALES", "art": "key"}]}},
+  {"say": "A showpiece that makes the name shine: that's a halo product.", "scene": "Statement",
+   "props": {"kicker": "ONE SHOWPIECE FOR THE NAME", "text": "A HALO PRODUCT"}},
+  {"say": "A bakery window: one giant cake, $18.", "scene": "Compare",
+   "props": {"before": [{"title": "Giant cake", "price": "$18", "art": "cake"}, null],
+    "after": [null, null], "labels": ["IN THE WINDOW", "WHAT YOU BUY"]}},
+  {"say": "You leave with a $4 slice.", "scene": "Compare",
+   "props": {"before": [{"title": "Giant cake", "price": "$18", "art": "cake"}, null],
+    "after": [{"title": "Giant cake", "price": "$18", "art": "cake"},
+     {"title": "One slice", "price": "$4", "art": "cake-slice", "top": {"text": "YOU BUY", "tone": "yellow"}}], "labels": ["IN THE WINDOW", "WHAT YOU BUY"]}},
+  {"say": "Showpiece in the window? Judge what you're buying.", "scene": "Statement",
+   "props": {"kicker": "SHOWPIECE IN THE WINDOW?", "text": "JUDGE THE ONE YOU BUY"}},
+  {"say": "What did you stare at and never buy?", "scene": "Outro", "props": {}}
+ ]
+}

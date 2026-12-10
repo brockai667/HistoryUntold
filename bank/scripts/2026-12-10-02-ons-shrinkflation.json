@@ -1,0 +1,56 @@
+{
+ "id": "ons-shrinkflation",
+ "case": "THE SHRINKING PACK",
+ "title": "The packs that quietly got smaller",
+ "caption": "The UK's statistics office counted 206 products that shrank and 79 that grew. Prices tended not to change.",
+ "source": "Office for National Statistics (January 2019)",
+ "beats": [
+  {"say": "Ever felt like your favorite snack got smaller?", "scene": "Hero",
+   "props": {"art": "package", "tag": {"text": "BE HONEST", "tone": "yellow"}, "title": "DID IT SHRINK?", "sub": "OR JUST HUNGRY?"}},
+  {"say": "Same pack. Same price. Gone faster.", "scene": "Statement",
+   "props": {"kicker": "IN YOUR KITCHEN", "text": "SAME PACK, GONE FASTER"}},
+  {"say": "The UK's Office for National Statistics tracked product sizes. It ran from September 2015 to June 2017.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "UK stats office", "sub": "Sep 2015 to Jun 2017", "art": "scale", "tags": [{"text": "TRACKED SIZES", "tone": "dark"}]}]}},
+  {"say": "It found 206 products that shrank.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "UK stats office", "sub": "Sep 2015 to Jun 2017", "art": "scale", "tags": [{"text": "TRACKED SIZES", "tone": "dark"}]},
+    {"title": "Got smaller", "sub": "Products", "price": "206", "art": "package"}]}},
+  {"say": "And only 79 that grew.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "UK stats office", "sub": "Sep 2015 to Jun 2017", "art": "scale", "tags": [{"text": "TRACKED SIZES", "tone": "dark"}]},
+    {"title": "Got smaller", "sub": "Products", "price": "206", "art": "package"},
+    {"title": "Got bigger", "sub": "Products", "price": "79", "art": "package"}]}},
+  {"say": "That is 2.6 times as many shrinking as growing.", "scene": "PriceList",
+   "props": {"slots": 3, "point": [1, 2], "cards": [
+    {"title": "UK stats office", "sub": "Sep 2015 to Jun 2017", "art": "scale", "tags": [{"text": "TRACKED SIZES", "tone": "dark"}]},
+    {"title": "Got smaller", "sub": "Products", "price": "206", "art": "package", "tags": [{"text": "2.6 TIMES", "tone": "yellow"}]},
+    {"title": "Got bigger", "sub": "Products", "price": "79", "art": "package"}]}},
+  {"say": "In 2016, 1.0 to 2.1 percent of tracked food and drink shrank.", "scene": "Statement",
+   "props": {"kicker": "FOOD AND DRINK, 2016", "text": "1.0 TO 2.1 PERCENT SHRANK"}},
+  {"say": "The strange part? When the size changed, prices tended not to change.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "Old pack", "sub": "More inside", "price": "SAME PRICE", "art": "package"},
+    {"title": "New pack", "sub": "Less inside", "price": "SAME PRICE", "art": "package"}]}},
+  {"say": "So you pay the same and get less.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "Old pack", "sub": "More inside", "price": "SAME PRICE", "art": "package"},
+    {"title": "New pack", "sub": "Less inside", "price": "SAME PRICE", "art": "package", "tags": [{"text": "YOU GET LESS", "tone": "yellow"}]}]}},
+  {"say": "You remember the price. You don't remember the weight.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "Old pack", "sub": "More inside", "price": "SAME PRICE", "art": "package"},
+    {"title": "New pack", "sub": "Less inside", "price": "SAME PRICE", "art": "package", "tags": [{"text": "YOU GET LESS", "tone": "yellow"}, {"text": "WEIGHT FORGOTTEN", "tone": "blue"}]}]}},
+  {"say": "Less inside for the same price: that's shrinkflation.", "scene": "Statement",
+   "props": {"kicker": "LESS INSIDE, SAME PRICE", "text": "SHRINKFLATION"}},
+  {"say": "A chocolate bar with 10 squares costs $2.", "scene": "Compare",
+   "props": {"before": [{"title": "Chocolate bar", "sub": "10 squares", "price": "$2", "art": "candy"}, null],
+    "after": [null, null], "labels": ["LAST YEAR", "THIS YEAR"]}},
+  {"say": "This year it has 9 squares. Same price.", "scene": "Compare",
+   "props": {"before": [{"title": "Chocolate bar", "sub": "10 squares", "price": "$2", "art": "candy"}, null],
+    "after": [{"title": "Chocolate bar", "sub": "10 squares", "price": "$2", "art": "candy"},
+     {"title": "Same bar", "sub": "9 squares", "price": "$2", "art": "candy", "top": {"text": "SMALLER", "tone": "yellow"}}], "labels": ["LAST YEAR", "THIS YEAR"]}},
+  {"say": "Check the weight on the pack, not just the price.", "scene": "Statement",
+   "props": {"kicker": "AT THE SHELF", "text": "CHECK THE WEIGHT TOO"}},
+  {"say": "Which snack of yours shrank?", "scene": "Outro", "props": {}}
+ ]
+}
