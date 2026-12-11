@@ -1,0 +1,50 @@
+{
+ "id": "radiohead-in-rainbows",
+ "case": "NAME YOUR PRICE",
+ "title": "The album with no price tag",
+ "caption": "Radiohead let fans pay what they wanted for an album. One disputed estimate says most paid nothing.",
+ "source": "comScore press release (Nov 2007); Betanews",
+ "beats": [
+  {"say": "Ever been told to pay whatever feels fair?", "scene": "Hero",
+   "props": {"art": "headphones", "tag": {"text": "YOUR CALL", "tone": "yellow"}, "title": "NO PRICE TAG?", "sub": "PAY WHAT FEELS FAIR"}},
+  {"say": "No price tag. Just an empty box.", "scene": "Statement",
+   "props": {"kicker": "AT CHECKOUT", "text": "AN EMPTY PRICE BOX"}},
+  {"say": "In October 2007, Radiohead released the album In Rainbows.", "scene": "PriceList",
+   "props": {"slots": 2, "cards": [
+    {"title": "In Rainbows", "sub": "Radiohead, 2007", "art": "headphones"}]}},
+  {"say": "Fans could download it and pay what they wanted.", "scene": "PriceList",
+   "props": {"slots": 2, "cards": [
+    {"title": "In Rainbows", "sub": "Radiohead, 2007", "price": "YOU DECIDE", "art": "headphones", "tags": [{"text": "DOWNLOAD", "tone": "dark"}]}]}},
+  {"say": "Research firm comScore estimated that 38 percent paid. 62 percent paid nothing.", "scene": "Crowd",
+   "props": {"job": "WHAT DOWNLOADERS PAID", "total": 100, "options": [
+    {"label": "Paid", "art": "coins", "value": 38},
+    {"label": "Paid nothing", "art": "gift", "value": 62}]}},
+  {"say": "By its estimate, those who paid gave $6.00 on average.", "scene": "PriceList",
+   "props": {"slots": 2, "cards": [
+    {"title": "Those who paid", "sub": "comScore estimate", "price": "$6.00", "art": "coins"}]}},
+  {"say": "Across all downloaders, the average was $2.26.", "scene": "PriceList",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "Those who paid", "sub": "comScore estimate", "price": "$6.00", "art": "coins"},
+    {"title": "All downloaders", "sub": "comScore estimate", "price": "$2.26", "art": "headphones"}]}},
+  {"say": "Radiohead's representatives called those figures wholly inaccurate.", "scene": "Statement",
+   "props": {"kicker": "RADIOHEAD'S REPLY", "text": "WHOLLY INACCURATE"}},
+  {"say": "Free to take. By that estimate, many still chose to pay.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "In Rainbows", "sub": "Radiohead, 2007", "price": "YOU DECIDE", "art": "headphones", "tags": [{"text": "FREE TO TAKE", "tone": "dark"}, {"text": "MANY STILL PAID", "tone": "yellow"}]}]}},
+  {"say": "With no price, you stop hunting for a deal. You ask what's fair.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "In Rainbows", "sub": "Radiohead, 2007", "price": "YOU DECIDE", "art": "headphones", "tags": [{"text": "FREE TO TAKE", "tone": "dark"}, {"text": "MANY STILL PAID", "tone": "yellow"}, {"text": "WHAT'S FAIR?", "tone": "blue"}]}]}},
+  {"say": "Sellers call it pay what you want.", "scene": "Statement",
+   "props": {"kicker": "YOU SET THE PRICE", "text": "PAY WHAT YOU WANT"}},
+  {"say": "A $4 coffee. Fixed price. Easy.", "scene": "Compare",
+   "props": {"before": [{"title": "Coffee", "price": "$4", "art": "coffee"}, null],
+    "after": [null, null], "labels": ["FIXED PRICE", "YOUR CALL"]}},
+  {"say": "Then the tip screen: you decide. Now it's about being fair.", "scene": "Compare",
+   "props": {"before": [{"title": "Coffee", "price": "$4", "art": "coffee"}, null],
+    "after": [{"title": "Coffee", "price": "$4", "art": "coffee"},
+     {"title": "Tip", "price": "YOU PICK", "art": "coins", "top": {"text": "YOUR CALL", "tone": "yellow"}}], "labels": ["FIXED PRICE", "YOUR CALL"]}},
+  {"say": "No price? Decide what it's worth to you first.", "scene": "Statement",
+   "props": {"kicker": "NO PRICE?", "text": "DECIDE WHAT IT'S WORTH FIRST"}},
+  {"say": "What would you have paid?", "scene": "Outro", "props": {}}
+ ]
+}
