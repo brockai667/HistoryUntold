@@ -1,0 +1,54 @@
+{
+ "id": "marriott-resort-fees",
+ "case": "THE RESORT FEE",
+ "title": "The room price before the fees",
+ "caption": "Marriott agreed to show the total price, fees included, up front. It admitted no wrongdoing.",
+ "source": "Pennsylvania AG (2021, 2023); ABA Journal",
+ "beats": [
+  {"say": "Have you ever booked a cheap room and then hated checkout?", "scene": "Hero",
+   "props": {"art": "hotel", "tag": {"text": "BE HONEST", "tone": "yellow"}, "title": "CHEAP ROOM?", "sub": "WAIT FOR CHECKOUT"}},
+  {"say": "You clicked one price. You paid another.", "scene": "Statement",
+   "props": {"kicker": "AT CHECKOUT", "text": "CLICKED ONE, PAID ANOTHER"}},
+  {"say": "In November 2021, Pennsylvania's attorney general announced a settlement with Marriott.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Marriott", "sub": "Pennsylvania, 2021", "art": "hotel", "tags": [{"text": "SETTLEMENT", "tone": "dark"}]}]}},
+  {"say": "It was about resort fees, charges you must pay.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Marriott", "sub": "Pennsylvania, 2021", "art": "hotel", "tags": [{"text": "SETTLEMENT", "tone": "dark"}]},
+    {"title": "Resort fee", "sub": "Must pay", "art": "receipt"}]}},
+  {"say": "Marriott agreed to show the total price, fees included.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Marriott", "sub": "Pennsylvania, 2021", "art": "hotel", "tags": [{"text": "SETTLEMENT", "tone": "dark"}]},
+    {"title": "Resort fee", "sub": "Must pay", "art": "receipt"},
+    {"title": "Total price", "sub": "Fees included", "art": "tag", "tags": [{"text": "SHOWN UP FRONT", "tone": "green"}]}]}},
+  {"say": "Sort rooms by price? Marriott must sort by the total.", "scene": "PriceList",
+   "props": {"slots": 3, "cards": [
+    {"title": "Marriott", "sub": "Pennsylvania, 2021", "art": "hotel", "tags": [{"text": "SETTLEMENT", "tone": "dark"}]},
+    {"title": "Resort fee", "sub": "Must pay", "art": "receipt"},
+    {"title": "Total price", "sub": "Fees included", "art": "tag", "tags": [{"text": "SHOWN UP FRONT", "tone": "green"}, {"text": "SORTED BY TOTAL", "tone": "blue"}]}]}},
+  {"say": "Marriott admitted no wrongdoing. It said fees were always clearly disclosed.", "scene": "Statement",
+   "props": {"kicker": "MARRIOTT'S REPLY", "text": "ALWAYS CLEARLY DISCLOSED"}},
+  {"say": "Why does that matter? You compare the first price you see.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "point": [0, 1], "cards": [
+    {"title": "Room rate", "sub": "Before fees", "price": "SEEN FIRST", "art": "bed"},
+    {"title": "Total price", "sub": "Fees included", "price": "SEEN LATER", "art": "receipt"}]}},
+  {"say": "When the fee shows up, you've already picked.", "scene": "PriceList", "mode": "blueprint",
+   "props": {"slots": 2, "cards": [
+    {"title": "Room rate", "sub": "Before fees", "price": "SEEN FIRST", "art": "bed", "tags": [{"text": "ALREADY PICKED", "tone": "yellow"}]},
+    {"title": "Total price", "sub": "Fees included", "price": "SEEN LATER", "art": "receipt"}]}},
+  {"say": "In April 2023, Pennsylvania said Marriott missed the deadline. It would pay $225,000.", "scene": "Statement",
+   "props": {"kicker": "APRIL 2023", "text": "$225,000 AFTER MISSED DEADLINE"}},
+  {"say": "Fees added along the way: that's drip pricing.", "scene": "Statement",
+   "props": {"kicker": "FEES ADDED ALONG THE WAY", "text": "DRIP PRICING"}},
+  {"say": "A burger on a delivery app: $9.", "scene": "Compare",
+   "props": {"before": [{"title": "Burger", "price": "$9", "art": "sandwich"}, null],
+    "after": [null, null], "labels": ["YOU CLICKED", "YOU PAID"]}},
+  {"say": "At checkout, with fees: $14.", "scene": "Compare",
+   "props": {"before": [{"title": "Burger", "price": "$9", "art": "sandwich"}, null],
+    "after": [{"title": "Burger", "price": "$9", "art": "sandwich"},
+     {"title": "At checkout", "price": "$14", "art": "receipt", "top": {"text": "WITH FEES", "tone": "yellow"}}], "labels": ["YOU CLICKED", "YOU PAID"]}},
+  {"say": "Cheap first price? Find the total before you pick.", "scene": "Statement",
+   "props": {"kicker": "CHEAP FIRST PRICE?", "text": "FIND THE TOTAL FIRST"}},
+  {"say": "What fee got you at checkout?", "scene": "Outro", "props": {}}
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "next_ep": 34,
+ "next_ep": 35,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -33,7 +33,8 @@
   "michael-kors-outlet",
   "pink-tax-nyc",
   "hp-printer-ink",
-  "radiohead-in-rainbows"
+  "radiohead-in-rainbows",
+  "marriott-resort-fees"
  ],
  "episodes": {
   "1": {
@@ -533,7 +534,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-12T07:23:00+00:00"
+  },
+  "34": {
+   "id": "marriott-resort-fees",
+   "title": "The room price before the fees",
+   "posted_at": "2026-12-12T11:16:27+00:00",
+   "release": "ep-034",
+   "author": "claude-bank",
+   "text": "Marriott agreed to show the total price, fees included, up front. It admitted no wrongdoing.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-034/034-marriott-resort-fees.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-13T07:11:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-12T07:23:00+00:00"
+ "buffer_last_due": "2026-12-13T07:11:00+00:00"
 }
