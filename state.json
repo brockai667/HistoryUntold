@@ -1,5 +1,5 @@
 {
- "next_ep": 35,
+ "next_ep": 36,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -34,7 +34,8 @@
   "pink-tax-nyc",
   "hp-printer-ink",
   "radiohead-in-rainbows",
-  "marriott-resort-fees"
+  "marriott-resort-fees",
+  "bugatti-veyron"
  ],
  "episodes": {
   "1": {
@@ -549,7 +550,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-13T07:11:00+00:00"
+  },
+  "35": {
+   "id": "bugatti-veyron",
+   "title": "Why brands build one showpiece car",
+   "posted_at": "2026-12-13T09:12:37+00:00",
+   "release": "ep-035",
+   "author": "claude-bank",
+   "text": "One analyst estimated Volkswagen lost 4.6 million euros on every Bugatti Veyron. Bugatti rejected the estimate.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-035/035-bugatti-veyron.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-14T07:18:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-13T07:11:00+00:00"
+ "buffer_last_due": "2026-12-14T07:18:00+00:00"
 }
