@@ -1,5 +1,5 @@
 {
- "next_ep": 36,
+ "next_ep": 37,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -35,7 +35,8 @@
   "hp-printer-ink",
   "radiohead-in-rainbows",
   "marriott-resort-fees",
-  "bugatti-veyron"
+  "bugatti-veyron",
+  "ons-shrinkflation"
  ],
  "episodes": {
   "1": {
@@ -565,7 +566,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-14T07:18:00+00:00"
+  },
+  "36": {
+   "id": "ons-shrinkflation",
+   "title": "The packs that quietly got smaller",
+   "posted_at": "2026-12-14T09:36:12+00:00",
+   "release": "ep-036",
+   "author": "claude-bank",
+   "text": "The UK's statistics office counted 206 products that shrank and 79 that grew. Prices tended not to change.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-036/036-ons-shrinkflation.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-15T07:10:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-14T07:18:00+00:00"
+ "buffer_last_due": "2026-12-15T07:10:00+00:00"
 }
