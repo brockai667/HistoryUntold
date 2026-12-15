@@ -1,5 +1,5 @@
 {
- "next_ep": 37,
+ "next_ep": 38,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -36,7 +36,8 @@
   "radiohead-in-rainbows",
   "marriott-resort-fees",
   "bugatti-veyron",
-  "ons-shrinkflation"
+  "ons-shrinkflation",
+  "match-guarantee"
  ],
  "episodes": {
   "1": {
@@ -581,7 +582,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-15T07:10:00+00:00"
+  },
+  "37": {
+   "id": "match-guarantee",
+   "title": "The love guarantee and its conditions",
+   "posted_at": "2026-12-15T15:30:56+00:00",
+   "release": "ep-037",
+   "author": "claude-bank",
+   "text": "The FTC said the conditions behind Match.com's free six months were not clearly disclosed. Match settled the allegations for $14 million.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-037/037-match-guarantee.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-16T07:05:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-15T07:10:00+00:00"
+ "buffer_last_due": "2026-12-16T07:05:00+00:00"
 }
