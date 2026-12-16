@@ -1,0 +1,381 @@
+{
+ "id": "cookie-jar-scarcity",
+ "case": "THE COOKIE JAR",
+ "title": "The almost empty cookie jar",
+ "caption": "Ever wanted something more because it was almost gone?\nA 1975 cookie test shows why.",
+ "source": "Worchel, Lee & Adewole, JPSP 32(5), 1975",
+ "beats": [
+  {
+   "say": "Ever wanted something more because it was almost gone?",
+   "scene": "Hero",
+   "props": {
+    "art": "cake",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "ALMOST GONE?",
+    "sub": "OR JUST A TRICK?"
+   }
+  },
+  {
+   "say": "Only a few left. Suddenly you need it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "IN THE SHOP",
+    "text": "ONLY A FEW LEFT",
+    "tags": [
+     {
+      "text": "SUDDENLY YOU NEED IT",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1975, Worchel, Lee and Adewole had people rate chocolate chip cookies.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sometimes the glass jar held 10 cookies.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 10",
+      "sub": "Chocolate chip",
+      "price": "10 COOKIES",
+      "art": "cake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sometimes it held only 2.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 10",
+      "sub": "Chocolate chip",
+      "price": "10 COOKIES",
+      "art": "cake"
+     },
+     {
+      "title": "Jar of 2",
+      "sub": "Chocolate chip",
+      "price": "2 COOKIES",
+      "art": "cake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Those cookies were rated more desirable.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 10",
+      "sub": "Chocolate chip",
+      "price": "10 COOKIES",
+      "art": "cake"
+     },
+     {
+      "title": "Jar of 2",
+      "sub": "Chocolate chip",
+      "price": "2 COOKIES",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "MORE DESIRABLE",
+        "tone": "green"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Same kind of cookie. Only the count changed.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 10",
+      "sub": "Chocolate chip",
+      "price": "10 COOKIES",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "SAME COOKIE",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 2",
+      "sub": "Chocolate chip",
+      "price": "2 COOKIES",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "SAME COOKIE",
+        "tone": "blue"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "When something is almost gone, it feels worth more.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "point": [
+     1,
+     2
+    ],
+    "cards": [
+     {
+      "title": "The cookie test",
+      "sub": "1975",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "PEOPLE RATE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 10",
+      "sub": "Chocolate chip",
+      "price": "10 COOKIES",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "SAME COOKIE",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Jar of 2",
+      "sub": "Chocolate chip",
+      "price": "2 COOKIES",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "SAME COOKIE",
+        "tone": "blue"
+       },
+       {
+        "text": "FEELS WORTH MORE",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you skip the real question: do I even want it?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "DO I EVEN WANT IT?"
+   }
+  },
+  {
+   "say": "Then some cookies went from many to few. Those were valued even more.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "point": [
+     0,
+     1
+    ],
+    "cards": [
+     {
+      "title": "Few all along",
+      "sub": "Cookies",
+      "price": "VALUED",
+      "art": "cake"
+     },
+     {
+      "title": "Many, then few",
+      "sub": "Cookies",
+      "price": "VALUED MORE",
+      "art": "cake",
+      "tags": [
+       {
+        "text": "EVEN MORE",
+        "tone": "green"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "That pull has a name: scarcity.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LESS LEFT, FEELS BETTER",
+    "text": "SCARCITY"
+   }
+  },
+  {
+   "say": "A phone case online, $12. You think about it.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Phone case",
+      "sub": "Online",
+      "price": "$12",
+      "art": "smartphone"
+     },
+     {
+      "title": "You",
+      "sub": "At checkout",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "NO LABEL",
+     "WITH LABEL"
+    ]
+   }
+  },
+  {
+   "say": "Add a label: only 2 left. Same case, same price. Now you rush.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Phone case",
+      "sub": "Online",
+      "price": "$12",
+      "art": "smartphone"
+     },
+     {
+      "title": "You",
+      "sub": "At checkout",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     {
+      "title": "Phone case",
+      "sub": "Online",
+      "price": "$12",
+      "art": "smartphone",
+      "badge": {
+       "text": "ONLY 2 LEFT",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "At checkout",
+      "art": "shopping-cart",
+      "badge": {
+       "text": "RUSHING",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "NO LABEL",
+     "WITH LABEL"
+    ]
+   }
+  },
+  {
+   "say": "Almost gone? Ask if you wanted it before.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "ALMOST GONE?",
+    "text": "DID YOU WANT IT BEFORE?"
+   }
+  },
+  {
+   "say": "What did you last buy in a rush?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

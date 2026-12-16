@@ -1,5 +1,5 @@
 {
- "next_ep": 38,
+ "next_ep": 39,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -37,7 +37,8 @@
   "marriott-resort-fees",
   "bugatti-veyron",
   "ons-shrinkflation",
-  "match-guarantee"
+  "match-guarantee",
+  "cookie-jar-scarcity"
  ],
  "episodes": {
   "1": {
@@ -597,7 +598,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-16T07:05:00+00:00"
+  },
+  "38": {
+   "id": "cookie-jar-scarcity",
+   "title": "The almost empty cookie jar",
+   "posted_at": "2026-12-16T09:33:57+00:00",
+   "release": "ep-038",
+   "author": "claude-bank",
+   "text": "Ever wanted something more because it was almost gone?\nA 1975 cookie test shows why.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-038/038-cookie-jar-scarcity.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-17T07:12:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-16T07:05:00+00:00"
+ "buffer_last_due": "2026-12-17T07:12:00+00:00"
 }
