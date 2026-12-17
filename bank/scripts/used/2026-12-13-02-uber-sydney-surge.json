@@ -1,0 +1,291 @@
+{
+ "id": "uber-sydney-surge",
+ "case": "THE SIEGE SURGE",
+ "title": "The surge during the Sydney siege",
+ "caption": "Why do rides get pricier the moment everyone needs one?\nIn Sydney in 2014, Uber later called not stopping the surge immediately the wrong decision.",
+ "source": "Al Jazeera, GeekWire (December 2014)",
+ "beats": [
+  {
+   "say": "Why do rides get pricier the moment everyone needs one?",
+   "scene": "Hero",
+   "props": {
+    "art": "car",
+    "tag": {
+     "text": "EVER NOTICED?",
+     "tone": "yellow"
+    },
+    "title": "PRICE JUMPED?",
+    "sub": "WHO DECIDED THAT?"
+   }
+  },
+  {
+   "say": "It rains. You open the app. The ride costs more.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "RAINY NIGHT",
+    "text": "THE RIDE COSTS MORE"
+   }
+  },
+  {
+   "say": "December 15, 2014. A hostage siege in central Sydney.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Central Sydney",
+      "sub": "December 15, 2014",
+      "art": "landmark",
+      "tags": [
+       {
+        "text": "HOSTAGE SIEGE",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "That day, Uber fares rose to as much as four times normal.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "point": [
+     1,
+     2
+    ],
+    "cards": [
+     {
+      "title": "Central Sydney",
+      "sub": "December 15, 2014",
+      "art": "landmark",
+      "tags": [
+       {
+        "text": "HOSTAGE SIEGE",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Usual fare",
+      "sub": "Uber",
+      "price": "NORMAL",
+      "art": "car"
+     },
+     {
+      "title": "That day",
+      "sub": "As much as",
+      "price": "FOUR TIMES",
+      "priceRed": true,
+      "art": "car"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why would a price do that?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "DURING THE SIEGE",
+    "text": "WHY WOULD A PRICE DO THAT?"
+   }
+  },
+  {
+   "say": "This kind of price follows demand. More people asking, higher fare.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Rainy night",
+      "sub": "More people ask",
+      "price": "HIGHER FARE",
+      "art": "umbrella"
+     },
+     {
+      "title": "Concert ends",
+      "sub": "More people ask",
+      "price": "HIGHER FARE",
+      "art": "ticket"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The price never asks why. An emergency counts the same.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "point": [
+     1,
+     2
+    ],
+    "cards": [
+     {
+      "title": "Rainy night",
+      "sub": "More people ask",
+      "price": "HIGHER FARE",
+      "art": "umbrella"
+     },
+     {
+      "title": "Concert ends",
+      "sub": "More people ask",
+      "price": "HIGHER FARE",
+      "art": "ticket"
+     },
+     {
+      "title": "Emergency",
+      "sub": "More people ask",
+      "price": "HIGHER FARE",
+      "art": "shield"
+     }
+    ]
+   }
+  },
+  {
+   "say": "After a public backlash, Uber made rides out of the centre free.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AFTER A PUBLIC BACKLASH",
+    "text": "RIDES OUT: FREE"
+   }
+  },
+  {
+   "say": "And Uber refunded the extra charges.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Rides out",
+      "sub": "Of the city centre",
+      "price": "FREE",
+      "art": "car"
+     },
+     {
+      "title": "Extra charges",
+      "sub": "From that day",
+      "price": "REFUNDED",
+      "art": "banknote"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Uber had not stopped the higher fares immediately. Later, Uber called that the wrong decision.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Rides out",
+      "sub": "Of the city centre",
+      "price": "FREE",
+      "art": "car"
+     },
+     {
+      "title": "Extra charges",
+      "sub": "From that day",
+      "price": "REFUNDED",
+      "art": "banknote"
+     },
+     {
+      "title": "Uber later said",
+      "sub": "Not stopped at once",
+      "art": "car",
+      "tags": [
+       {
+        "text": "WRONG DECISION",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "That's surge pricing.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "MORE DEMAND, HIGHER PRICE",
+    "text": "SURGE PRICING"
+   }
+  },
+  {
+   "say": "A ride home on a quiet night, $8.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Ride home",
+      "sub": "Quiet night",
+      "price": "$8",
+      "art": "car"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "QUIET",
+     "BUSY"
+    ]
+   }
+  },
+  {
+   "say": "The stadium empties. Same ride, $19.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Ride home",
+      "sub": "Quiet night",
+      "price": "$8",
+      "art": "car"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Ride home",
+      "sub": "Quiet night",
+      "price": "$8",
+      "art": "car"
+     },
+     {
+      "title": "Same ride",
+      "sub": "After the game",
+      "price": "$19",
+      "art": "car",
+      "top": {
+       "text": "BUSY",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "QUIET",
+     "BUSY"
+    ]
+   }
+  },
+  {
+   "say": "Price just jumped? Ask if you can wait.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "PRICE JUMPED?",
+    "text": "CAN YOU WAIT?"
+   }
+  },
+  {
+   "say": "When did a ride price jump on you?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

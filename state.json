@@ -1,5 +1,5 @@
 {
- "next_ep": 39,
+ "next_ep": 40,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -38,7 +38,8 @@
   "bugatti-veyron",
   "ons-shrinkflation",
   "match-guarantee",
-  "cookie-jar-scarcity"
+  "cookie-jar-scarcity",
+  "uber-sydney-surge"
  ],
  "episodes": {
   "1": {
@@ -613,7 +614,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-17T07:12:00+00:00"
+  },
+  "39": {
+   "id": "uber-sydney-surge",
+   "title": "The surge during the Sydney siege",
+   "posted_at": "2026-12-17T01:52:06+00:00",
+   "release": "ep-039",
+   "author": "claude-bank",
+   "text": "Why do rides get pricier the moment everyone needs one?\nIn Sydney in 2014, Uber later called not stopping the surge immediately the wrong decision.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-039/039-uber-sydney-surge.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-18T07:16:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-17T07:12:00+00:00"
+ "buffer_last_due": "2026-12-18T07:16:00+00:00"
 }
