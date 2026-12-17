@@ -1348,6 +1348,154 @@
    },
    "source": "PNC Christmas Price Index 2026 (pnc.com, Dec 2026)",
    "confidence": "high"
+  },
+  {
+   "id": "free-shipping-threshold",
+   "case": "THE EXTRA ITEM",
+   "trick": "free shipping threshold",
+   "subject": "US online shoppers who buy extra items just to reach free shipping, from a 2025 YouGov survey",
+   "year": 2025,
+   "names": [
+    "YouGov",
+    "US",
+    "Americans"
+   ],
+   "facts": [
+    "In a YouGov survey published May 6, 2025, 67% of US online shoppers said they find themselves buying more items just to qualify for free shipping; the other 33% did not say this.",
+    "In the same YouGov report, 89% of online shoppers said free shipping is an important part of their decision to buy."
+   ],
+   "lesson": "Free shipping is not free if it makes you buy more.",
+   "icons": {
+    "hero": "package",
+    "bait": "truck",
+    "real": "shopping-cart"
+   },
+   "source": "YouGov via Retail Dive press release, 'Unboxing online shopping' (May 6, 2025)",
+   "confidence": "high"
+  },
+  {
+   "id": "kfc-christmas-japan",
+   "case": "THE CHRISTMAS BUCKET",
+   "trick": "advertising that becomes a tradition",
+   "subject": "KFC Japan's 1974 Christmas campaign 'Kentucky for Christmas' and how fried chicken became a Christmas tradition in Japan",
+   "year": 1974,
+   "names": [
+    "KFC",
+    "KFC Japan",
+    "Kentucky Fried Chicken",
+    "Kentucky for Christmas",
+    "Japan",
+    "Tokyo",
+    "Christmas"
+   ],
+   "facts": [
+    "KFC Japan launched its first Christmas campaign in 1974, selling a bucket of fried chicken for Christmas.",
+    "KFC says the idea came from a foreign customer in Tokyo who said he could not get turkey in Japan, so he had to celebrate with Kentucky Fried Chicken.",
+    "The campaign's tagline was 'Kentucky for Christmas', and it quickly became a tradition across Japan.",
+    "December 24 is KFC Japan's busiest day of the year, ten times busier than its annual average.",
+    "KFC Japan starts advertising and taking preorders for its Christmas specials as early as late October."
+   ],
+   "lesson": "An ad repeated every year can turn into a tradition you pay for.",
+   "icons": {
+    "hero": "gift",
+    "bait": "newspaper",
+    "real": "receipt"
+   },
+   "source": "KFC Global, 'How Kentucky for Christmas began in Japan' (global.kfc.com, Dec 2020)",
+   "confidence": "high"
+  },
+  {
+   "id": "deadweight-christmas",
+   "case": "THE GIFT GAP",
+   "trick": "gifts worth less than their price",
+   "subject": "Joel Waldfogel's 1993 survey of Yale students comparing what gifts cost with what recipients thought they were worth",
+   "year": 1993,
+   "names": [
+    "Joel Waldfogel",
+    "Waldfogel",
+    "Yale",
+    "Yale University",
+    "American Economic Review",
+    "The Deadweight Loss of Christmas",
+    "Christmas"
+   ],
+   "facts": [
+    "Economist Joel Waldfogel surveyed 86 economics students at Yale University in March 1993.",
+    "Givers paid over $20,000 in total for the 246 non-cash gifts in the sample.",
+    "The students who got those gifts said they valued them at only about $19,000.",
+    "On average, a gift was worth 83.9% of its price to the person who got it.",
+    "The paper, 'The Deadweight Loss of Christmas', was published in the American Economic Review in 1993."
+   ],
+   "lesson": "A gift is worth what it is worth to the person who gets it, not what it cost.",
+   "icons": {
+    "hero": "gift",
+    "bait": "gift",
+    "real": "banknote"
+   },
+   "source": "American Economic Association research highlight on Waldfogel (1993), aeaweb.org",
+   "confidence": "high"
+  },
+  {
+   "id": "sale-sign-rochester",
+   "case": "THE SALE SIGN",
+   "trick": "sale signs without a real discount",
+   "subject": "Anderson and Simester's catalog tests of 'Sale' signs and their 1997 price check of two rival stores in Rochester, New York",
+   "year": 1997,
+   "names": [
+    "Eric Anderson",
+    "Anderson",
+    "Duncan Simester",
+    "Simester",
+    "Rochester",
+    "New York",
+    "Kellogg"
+   ],
+   "facts": [
+    "In catalog tests by Eric Anderson and Duncan Simester, demand for a dress rose 58% when it carried a 'Sale' sign.",
+    "In spring 1997 the researchers checked 85 identical items at two stores about one mile apart in Rochester, New York.",
+    "At store A, 92% of the items marked 'Sale' cost less than at store B.",
+    "At store B, only 32% of the items marked 'Sale' cost less than at store A.",
+    "At store B, 14% of the items with a sale sign cost more than store A's regular price.",
+    "Two years after the study, store B went bankrupt and out of business; the researchers say they cannot claim the sale signs caused it."
+   ],
+   "lesson": "A sale sign is not a price. Compare the number.",
+   "icons": {
+    "hero": "tag",
+    "bait": "tag",
+    "real": "receipt"
+   },
+   "source": "Eric Anderson, 'Price Knowledge and Price Cues', Kellogg School of Management (2008), citing Anderson & Simester (2001)",
+   "confidence": "high"
+  },
+  {
+   "id": "la-fitness-cancel",
+   "case": "THE HARD EXIT",
+   "trick": "easy to join, hard to cancel",
+   "subject": "The FTC's 2025 lawsuit alleging LA Fitness made gym memberships hard to cancel",
+   "year": 2025,
+   "names": [
+    "FTC",
+    "Federal Trade Commission",
+    "LA Fitness",
+    "Fitness International"
+   ],
+   "facts": [
+    "On August 20, 2025, the FTC sued the operators of LA Fitness, alleging they made it hard to cancel gym memberships.",
+    "The companies have more than 600 locations and over 3.7 million members, and memberships cost between $30 and $299 a month.",
+    "When signing up, the FTC says, members paid the first and last month's dues, then monthly dues and annual fees.",
+    "The FTC says members had to print a form from the website, then go to the gym or send it by mail.",
+    "The FTC says members could cancel only with one specific employee, even though several employees could sign people up.",
+    "The FTC says cancelling was limited to hours when people are usually at work, although most gyms are open up to 19 hours a day, seven days a week.",
+    "These are allegations; the case will be decided by the court."
+   ],
+   "lesson": "Before you join, ask how you leave.",
+   "icons": {
+    "hero": "dumbbell",
+    "bait": "credit-card",
+    "real": "mail"
+   },
+   "source": "FTC press release, 'FTC Sues LA Fitness for Making it Difficult for Consumers to Cancel Gym Memberships' (Aug 20, 2025)",
+   "confidence": "high"
   }
  ]
 }

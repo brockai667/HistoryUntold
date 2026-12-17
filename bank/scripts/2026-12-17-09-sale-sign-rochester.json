@@ -1,0 +1,279 @@
+{
+ "id": "sale-sign-rochester",
+ "case": "THE SALE SIGN",
+ "title": "The sale sign test",
+ "caption": "Ever bought something just because it said sale?\nTwo stores show why to check the price.",
+ "source": "Anderson, 'Price Knowledge and Price Cues', Kellogg (2008)",
+ "beats": [
+  {
+   "say": "Ever bought something just because it had a sale sign?",
+   "scene": "Hero",
+   "props": {
+    "art": "tag",
+    "tag": {
+     "text": "AFTER CHRISTMAS",
+     "tone": "yellow"
+    },
+    "title": "ON SALE?",
+    "sub": "OR JUST A SIGN?"
+   }
+  },
+  {
+   "say": "After Christmas, sale signs are everywhere.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AFTER CHRISTMAS",
+    "text": "SALE SIGNS EVERYWHERE"
+   }
+  },
+  {
+   "say": "Researchers Eric Anderson and Duncan Simester tested sale signs.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Catalog test",
+      "sub": "Anderson, Simester",
+      "art": "book-open"
+     }
+    ]
+   }
+  },
+  {
+   "say": "With a sale sign, demand for a dress rose 58%.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Catalog test",
+      "sub": "Anderson, Simester",
+      "art": "book-open"
+     },
+     {
+      "title": "Dress",
+      "sub": "With a sale sign",
+      "price": "+58%",
+      "art": "shirt"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1997, they priced the same items at two rival stores.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "ROCHESTER, NEW YORK, 1997",
+    "text": "TWO STORES, SAME ITEMS",
+    "tags": [
+     {
+      "text": "85 ITEMS",
+      "tone": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In one store, 92% of sale items really were cheaper.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "First store",
+      "sub": "Rochester, New York",
+      "art": "store",
+      "price": "92%",
+      "tags": [
+       {
+        "text": "SALE = CHEAPER",
+        "tone": "green"
+       }
+      ]
+     },
+     {
+      "title": "Second store",
+      "sub": "About one mile away",
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the other, only 32%.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "First store",
+      "sub": "Rochester, New York",
+      "art": "store",
+      "price": "92%",
+      "tags": [
+       {
+        "text": "SALE = CHEAPER",
+        "tone": "green"
+       }
+      ]
+     },
+     {
+      "title": "Second store",
+      "sub": "About one mile away",
+      "art": "store",
+      "price": "32%",
+      "priceRed": true
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "And 14% cost more than the first store's regular price.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "First store",
+      "sub": "Rochester, New York",
+      "art": "store",
+      "price": "92%",
+      "tags": [
+       {
+        "text": "SALE = CHEAPER",
+        "tone": "green"
+       }
+      ]
+     },
+     {
+      "title": "Second store",
+      "sub": "About one mile away",
+      "art": "store",
+      "price": "32%",
+      "priceRed": true,
+      "tags": [
+       {
+        "text": "14% COST MORE",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "You rarely know the normal price. The sign decides.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "WHY IT WORKS",
+    "text": "THE SIGN DECIDES"
+   }
+  },
+  {
+   "say": "So you skip the question: cheaper than what?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "CHEAPER THAN WHAT?"
+   }
+  },
+  {
+   "say": "That's a price cue: a sign, not a price.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE NAME",
+    "text": "PRICE CUE"
+   }
+  },
+  {
+   "say": "A $40 jacket, no sign. You walk past.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Jacket",
+      "sub": "No sign",
+      "price": "$40",
+      "art": "shirt"
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-bag"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "NO SIGN",
+     "SALE SIGN"
+    ]
+   }
+  },
+  {
+   "say": "Same jacket, same price, big sale sign. Now you grab it.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Jacket",
+      "sub": "No sign",
+      "price": "$40",
+      "art": "shirt"
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-bag"
+     }
+    ],
+    "after": [
+     {
+      "title": "Jacket",
+      "sub": "Same price",
+      "price": "$40",
+      "art": "shirt",
+      "badge": {
+       "text": "SALE",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-bag",
+      "badge": {
+       "text": "GRAB IT",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "NO SIGN",
+     "SALE SIGN"
+    ]
+   }
+  },
+  {
+   "say": "Read the price, not the sign.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SALE SIGN?",
+    "text": "READ THE PRICE"
+   }
+  },
+  {
+   "say": "What did a sale sign make you buy this week?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
