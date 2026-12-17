@@ -1,0 +1,323 @@
+{
+ "id": "gift-card-breakage",
+ "case": "THE DRAWER CARD",
+ "title": "The gift card in your drawer",
+ "caption": "Ever left money on a gift card?\nHere's who keeps it.",
+ "source": "Bankrate gift card survey (Sept 2024); CBS News (Dec 2023)",
+ "beats": [
+  {
+   "say": "Have you ever got a gift card and never spent it?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "A GIFT CARD?",
+    "sub": "OR A GIFT TO THE SHOP?"
+   }
+  },
+  {
+   "say": "Still in a drawer. Never used.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AT HOME",
+    "text": "STILL IN THE DRAWER",
+    "tags": [
+     {
+      "text": "NEVER USED",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2024, Bankrate asked American adults about unused gift cards.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift card survey",
+      "sub": "Bankrate, 2024",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "US ADULTS",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "43 out of every 100 had at least one.",
+   "scene": "Crowd",
+   "props": {
+    "job": "UNUSED GIFT CARD AT HOME?",
+    "options": [
+     {
+      "label": "Yes",
+      "art": "credit-card",
+      "value": 43
+     },
+     {
+      "label": "No",
+      "art": "wallet",
+      "value": 57
+     }
+    ],
+    "total": 100
+   }
+  },
+  {
+   "say": "The average left unspent was $244 per person.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift card survey",
+      "sub": "Bankrate, 2024",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "US ADULTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Average unused",
+      "sub": "Per person",
+      "price": "$244",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Half had $100 or more.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift card survey",
+      "sub": "Bankrate, 2024",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "US ADULTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Average unused",
+      "sub": "Per person",
+      "price": "$244",
+      "art": "credit-card"
+     },
+     {
+      "title": "Middle answer",
+      "sub": "Half had this or more",
+      "price": "$100",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Someone paid the shop the day that card was bought.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift card survey",
+      "sub": "Bankrate, 2024",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "US ADULTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Average unused",
+      "sub": "Per person",
+      "price": "$244",
+      "art": "credit-card",
+      "tags": [
+       {
+        "text": "SHOP PAID FIRST",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Middle answer",
+      "sub": "Half had this or more",
+      "price": "$100",
+      "art": "credit-card",
+      "tags": [
+       {
+        "text": "SHOP PAID FIRST",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's like paying for dinner and walking out before the food comes.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "PAID, BUT NEVER ATE",
+    "tags": [
+     {
+      "text": "SHOP KEEPS THE MEAL",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Shops even plan for money nobody will ever spend.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Unspent cards",
+      "sub": "Starbucks, 2022",
+      "art": "coffee"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2022, Starbucks counted $212 million of it as revenue.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Unspent cards",
+      "sub": "Starbucks, 2022",
+      "price": "$212 MILLION",
+      "art": "coffee",
+      "tags": [
+       {
+        "text": "REVENUE",
+        "tone": "green"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Shops call that money breakage.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "MONEY NOBODY SPENDS",
+    "text": "BREAKAGE"
+   }
+  },
+  {
+   "say": "A $20 coffee card. You spend $17 and forget the rest.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Coffee card",
+      "sub": "Gift",
+      "price": "$20",
+      "art": "coffee"
+     },
+     {
+      "title": "You spend",
+      "sub": "Then forget",
+      "price": "$17",
+      "art": "wallet"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "THE GIFT",
+     "A MONTH LATER"
+    ]
+   }
+  },
+  {
+   "say": "That last $3 never leaves the shop.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Coffee card",
+      "sub": "Gift",
+      "price": "$20",
+      "art": "coffee"
+     },
+     {
+      "title": "You spend",
+      "sub": "Then forget",
+      "price": "$17",
+      "art": "wallet"
+     }
+    ],
+    "after": [
+     {
+      "title": "Coffee card",
+      "sub": "Gift",
+      "price": "$20",
+      "art": "coffee",
+      "badge": {
+       "text": "$3 SHOP KEEPS",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You spend",
+      "sub": "Then forget",
+      "price": "$17",
+      "art": "wallet",
+      "badge": {
+       "text": "SPENT",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "THE GIFT",
+     "A MONTH LATER"
+    ]
+   }
+  },
+  {
+   "say": "A gift card is only a gift once you spend it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "GOT A GIFT CARD?",
+    "text": "ONLY A GIFT ONCE SPENT"
+   }
+  },
+  {
+   "say": "How much is on the card in your drawer?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

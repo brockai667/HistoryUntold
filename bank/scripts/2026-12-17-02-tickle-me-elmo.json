@@ -1,0 +1,321 @@
+{
+ "id": "tickle-me-elmo",
+ "case": "THE ELMO RUSH",
+ "title": "The doll that sold out",
+ "caption": "Ever wanted something more once it sold out?\nThe 1996 Elmo rush shows why.",
+ "source": "People (1997); Star Tribune (1996); Daily Herald (1997)",
+ "beats": [
+  {
+   "say": "Ever paid way more for something because it sold out?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "SOLD OUT?",
+    "sub": "SO IT'S WORTH MORE?"
+   }
+  },
+  {
+   "say": "It's gone everywhere. Suddenly it's all you want.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SOLD OUT",
+    "text": "GONE EVERYWHERE",
+    "tags": [
+     {
+      "text": "SUDDENLY YOU WANT IT",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1996, Tickle Me Elmo cost $28.99.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Tickle Me Elmo",
+      "sub": "Toy store, 1996",
+      "price": "$28.99",
+      "art": "gift"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Rosie O'Donnell plugged it on TV that October.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Tickle Me Elmo",
+      "sub": "Toy store, 1996",
+      "price": "$28.99",
+      "art": "gift"
+     },
+     {
+      "title": "TV plug",
+      "sub": "Rosie O'Donnell",
+      "art": "tv"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then the shelves went empty.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Tickle Me Elmo",
+      "sub": "Toy store, 1996",
+      "price": "$28.99",
+      "art": "gift"
+     },
+     {
+      "title": "TV plug",
+      "sub": "Rosie O'Donnell",
+      "art": "tv"
+     },
+     {
+      "title": "Store shelves",
+      "sub": "Christmas 1996",
+      "price": "EMPTY",
+      "priceRed": true,
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tyco ordered 600,000 more. All 1 million sold.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE MAKER, TYCO",
+    "text": "ALL 1 MILLION SOLD",
+    "tags": [
+     {
+      "text": "600,000 MORE ORDERED",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Scalpers soon asked up to $1,500.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "In the store",
+      "sub": "Tickle Me Elmo",
+      "price": "$28.99",
+      "art": "gift"
+     },
+     {
+      "title": "Scalper ad",
+      "sub": "Same doll",
+      "price": "$1,500",
+      "art": "newspaper"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Same doll. So why pay more?",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "In the store",
+      "sub": "Tickle Me Elmo",
+      "price": "$28.99",
+      "art": "gift",
+      "tags": [
+       {
+        "text": "SAME DOLL",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Scalper ad",
+      "sub": "Same doll",
+      "price": "$1,500",
+      "art": "newspaper",
+      "tags": [
+       {
+        "text": "SAME DOLL",
+        "tone": "blue"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "An empty shelf feels like proof it's worth more.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "In the store",
+      "sub": "Tickle Me Elmo",
+      "price": "$28.99",
+      "art": "gift",
+      "tags": [
+       {
+        "text": "SAME DOLL",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Scalper ad",
+      "sub": "Same doll",
+      "price": "$1,500",
+      "art": "newspaper",
+      "tags": [
+       {
+        "text": "SAME DOLL",
+        "tone": "blue"
+       },
+       {
+        "text": "FEELS WORTH MORE",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Like a long line outside a restaurant. Must be good.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "LONG LINE, MUST BE GOOD"
+   }
+  },
+  {
+   "say": "So you skip the question: would I want it in stock?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "WOULD I WANT IT IN STOCK?"
+   }
+  },
+  {
+   "say": "That pull has a name: fear of missing out.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "EMPTY SHELF, BIG WANT",
+    "text": "FEAR OF MISSING OUT"
+   }
+  },
+  {
+   "say": "A $15 phone grip, full shelf. You walk past.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Phone grip",
+      "sub": "Full shelf",
+      "price": "$15",
+      "art": "smartphone"
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "IN STOCK",
+     "SOLD OUT"
+    ]
+   }
+  },
+  {
+   "say": "Sold out, resold for $19. Now you need it.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Phone grip",
+      "sub": "Full shelf",
+      "price": "$15",
+      "art": "smartphone"
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     {
+      "title": "Phone grip",
+      "sub": "Sold out, resold",
+      "price": "$19",
+      "art": "smartphone",
+      "badge": {
+       "text": "SOLD OUT",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "Shopper",
+      "art": "shopping-cart",
+      "badge": {
+       "text": "WANT IT NOW",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "IN STOCK",
+     "SOLD OUT"
+    ]
+   }
+  },
+  {
+   "say": "Empty shelves change the price, not the toy.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SOLD OUT?",
+    "text": "SAME TOY, NEW PRICE"
+   }
+  },
+  {
+   "say": "What did you buy just because it sold out?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

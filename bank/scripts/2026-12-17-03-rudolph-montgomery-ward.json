@@ -1,0 +1,299 @@
+{
+ "id": "rudolph-montgomery-ward",
+ "case": "THE STORE REINDEER",
+ "title": "The reindeer born as an ad",
+ "caption": "Ever gone into a store for the free thing?\nRudolph started as a 1939 store giveaway.",
+ "source": "Chicago History Museum; MPR News (Dec 2011)",
+ "beats": [
+  {
+   "say": "Ever walked into a store just for the free thing?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "A FREE GIFT?",
+    "sub": "OR A WAY IN?"
+   }
+  },
+  {
+   "say": "Free cocoa at the door. Now you're inside.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AT THE DOOR",
+    "text": "NOW YOU'RE INSIDE",
+    "tags": [
+     {
+      "text": "FOR FREE COCOA",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1939, Montgomery Ward gave kids a free booklet in its stores.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "Montgomery Ward, 1939",
+      "price": "FREE",
+      "art": "book-open"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Store copywriter Robert L. May wrote it.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "Montgomery Ward, 1939",
+      "price": "FREE",
+      "art": "book-open"
+     },
+     {
+      "title": "Robert L. May",
+      "sub": "Store copywriter",
+      "art": "newspaper"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Its star: a reindeer named Rudolph.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "Montgomery Ward, 1939",
+      "price": "FREE",
+      "art": "book-open"
+     },
+     {
+      "title": "Robert L. May",
+      "sub": "Store copywriter",
+      "art": "newspaper"
+     },
+     {
+      "title": "Rudolph",
+      "sub": "A red-nosed reindeer",
+      "art": "gift"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That season, Ward gave away roughly 2.4 million copies.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHRISTMAS 1939",
+    "text": "2.4 MILLION FREE COPIES"
+   }
+  },
+  {
+   "say": "The booklet was never the product.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "Montgomery Ward, 1939",
+      "price": "FREE",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "NOT THE PRODUCT",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Robert L. May",
+      "sub": "Store copywriter",
+      "art": "newspaper"
+     },
+     {
+      "title": "Rudolph",
+      "sub": "A red-nosed reindeer",
+      "art": "gift"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ward bosses called Rudolph the Perfect Christmas Crowd-Bringer.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "Montgomery Ward, 1939",
+      "price": "FREE",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "NOT THE PRODUCT",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Robert L. May",
+      "sub": "Store copywriter",
+      "art": "newspaper"
+     },
+     {
+      "title": "Rudolph",
+      "sub": "A red-nosed reindeer",
+      "art": "gift",
+      "tags": [
+       {
+        "text": "CROWD-BRINGER",
+        "tone": "yellow"
+       },
+       {
+        "text": "BOSSES' WORDS",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's like free cheese on a mousetrap.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "FREE CHEESE, REAL TRAP"
+   }
+  },
+  {
+   "say": "Kids want the booklet. Parents bring the kids. Parents shop.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Free booklet",
+      "sub": "For the kid",
+      "price": "FREE",
+      "art": "book-open"
+     },
+     {
+      "title": "The parent",
+      "sub": "Now in the store",
+      "price": "SHOPPING",
+      "art": "shopping-cart"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "By 1949, Gene Autry made the Rudolph song famous.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "1949, GENE AUTRY",
+    "text": "THE STORE AD, NOW A SONG"
+   }
+  },
+  {
+   "say": "Free cocoa at a new shop. You only came to look.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Hot cocoa",
+      "sub": "Free at the door",
+      "price": "$0",
+      "art": "coffee"
+     },
+     {
+      "title": "Your cart",
+      "sub": "Just looking",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "WALKING IN",
+     "WALKING OUT"
+    ]
+   }
+  },
+  {
+   "say": "You leave $18 lighter.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Hot cocoa",
+      "sub": "Free at the door",
+      "price": "$0",
+      "art": "coffee"
+     },
+     {
+      "title": "Your cart",
+      "sub": "Just looking",
+      "art": "shopping-cart"
+     }
+    ],
+    "after": [
+     {
+      "title": "Hot cocoa",
+      "sub": "Free at the door",
+      "price": "$0",
+      "art": "coffee"
+     },
+     {
+      "title": "Your cart",
+      "sub": "Just looking",
+      "art": "shopping-cart",
+      "badge": {
+       "text": "$18 SPENT",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "WALKING IN",
+     "WALKING OUT"
+    ]
+   }
+  },
+  {
+   "say": "A free gift at the door gets you inside.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE AT THE DOOR?",
+    "text": "IT'S BAIT TO GET YOU IN"
+   }
+  },
+  {
+   "say": "What free thing pulled you into a store?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

@@ -1175,6 +1175,179 @@
    },
    "source": "Al Jazeera, GeekWire (December 2014)",
    "confidence": "high"
+  },
+  {
+   "id": "gift-card-breakage",
+   "case": "THE DRAWER CARD",
+   "trick": "breakage (unspent gift cards)",
+   "subject": "Unspent gift card balances in the US and the money shops count from cards nobody uses",
+   "year": 2024,
+   "names": [
+    "Bankrate",
+    "Starbucks",
+    "Starbucks'",
+    "US",
+    "American",
+    "Americans",
+    "CBS News"
+   ],
+   "facts": [
+    "In an August 2024 Bankrate survey, 43% of US adults had at least one unused gift card, gift voucher or store credit; the other 57% did not.",
+    "The average unused amount was $244 per person, and the median was $100.",
+    "A year earlier, in 2023, the average unused amount was $187.",
+    "Shops call the gift card money they expect never to be spent 'breakage' and estimate it from past averages.",
+    "Starbucks counted $212 million of breakage revenue in 2022, according to CBS News."
+   ],
+   "lesson": "A gift card only becomes a gift once you spend it.",
+   "icons": {
+    "hero": "gift",
+    "bait": "credit-card",
+    "real": "wallet"
+   },
+   "source": "Bankrate gift card survey (Sept 2024); CBS News (Dec 2023)",
+   "confidence": "high"
+  },
+  {
+   "id": "tickle-me-elmo",
+   "case": "THE ELMO RUSH",
+   "trick": "holiday toy craze (empty shelves)",
+   "subject": "The 1996 Tickle Me Elmo Christmas craze, from a $28.99 toy to scalper prices",
+   "year": 1996,
+   "names": [
+    "Tickle Me Elmo",
+    "Elmo",
+    "Elmos",
+    "Tyco",
+    "Tyco Preschool",
+    "Rosie O'Donnell",
+    "O'Donnell",
+    "People",
+    "Christmas"
+   ],
+   "facts": [
+    "In 1996, Tyco Preschool's Tickle Me Elmo doll retailed for $28.99.",
+    "In early October 1996, talk-show host Rosie O'Donnell gave Elmo an on-air plug.",
+    "After the first dolls sold out, Tyco ordered 600,000 more from its suppliers.",
+    "Tyco sold its entire supply of 1 million Tickle Me Elmo dolls that year.",
+    "By the end of 1996, scalpers were reselling it in newspapers and online for up to $1,500."
+   ],
+   "lesson": "Empty shelves change the price, not the toy.",
+   "icons": {
+    "hero": "gift",
+    "bait": "ticket",
+    "real": "gift"
+   },
+   "source": "People (1997); Star Tribune (1996); Daily Herald (1997)",
+   "confidence": "high"
+  },
+  {
+   "id": "rudolph-montgomery-ward",
+   "case": "THE STORE REINDEER",
+   "trick": "free giveaway to bring in shoppers",
+   "subject": "Rudolph the Red-Nosed Reindeer, created in 1939 as a free Montgomery Ward store booklet",
+   "year": 1939,
+   "names": [
+    "Rudolph",
+    "Rudolph the Red-Nosed Reindeer",
+    "Montgomery Ward",
+    "Ward",
+    "Robert L. May",
+    "Robert May",
+    "May",
+    "Johnny Marks",
+    "Marks",
+    "Gene Autry",
+    "Autry",
+    "Christmas",
+    "Chicago"
+   ],
+   "facts": [
+    "In 1939, Montgomery Ward copywriter Robert L. May created Rudolph for a free illustrated booklet given to children at its stores.",
+    "In the 1939 holiday season alone, Ward gave away roughly 2.4 million copies at stores across the country.",
+    "Ward executives called Rudolph the 'Perfect Christmas Crowd-Bringer'.",
+    "In 1947, Montgomery Ward turned the copyright over to May.",
+    "Johnny Marks wrote the Rudolph song, made famous by Gene Autry in 1949."
+   ],
+   "lesson": "A free gift at the door is there to get you inside.",
+   "icons": {
+    "hero": "book-open",
+    "bait": "gift",
+    "real": "store"
+   },
+   "source": "Chicago History Museum; MPR News (Dec 2011)",
+   "confidence": "high"
+  },
+  {
+   "id": "holiday-return-window",
+   "case": "THE LONG RETURN",
+   "trick": "lenient return policy (endowment effect)",
+   "subject": "Extended holiday return windows and a 2016 meta-analysis of how return policies change buying",
+   "year": 2026,
+   "names": [
+    "Amazon",
+    "Amazon's",
+    "University of Texas at Dallas",
+    "UT Dallas",
+    "Texas",
+    "Dallas",
+    "Journal of Retailing",
+    "Narayan Janakiraman",
+    "Holly Syrdal",
+    "Ryan Freling",
+    "Janakiraman",
+    "Syrdal",
+    "Freling",
+    "January",
+    "November",
+    "December"
+   ],
+   "facts": [
+    "Amazon says most items bought between November 1 and December 31, 2026 can be returned until January 31, 2027.",
+    "In 2016, researchers led from the University of Texas at Dallas reviewed 21 papers on return policies, published in the Journal of Retailing.",
+    "Overall, lenient return policies led to more purchases; returns also rose, but by a smaller amount.",
+    "Longer return windows lowered return rates.",
+    "The authors suggest the longer people own a product, the more attached to it they become."
+   ],
+   "lesson": "An easy return makes buying easy and returning hard.",
+   "icons": {
+    "hero": "package",
+    "bait": "receipt",
+    "real": "package"
+   },
+   "source": "About Amazon (2026); Journal of Retailing (2016)",
+   "confidence": "high"
+  },
+  {
+   "id": "pnc-christmas-price-index",
+   "case": "THE CAROL BILL",
+   "trick": "repeat purchases add up",
+   "subject": "PNC's 2026 Christmas Price Index: one set of the song's gifts versus all 364 gifts",
+   "year": 2026,
+   "names": [
+    "PNC",
+    "PNC's",
+    "Christmas Price Index",
+    "The Twelve Days of Christmas",
+    "Twelve Days of Christmas",
+    "Christmas",
+    "True Love",
+    "True Cost of Christmas"
+   ],
+   "facts": [
+    "PNC prices the gifts in The Twelve Days of Christmas every year; 2026 is the index's 43rd year.",
+    "In 2026, one set of the song's 12 gifts costs $52,983.24, up 2.7%.",
+    "Buying all 364 gifts across the song's verses, the True Cost of Christmas, costs $223,602.76.",
+    "Bought online, one set of the 12 gifts costs $57,216.78.",
+    "The twelve drummers drumming rose 8.4%, the biggest increase."
+   ],
+   "lesson": "The price of one is not the price of every time.",
+   "icons": {
+    "hero": "gift",
+    "bait": "gift",
+    "real": "receipt"
+   },
+   "source": "PNC Christmas Price Index 2026 (pnc.com, Dec 2026)",
+   "confidence": "high"
   }
  ]
 }

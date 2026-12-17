@@ -1,0 +1,284 @@
+{
+ "id": "holiday-return-window",
+ "case": "THE LONG RETURN",
+ "title": "The return you never made",
+ "caption": "Ever kept something you meant to send back?\nLong return windows help explain why.",
+ "source": "About Amazon (2026); Journal of Retailing (2016)",
+ "beats": [
+  {
+   "say": "Have you ever kept something you meant to return?",
+   "scene": "Hero",
+   "props": {
+    "art": "package",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "EASY RETURNS?",
+    "sub": "OR EASY TO KEEP?"
+   }
+  },
+  {
+   "say": "It sat in the box. Then the date passed.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AT HOME",
+    "text": "STILL IN THE BOX",
+    "tags": [
+     {
+      "text": "RETURN DATE GONE",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Buy something on Amazon in November or December.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Holiday order",
+      "sub": "Amazon",
+      "price": "NOV-DEC",
+      "art": "package"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Most items can come back until January 31.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Holiday order",
+      "sub": "Amazon",
+      "price": "NOV-DEC",
+      "art": "package"
+     },
+     {
+      "title": "Return by",
+      "sub": "Most items",
+      "price": "JAN 31",
+      "art": "receipt"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2016, researchers reviewed 21 papers on return rules.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE STUDY, 2016",
+    "text": "21 PAPERS ON RETURNS"
+   }
+  },
+  {
+   "say": "Easy return rules led to more buying.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Easy returns",
+      "sub": "21 papers",
+      "price": "MORE BUYING",
+      "art": "shopping-cart"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Returns went up too, but by less.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Easy returns",
+      "sub": "21 papers",
+      "price": "MORE BUYING",
+      "art": "shopping-cart"
+     },
+     {
+      "title": "Returns",
+      "sub": "Also rose",
+      "price": "UP, BY LESS",
+      "art": "package"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And longer return windows meant fewer returns.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Easy returns",
+      "sub": "21 papers",
+      "price": "MORE BUYING",
+      "art": "shopping-cart"
+     },
+     {
+      "title": "Returns",
+      "sub": "Also rose",
+      "price": "UP, BY LESS",
+      "art": "package"
+     },
+     {
+      "title": "Longer window",
+      "sub": "More time",
+      "price": "RETURNS DOWN",
+      "art": "receipt"
+     }
+    ],
+    "point": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "say": "Researchers think the longer it sits, the more it feels yours.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Easy returns",
+      "sub": "21 papers",
+      "price": "MORE BUYING",
+      "art": "shopping-cart"
+     },
+     {
+      "title": "Returns",
+      "sub": "Also rose",
+      "price": "UP, BY LESS",
+      "art": "package"
+     },
+     {
+      "title": "Longer window",
+      "sub": "More time",
+      "price": "RETURNS DOWN",
+      "art": "receipt",
+      "tags": [
+       {
+        "text": "FEELS LIKE YOURS",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Like a puppy on a trial weekend. It rarely goes back.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "TRIAL PUPPY, KEPT PUPPY"
+   }
+  },
+  {
+   "say": "That pull has a name: the endowment effect.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "OWN IT, KEEP IT",
+    "text": "THE ENDOWMENT EFFECT"
+   }
+  },
+  {
+   "say": "A $19 hoodie, one week to return. You decide fast.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Hoodie",
+      "sub": "Online",
+      "price": "$19",
+      "art": "shirt"
+     },
+     {
+      "title": "Return window",
+      "sub": "Free returns",
+      "price": "FREE",
+      "art": "receipt"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "ONE WEEK",
+     "THREE MONTHS"
+    ]
+   }
+  },
+  {
+   "say": "Give it three months, and it's just your hoodie now.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Hoodie",
+      "sub": "Online",
+      "price": "$19",
+      "art": "shirt"
+     },
+     {
+      "title": "Return window",
+      "sub": "Free returns",
+      "price": "FREE",
+      "art": "receipt"
+     }
+    ],
+    "after": [
+     {
+      "title": "Hoodie",
+      "sub": "Online",
+      "price": "$19",
+      "art": "shirt",
+      "badge": {
+       "text": "KEPT",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "Return window",
+      "sub": "Free returns",
+      "price": "FREE",
+      "art": "receipt",
+      "badge": {
+       "text": "NOW 3 MONTHS",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "ONE WEEK",
+     "THREE MONTHS"
+    ]
+   }
+  },
+  {
+   "say": "Long return window? Decide the day it arrives.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LONG RETURN WINDOW?",
+    "text": "DECIDE ON DAY ONE"
+   }
+  },
+  {
+   "say": "What's still in a box you meant to return?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
