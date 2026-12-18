@@ -1,5 +1,5 @@
 {
- "next_ep": 40,
+ "next_ep": 41,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -39,7 +39,8 @@
   "ons-shrinkflation",
   "match-guarantee",
   "cookie-jar-scarcity",
-  "uber-sydney-surge"
+  "uber-sydney-surge",
+  "gift-card-breakage"
  ],
  "episodes": {
   "1": {
@@ -629,7 +630,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-18T07:16:00+00:00"
+  },
+  "40": {
+   "id": "gift-card-breakage",
+   "title": "The gift card in your drawer",
+   "posted_at": "2026-12-18T00:44:54+00:00",
+   "release": "ep-040",
+   "author": "claude-bank",
+   "text": "Ever left money on a gift card?\nHere's who keeps it.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-040/040-gift-card-breakage.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-19T07:24:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-18T07:16:00+00:00"
+ "buffer_last_due": "2026-12-19T07:24:00+00:00"
 }
