@@ -1,5 +1,5 @@
 {
- "next_ep": 42,
+ "next_ep": 43,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -41,7 +41,8 @@
   "cookie-jar-scarcity",
   "uber-sydney-surge",
   "gift-card-breakage",
-  "tickle-me-elmo"
+  "tickle-me-elmo",
+  "rudolph-montgomery-ward"
  ],
  "episodes": {
   "1": {
@@ -661,7 +662,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-20T07:16:00+00:00"
+  },
+  "42": {
+   "id": "rudolph-montgomery-ward",
+   "title": "The reindeer born as an ad",
+   "posted_at": "2026-12-19T23:58:29+00:00",
+   "release": "ep-042",
+   "author": "claude-bank",
+   "text": "Ever gone into a store for the free thing?\nRudolph started as a 1939 store giveaway.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-042/042-rudolph-montgomery-ward.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-21T07:15:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-20T07:16:00+00:00"
+ "buffer_last_due": "2026-12-21T07:15:00+00:00"
 }
