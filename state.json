@@ -1,5 +1,5 @@
 {
- "next_ep": 41,
+ "next_ep": 42,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -40,7 +40,8 @@
   "match-guarantee",
   "cookie-jar-scarcity",
   "uber-sydney-surge",
-  "gift-card-breakage"
+  "gift-card-breakage",
+  "tickle-me-elmo"
  ],
  "episodes": {
   "1": {
@@ -645,7 +646,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-19T07:24:00+00:00"
+  },
+  "41": {
+   "id": "tickle-me-elmo",
+   "title": "The doll that sold out",
+   "posted_at": "2026-12-19T00:39:45+00:00",
+   "release": "ep-041",
+   "author": "claude-bank",
+   "text": "Ever wanted something more once it sold out?\nThe 1996 Elmo rush shows why.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-041/041-tickle-me-elmo.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-20T07:16:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-19T07:24:00+00:00"
+ "buffer_last_due": "2026-12-20T07:16:00+00:00"
 }
