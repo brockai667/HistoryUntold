@@ -1,5 +1,5 @@
 {
- "next_ep": 43,
+ "next_ep": 44,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -42,7 +42,8 @@
   "uber-sydney-surge",
   "gift-card-breakage",
   "tickle-me-elmo",
-  "rudolph-montgomery-ward"
+  "rudolph-montgomery-ward",
+  "holiday-return-window"
  ],
  "episodes": {
   "1": {
@@ -677,7 +678,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-21T07:15:00+00:00"
+  },
+  "43": {
+   "id": "holiday-return-window",
+   "title": "The return you never made",
+   "posted_at": "2026-12-21T00:30:00+00:00",
+   "release": "ep-043",
+   "author": "claude-bank",
+   "text": "Ever kept something you meant to send back?\nLong return windows help explain why.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-043/043-holiday-return-window.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-22T07:14:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-21T07:15:00+00:00"
+ "buffer_last_due": "2026-12-22T07:14:00+00:00"
 }
