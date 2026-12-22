@@ -1,5 +1,5 @@
 {
- "next_ep": 44,
+ "next_ep": 45,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -43,7 +43,8 @@
   "gift-card-breakage",
   "tickle-me-elmo",
   "rudolph-montgomery-ward",
-  "holiday-return-window"
+  "holiday-return-window",
+  "pnc-christmas-price-index"
  ],
  "episodes": {
   "1": {
@@ -693,7 +694,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-22T07:14:00+00:00"
+  },
+  "44": {
+   "id": "pnc-christmas-price-index",
+   "title": "The true cost of one carol",
+   "posted_at": "2026-12-22T02:46:14+00:00",
+   "release": "ep-044",
+   "author": "claude-bank",
+   "text": "Ever bought something cheap so often it got expensive?\nOne Christmas carol shows the math.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-044/044-pnc-christmas-price-index.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-23T07:04:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-22T07:14:00+00:00"
+ "buffer_last_due": "2026-12-23T07:04:00+00:00"
 }

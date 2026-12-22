@@ -1,0 +1,313 @@
+{
+ "id": "pnc-christmas-price-index",
+ "case": "THE CAROL BILL",
+ "title": "The true cost of one carol",
+ "caption": "Ever bought something cheap so often it got expensive?\nOne Christmas carol shows the math.",
+ "source": "PNC Christmas Price Index 2026 (pnc.com, Dec 2026)",
+ "beats": [
+  {
+   "say": "Ever bought something cheap so often it got expensive?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "JUST ONE MORE?",
+    "sub": "OR EVERY SINGLE DAY?"
+   }
+  },
+  {
+   "say": "One snack is nothing. Every day is a bill.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AFTER CLASS",
+    "text": "ONE IS NOTHING",
+    "tags": [
+     {
+      "text": "EVERY DAY IS A BILL",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Every year, PNC prices the gifts from The Twelve Days of Christmas.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One of each gift costs $52,983.24 this year.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     },
+     {
+      "title": "One of each",
+      "sub": "All 12 gifts",
+      "price": "$52,983.24",
+      "art": "gift"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But count every gift in every verse. That's 364 gifts.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     },
+     {
+      "title": "One of each",
+      "sub": "All 12 gifts",
+      "price": "$52,983.24",
+      "art": "gift"
+     },
+     {
+      "title": "Every verse",
+      "sub": "364 gifts",
+      "art": "receipt"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Together they cost $223,602.76.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     },
+     {
+      "title": "One of each",
+      "sub": "All 12 gifts",
+      "price": "$52,983.24",
+      "art": "gift"
+     },
+     {
+      "title": "Every verse",
+      "sub": "364 gifts",
+      "price": "$223,602.76",
+      "priceRed": true,
+      "art": "receipt"
+     }
+    ],
+    "point": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "say": "Same gifts. They just keep coming back.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     },
+     {
+      "title": "One of each",
+      "sub": "All 12 gifts",
+      "price": "$52,983.24",
+      "art": "gift",
+      "tags": [
+       {
+        "text": "WHAT YOU PICTURE",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Every verse",
+      "sub": "364 gifts",
+      "price": "$223,602.76",
+      "priceRed": true,
+      "art": "receipt",
+      "tags": [
+       {
+        "text": "WHAT YOU PAY",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "You picture one of each, not every verse.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Twelve Days",
+      "sub": "PNC price check, 2026",
+      "art": "gift"
+     },
+     {
+      "title": "One of each",
+      "sub": "All 12 gifts",
+      "price": "$52,983.24",
+      "art": "gift",
+      "tags": [
+       {
+        "text": "WHAT YOU PICTURE",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Every verse",
+      "sub": "364 gifts",
+      "price": "$223,602.76",
+      "priceRed": true,
+      "art": "receipt",
+      "tags": [
+       {
+        "text": "WHAT YOU PAY",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ],
+    "point": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "say": "Like a phone game where every coin pack feels cheap.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "EVERY PACK FEELS CHEAP"
+   }
+  },
+  {
+   "say": "So you skip the real question: how many times?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "HOW MANY TIMES?"
+   }
+  },
+  {
+   "say": "A $3 snack after class feels like nothing.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Snack",
+      "sub": "After class",
+      "price": "$3",
+      "art": "candy"
+     },
+     {
+      "title": "Every weekday",
+      "sub": "Same snack",
+      "price": "$15",
+      "art": "receipt"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "ONE SNACK",
+     "EVERY WEEKDAY"
+    ]
+   }
+  },
+  {
+   "say": "Every weekday, it's $15 a week. Same snack.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Snack",
+      "sub": "After class",
+      "price": "$3",
+      "art": "candy"
+     },
+     {
+      "title": "Every weekday",
+      "sub": "Same snack",
+      "price": "$15",
+      "art": "receipt"
+     }
+    ],
+    "after": [
+     {
+      "title": "Snack",
+      "sub": "After class",
+      "price": "$3",
+      "art": "candy",
+      "badge": {
+       "text": "FEELS SMALL",
+       "tone": "plain"
+      }
+     },
+     {
+      "title": "Every weekday",
+      "sub": "Same snack",
+      "price": "$15",
+      "art": "receipt",
+      "badge": {
+       "text": "EACH WEEK",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "ONE SNACK",
+     "EVERY WEEKDAY"
+    ]
+   }
+  },
+  {
+   "say": "Cheap thing? Count how many times you'll buy it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHEAP THING?",
+    "text": "COUNT THE TIMES"
+   }
+  },
+  {
+   "say": "What small buy adds up for you every week?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
