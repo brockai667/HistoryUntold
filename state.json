@@ -1,5 +1,5 @@
 {
- "next_ep": 45,
+ "next_ep": 46,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -44,7 +44,8 @@
   "tickle-me-elmo",
   "rudolph-montgomery-ward",
   "holiday-return-window",
-  "pnc-christmas-price-index"
+  "pnc-christmas-price-index",
+  "free-shipping-threshold"
  ],
  "episodes": {
   "1": {
@@ -709,7 +710,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-23T07:04:00+00:00"
+  },
+  "45": {
+   "id": "free-shipping-threshold",
+   "title": "The item you added for shipping",
+   "posted_at": "2026-12-23T01:30:09+00:00",
+   "release": "ep-045",
+   "author": "claude-bank",
+   "text": "Ever added one more thing to get free shipping?\nHere's what it really costs.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-045/045-free-shipping-threshold.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-24T07:20:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-23T07:04:00+00:00"
+ "buffer_last_due": "2026-12-24T07:20:00+00:00"
 }

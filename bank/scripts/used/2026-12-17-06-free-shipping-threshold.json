@@ -1,0 +1,246 @@
+{
+ "id": "free-shipping-threshold",
+ "case": "THE EXTRA ITEM",
+ "title": "The item you added for shipping",
+ "caption": "Ever added one more thing to get free shipping?\nHere's what it really costs.",
+ "source": "YouGov via Retail Dive, 'Unboxing online shopping' (2025)",
+ "beats": [
+  {
+   "say": "Ever bought extra stuff just to get free shipping?",
+   "scene": "Hero",
+   "props": {
+    "art": "package",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "FREE SHIPPING?",
+    "sub": "OR A BIGGER CART?"
+   }
+  },
+  {
+   "say": "One last-minute gift in your cart. Then: add more, ship free.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LAST-MINUTE GIFT",
+    "text": "ADD MORE, SHIP FREE",
+    "tags": [
+     {
+      "text": "ALMOST THERE",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2025, YouGov surveyed online shoppers in the US.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Shopping survey",
+      "sub": "YouGov, 2025",
+      "art": "book-open",
+      "tags": [
+       {
+        "text": "US SHOPPERS",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "67% say they buy more, only so shipping is free.",
+   "scene": "Crowd",
+   "props": {
+    "job": "BUY MORE FOR FREE SHIPPING?",
+    "options": [
+     {
+      "label": "Buy more",
+      "art": "shopping-cart",
+      "value": 67
+     },
+     {
+      "label": "Did not say",
+      "art": "wallet",
+      "value": 33
+     }
+    ],
+    "total": 100
+   }
+  },
+  {
+   "say": "And 89% say free shipping matters when they buy.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE SHIPPING MATTERS",
+    "text": "89%"
+   }
+  },
+  {
+   "say": "The fee did not vanish. It turned into extra stuff.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Shipping fee",
+      "sub": "Gone at checkout",
+      "price": "FREE",
+      "art": "truck",
+      "tags": [
+       {
+        "text": "NOT REALLY FREE",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "Your cart",
+      "sub": "Extra stuff added",
+      "price": "BIGGER",
+      "art": "shopping-cart"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's like a free drink, but only with the large meal.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "FREE, IF YOU BUY MORE"
+   }
+  },
+  {
+   "say": "So you skip the question: did I need the extra item?",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Shipping fee",
+      "sub": "Gone at checkout",
+      "price": "FREE",
+      "art": "truck"
+     },
+     {
+      "title": "Your cart",
+      "sub": "Extra stuff added",
+      "price": "BIGGER",
+      "art": "shopping-cart",
+      "tags": [
+       {
+        "text": "NEEDED IT?",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Spend enough and shipping is free. That's a free shipping minimum.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE LINE YOU CROSS",
+    "text": "FREE SHIPPING MINIMUM"
+   }
+  },
+  {
+   "say": "A $15 gift. Shipping costs $5. Free from $20.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Gift",
+      "sub": "In your cart",
+      "price": "$15",
+      "art": "gift"
+     },
+     {
+      "title": "Shipping",
+      "sub": "Free from $20",
+      "price": "$5",
+      "art": "truck"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "SHIPPING FEE",
+     "FREE SHIPPING"
+    ]
+   }
+  },
+  {
+   "say": "So you add $6 socks. That's $1 more than the fee.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Gift",
+      "sub": "In your cart",
+      "price": "$15",
+      "art": "gift"
+     },
+     {
+      "title": "Shipping",
+      "sub": "Free from $20",
+      "price": "$5",
+      "art": "truck"
+     }
+    ],
+    "after": [
+     {
+      "title": "Gift",
+      "sub": "In your cart",
+      "price": "$15",
+      "art": "gift",
+      "badge": {
+       "text": "STILL $15",
+       "tone": "plain"
+      }
+     },
+     {
+      "title": "Socks",
+      "sub": "Never needed",
+      "price": "$6",
+      "art": "package",
+      "badge": {
+       "text": "$1 OVER FEE",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "SHIPPING FEE",
+     "FREE SHIPPING"
+    ]
+   }
+  },
+  {
+   "say": "Compare the extra item to the fee, not to zero.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE SHIPPING?",
+    "text": "EXTRA ITEM OR FEE?"
+   }
+  },
+  {
+   "say": "What did you add to your cart for free shipping?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
