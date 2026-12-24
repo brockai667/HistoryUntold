@@ -1,0 +1,271 @@
+{
+ "id": "kfc-christmas-japan",
+ "case": "THE CHRISTMAS BUCKET",
+ "title": "The Christmas chicken bucket",
+ "caption": "Ever wondered who decided what you eat at Christmas?\nIn Japan, an ad did.",
+ "source": "KFC Global, 'How Kentucky for Christmas began' (2020)",
+ "beats": [
+  {
+   "say": "Ever wondered who decided what you eat at Christmas?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "CHRISTMAS DINNER",
+     "tone": "yellow"
+    },
+    "title": "YOUR TRADITION?",
+    "sub": "OR SOMEONE'S AD?"
+   }
+  },
+  {
+   "say": "Same table. Same dish. Every single year.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHRISTMAS DINNER",
+    "text": "SAME DISH EVERY YEAR"
+   }
+  },
+  {
+   "say": "In Japan, a KFC bucket is a Christmas tradition.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Christmas bucket",
+      "sub": "KFC, Japan",
+      "art": "utensils"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It started in 1974, with KFC Japan's first Christmas campaign.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Christmas bucket",
+      "sub": "KFC, Japan",
+      "art": "utensils"
+     },
+     {
+      "title": "First campaign",
+      "sub": "KFC Japan, 1974",
+      "art": "newspaper"
+     }
+    ]
+   }
+  },
+  {
+   "say": "KFC says the spark was a customer who missed turkey.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Christmas bucket",
+      "sub": "KFC, Japan",
+      "art": "utensils"
+     },
+     {
+      "title": "First campaign",
+      "sub": "KFC Japan, 1974",
+      "art": "newspaper"
+     },
+     {
+      "title": "The spark",
+      "sub": "No turkey in Japan",
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "December 24 is now ten times busier than average.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "DECEMBER 24",
+    "text": "TEN TIMES BUSIER",
+    "tags": [
+     {
+      "text": "BUSIEST DAY OF THE YEAR",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "This was not an old custom. It started as an ad.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Christmas bucket",
+      "sub": "KFC, Japan",
+      "art": "utensils",
+      "tags": [
+       {
+        "text": "TRADITION",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "First campaign",
+      "sub": "KFC Japan, 1974",
+      "art": "newspaper",
+      "tags": [
+       {
+        "text": "STARTED AS AN AD",
+        "tone": "yellow"
+       }
+      ]
+     },
+     {
+      "title": "The spark",
+      "sub": "No turkey in Japan",
+      "art": "store"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Like a song you hear until you hum it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "HEARD IT, NOW HUM IT"
+   }
+  },
+  {
+   "say": "So nobody asks: would we pick it without the ad?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "WOULD WE PICK IT?"
+   }
+  },
+  {
+   "say": "KFC Japan even takes Christmas preorders from late October.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Preorders open",
+      "sub": "KFC Japan",
+      "price": "LATE OCT",
+      "art": "receipt"
+     },
+     {
+      "title": "Busiest day",
+      "sub": "KFC Japan",
+      "price": "DEC 24",
+      "art": "utensils"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "That's an ad turning into a tradition.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE TRICK",
+    "text": "AN AD BECOMES TRADITION"
+   }
+  },
+  {
+   "say": "A cafe sells a $6 winter drink once a year.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Winter drink",
+      "sub": "Once a year",
+      "price": "$6",
+      "art": "coffee"
+     },
+     {
+      "title": "You",
+      "sub": "First winter",
+      "art": "shopping-bag"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "FIRST WINTER",
+     "THIRD WINTER"
+    ]
+   }
+  },
+  {
+   "say": "Three winters later, you call it tradition.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Winter drink",
+      "sub": "Once a year",
+      "price": "$6",
+      "art": "coffee"
+     },
+     {
+      "title": "You",
+      "sub": "First winter",
+      "art": "shopping-bag"
+     }
+    ],
+    "after": [
+     {
+      "title": "Winter drink",
+      "sub": "Once a year",
+      "price": "$6",
+      "art": "coffee",
+      "badge": {
+       "text": "TRADITION",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "First winter",
+      "art": "shopping-bag",
+      "badge": {
+       "text": "EVERY YEAR",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "FIRST WINTER",
+     "THIRD WINTER"
+    ]
+   }
+  },
+  {
+   "say": "Ask who started it: your family, or an ad?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THIS CHRISTMAS",
+    "text": "FAMILY OR AD?"
+   }
+  },
+  {
+   "say": "What does your family eat every Christmas?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
