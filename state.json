@@ -1,5 +1,5 @@
 {
- "next_ep": 47,
+ "next_ep": 48,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -46,7 +46,8 @@
   "holiday-return-window",
   "pnc-christmas-price-index",
   "free-shipping-threshold",
-  "kfc-christmas-japan"
+  "kfc-christmas-japan",
+  "deadweight-christmas"
  ],
  "episodes": {
   "1": {
@@ -741,7 +742,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-25T07:10:00+00:00"
+  },
+  "47": {
+   "id": "deadweight-christmas",
+   "title": "The gift that lost value",
+   "posted_at": "2026-12-25T01:28:02+00:00",
+   "release": "ep-047",
+   "author": "claude-bank",
+   "text": "Ever got a gift you would never buy yourself?\nAn economist measured that gap.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-047/047-deadweight-christmas.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-26T07:22:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-25T07:10:00+00:00"
+ "buffer_last_due": "2026-12-26T07:22:00+00:00"
 }

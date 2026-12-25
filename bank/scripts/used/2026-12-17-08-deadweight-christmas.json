@@ -1,0 +1,296 @@
+{
+ "id": "deadweight-christmas",
+ "case": "THE GIFT GAP",
+ "title": "The gift that lost value",
+ "caption": "Ever got a gift you would never buy yourself?\nAn economist measured that gap.",
+ "source": "Waldfogel (1993), American Economic Review",
+ "beats": [
+  {
+   "say": "Ever opened a gift and wondered what it cost?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "GIFT TIME",
+     "tone": "yellow"
+    },
+    "title": "A NICE GIFT?",
+    "sub": "OR MONEY LOST?"
+   }
+  },
+  {
+   "say": "You smile. You say thanks. You'd never buy it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CHRISTMAS MORNING",
+    "text": "SMILE, SAY THANKS",
+    "tags": [
+     {
+      "text": "WOULD NOT BUY IT",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1993, economist Joel Waldfogel surveyed students at Yale.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift survey",
+      "sub": "Yale, 1993",
+      "art": "graduation-cap"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He asked 86 of them about their gifts.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift survey",
+      "sub": "Yale, 1993",
+      "art": "graduation-cap",
+      "tags": [
+       {
+        "text": "86 STUDENTS",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The givers paid over $20,000 for those gifts.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift survey",
+      "sub": "Yale, 1993",
+      "art": "graduation-cap",
+      "tags": [
+       {
+        "text": "86 STUDENTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Givers paid",
+      "sub": "Gifts in the survey",
+      "price": "$20,000",
+      "art": "banknote"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The students valued the same gifts at about $19,000.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift survey",
+      "sub": "Yale, 1993",
+      "art": "graduation-cap",
+      "tags": [
+       {
+        "text": "86 STUDENTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Givers paid",
+      "sub": "Gifts in the survey",
+      "price": "$20,000",
+      "art": "banknote"
+     },
+     {
+      "title": "Worth to them",
+      "sub": "Same gifts",
+      "price": "$19,000",
+      "priceRed": true,
+      "art": "gift"
+     }
+    ],
+    "point": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "say": "Feelings did not count. Still, part of the value vanished.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "Gift survey",
+      "sub": "Yale, 1993",
+      "art": "graduation-cap",
+      "tags": [
+       {
+        "text": "86 STUDENTS",
+        "tone": "dark"
+       }
+      ]
+     },
+     {
+      "title": "Givers paid",
+      "sub": "Gifts in the survey",
+      "price": "$20,000",
+      "art": "banknote",
+      "tags": [
+       {
+        "text": "MONEY SPENT",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Worth to them",
+      "sub": "Same gifts",
+      "price": "$19,000",
+      "priceRed": true,
+      "art": "gift",
+      "tags": [
+       {
+        "text": "VALUE GONE",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Like someone else ordering your food. Close, but not quite.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "SOMEONE ELSE ORDERED"
+   }
+  },
+  {
+   "say": "The giver skips one question: would you pick this?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION THEY SKIP",
+    "text": "WOULD YOU PICK IT?"
+   }
+  },
+  {
+   "say": "On average, a gift felt worth 83.9% of its price.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "AVERAGE GIFT",
+    "text": "83.9% OF ITS PRICE"
+   }
+  },
+  {
+   "say": "His paper called it The Deadweight Loss of Christmas.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE NAME",
+    "text": "DEADWEIGHT LOSS"
+   }
+  },
+  {
+   "say": "Someone buys you a $20 sweater in the wrong color.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sweater",
+      "sub": "Wrong color",
+      "price": "$20",
+      "art": "shirt"
+     },
+     {
+      "title": "Worth to you",
+      "sub": "Honestly",
+      "art": "gift"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "THEY PAID",
+     "WORTH TO YOU"
+    ]
+   }
+  },
+  {
+   "say": "To you, it's worth $12.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sweater",
+      "sub": "Wrong color",
+      "price": "$20",
+      "art": "shirt"
+     },
+     {
+      "title": "Worth to you",
+      "sub": "Honestly",
+      "art": "gift"
+     }
+    ],
+    "after": [
+     {
+      "title": "Sweater",
+      "sub": "Wrong color",
+      "price": "$20",
+      "art": "shirt",
+      "badge": {
+       "text": "$8 GONE",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "Worth to you",
+      "sub": "Honestly",
+      "price": "$12",
+      "art": "gift",
+      "badge": {
+       "text": "SMILE ANYWAY",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "THEY PAID",
+     "WORTH TO YOU"
+    ]
+   }
+  },
+  {
+   "say": "Not sure what they want? Ask before you buy.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "GIFT TIP",
+    "text": "ASK BEFORE YOU BUY"
+   }
+  },
+  {
+   "say": "What gift did you smile at but never use?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
