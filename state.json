@@ -1,5 +1,5 @@
 {
- "next_ep": 48,
+ "next_ep": 49,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -47,7 +47,8 @@
   "pnc-christmas-price-index",
   "free-shipping-threshold",
   "kfc-christmas-japan",
-  "deadweight-christmas"
+  "deadweight-christmas",
+  "sale-sign-rochester"
  ],
  "episodes": {
   "1": {
@@ -757,7 +758,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-26T07:22:00+00:00"
+  },
+  "48": {
+   "id": "sale-sign-rochester",
+   "title": "The sale sign test",
+   "posted_at": "2026-12-26T01:17:58+00:00",
+   "release": "ep-048",
+   "author": "claude-bank",
+   "text": "Ever bought something just because it said sale?\nTwo stores show why to check the price.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-048/048-sale-sign-rochester.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-27T07:19:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-26T07:22:00+00:00"
+ "buffer_last_due": "2026-12-27T07:19:00+00:00"
 }
