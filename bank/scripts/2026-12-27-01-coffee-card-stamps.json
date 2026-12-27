@@ -1,0 +1,300 @@
+{
+ "id": "coffee-card-stamps",
+ "case": "THE FREE STAMPS",
+ "title": "The coffee card with free stamps",
+ "caption": "Ever wondered why a new loyalty card already has stamps on it?\nSame coffees to buy. You just finish faster.",
+ "source": "Kivetz, Urminsky & Zheng, J. of Marketing Research (2006)",
+ "beats": [
+  {
+   "say": "Ever wondered why a new loyalty card comes with free stamps?",
+   "scene": "Hero",
+   "props": {
+    "art": "coffee",
+    "tag": {
+     "text": "NEW CARD",
+     "tone": "yellow"
+    },
+    "title": "FREE STAMPS!",
+    "sub": "HOW NICE IS THAT?"
+   }
+  },
+  {
+   "say": "New coffee card, two stamps already on it. Nice!",
+   "scene": "Statement",
+   "props": {
+    "kicker": "NEW COFFEE CARD",
+    "text": "TWO STAMPS ALREADY ON IT"
+   }
+  },
+  {
+   "say": "Researchers gave 108 cafe customers a coffee card.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "108 CAFE CUSTOMERS",
+    "tags": [
+     {
+      "text": "2 KINDS OF CARD",
+      "tone": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Some got an empty card that needed 10 stamps.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Others needed 12, but two were already stamped.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket"
+     },
+     {
+      "title": "Head start card",
+      "sub": "Needs 12 stamps",
+      "art": "ticket",
+      "tags": [
+       {
+        "text": "2 STAMPS ON IT",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Count what's left to buy: 10 coffees on both.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket",
+      "price": "10 to buy"
+     },
+     {
+      "title": "Head start card",
+      "sub": "Needs 12 stamps",
+      "art": "ticket",
+      "tags": [
+       {
+        "text": "2 STAMPS ON IT",
+        "tone": "yellow"
+       }
+      ],
+      "price": "10 to buy"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "The free stamps save you nothing. They make you feel started.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket",
+      "price": "10 to buy"
+     },
+     {
+      "title": "Head start card",
+      "sub": "Needs 12 stamps",
+      "art": "ticket",
+      "tags": [
+       {
+        "text": "2 STAMPS ON IT",
+        "tone": "yellow"
+       }
+      ],
+      "price": "10 to buy",
+      "priceRed": true,
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Like a longer race where you start two steps in.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE A LONGER RACE",
+    "text": "YOU START TWO STEPS IN"
+   }
+  },
+  {
+   "say": "The empty card took 15.6 days to fill, on average.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket",
+      "price": "15.6 days"
+     },
+     {
+      "title": "Head start card",
+      "sub": "Needs 12 stamps",
+      "art": "ticket",
+      "tags": [
+       {
+        "text": "2 STAMPS ON IT",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "With the head start? Only 12.7.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Empty card",
+      "sub": "Needs 10 stamps",
+      "art": "ticket",
+      "price": "15.6 days"
+     },
+     {
+      "title": "Head start card",
+      "sub": "Needs 12 stamps",
+      "art": "ticket",
+      "tags": [
+       {
+        "text": "2 STAMPS ON IT",
+        "tone": "yellow"
+       }
+      ],
+      "price": "12.7 days"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Researchers call it the illusion of progress.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "SAME COFFEES, FASTER",
+    "text": "THE ILLUSION OF PROGRESS"
+   }
+  },
+  {
+   "say": "A sandwich card: buy 8, get one free. No hurry.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sandwich card",
+      "sub": "No stamps yet",
+      "price": "8 to buy",
+      "art": "sandwich"
+     },
+     {
+      "title": "You",
+      "sub": "In no hurry",
+      "art": "wallet"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "EMPTY",
+     "HEAD START"
+    ]
+   }
+  },
+  {
+   "say": "Add two boxes, already stamped. Suddenly it's sandwiches again.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Sandwich card",
+      "sub": "No stamps yet",
+      "price": "8 to buy",
+      "art": "sandwich"
+     },
+     {
+      "title": "You",
+      "sub": "In no hurry",
+      "art": "wallet"
+     }
+    ],
+    "after": [
+     {
+      "title": "Sandwich card",
+      "sub": "2 extra, 2 stamped",
+      "price": "8 to buy",
+      "art": "sandwich",
+      "badge": {
+       "text": "HEAD START",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "Almost there?",
+      "art": "wallet",
+      "badge": {
+       "text": "SANDWICH TODAY",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "EMPTY",
+     "HEAD START"
+    ]
+   }
+  },
+  {
+   "say": "Count the coffees left, not the stamps.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE STAMPS?",
+    "text": "COUNT WHAT'S LEFT TO BUY"
+   }
+  },
+  {
+   "say": "Which stamp card is in your wallet right now?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

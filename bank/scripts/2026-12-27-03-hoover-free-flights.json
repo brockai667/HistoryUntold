@@ -1,0 +1,317 @@
+{
+ "id": "hoover-free-flights",
+ "case": "THE FREE FLIGHTS",
+ "title": "The vacuum with free flights",
+ "caption": "Ever bought something just for the free gift?\nHoover once gave away a gift worth more than the purchase.",
+ "source": "Time (1993); Spokesman-Review (1996); The Hustle",
+ "beats": [
+  {
+   "say": "Ever bought something just to get the free gift?",
+   "scene": "Hero",
+   "props": {
+    "art": "gift",
+    "tag": {
+     "text": "BE HONEST",
+     "tone": "yellow"
+    },
+    "title": "FREE GIFT!",
+    "sub": "WHAT DID YOU BUY?"
+   }
+  },
+  {
+   "say": "A free mug? A free bag? Yes please.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE WITH PURCHASE",
+    "text": "A MUG? A BAG?"
+   }
+  },
+  {
+   "say": "In the UK, vacuum maker Hoover went much bigger.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "HOOVER, UK, 1992",
+    "text": "A MUCH BIGGER GIFT"
+   }
+  },
+  {
+   "say": "Spend £100 on Hoover products.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Get two free flights to the US, worth about £600.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine"
+     },
+     {
+      "title": "Two free flights",
+      "sub": "UK to US and back",
+      "price": "£600",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "THE GIFT",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The gift was worth far more than the purchase.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine"
+     },
+     {
+      "title": "Two free flights",
+      "sub": "UK to US and back",
+      "price": "£600",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "THE GIFT",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Many buyers didn't want the machine. They wanted the flights.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine"
+     },
+     {
+      "title": "Two free flights",
+      "sub": "UK to US and back",
+      "price": "£600",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "THE GIFT",
+        "tone": "yellow"
+       }
+      ],
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The gift is a magnet. You stop seeing the product.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine",
+      "tags": [
+       {
+        "text": "STILL NEED IT?",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Two free flights",
+      "sub": "UK to US and back",
+      "price": "£600",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "THE GIFT",
+        "tone": "yellow"
+       }
+      ],
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Claiming the gift took a receipt, forms and deadlines.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Hoover products",
+      "sub": "Spend at least",
+      "price": "£100",
+      "art": "washing-machine"
+     },
+     {
+      "title": "Two free flights",
+      "sub": "UK to US and back",
+      "price": "£600",
+      "art": "plane",
+      "tags": [
+       {
+        "text": "RECEIPT",
+        "tone": "dark"
+       },
+       {
+        "text": "FORMS",
+        "tone": "dark"
+       },
+       {
+        "text": "DEADLINES",
+        "tone": "dark"
+       }
+      ],
+      "stamp": "BAIT"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Around 220,000 people reportedly got their flights.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "220,000 PEOPLE GOT FLIGHTS",
+    "tags": [
+     {
+      "text": "REPORTED FIGURE",
+      "tone": "plain"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoover's owner set aside $30 million and fired three executives.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "$30 MILLION FOR FLIGHTS",
+    "tags": [
+     {
+      "text": "3 EXECUTIVES FIRED",
+      "tone": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Shops call this a gift with purchase.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE GIFT DOES THE SELLING",
+    "text": "GIFT WITH PURCHASE"
+   }
+  },
+  {
+   "say": "An $18 face cream. You walk past.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Face cream",
+      "sub": "You'd skip it",
+      "price": "$18",
+      "art": "droplets"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "NO GIFT",
+     "FREE GIFT"
+    ]
+   }
+  },
+  {
+   "say": "Add a free bag. Suddenly you need face cream.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Face cream",
+      "sub": "You'd skip it",
+      "price": "$18",
+      "art": "droplets"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Face cream",
+      "sub": "Same cream",
+      "price": "$18",
+      "art": "droplets",
+      "badge": {
+       "text": "NEED IT!",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "Bag",
+      "sub": "The gift",
+      "price": "FREE",
+      "art": "shopping-bag"
+     }
+    ],
+    "labels": [
+     "NO GIFT",
+     "FREE GIFT"
+    ]
+   }
+  },
+  {
+   "say": "Ask: would I buy it without the gift?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "FREE GIFT?",
+    "text": "WOULD I BUY IT WITHOUT THE GIFT?"
+   }
+  },
+  {
+   "say": "What did you buy just for the freebie?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

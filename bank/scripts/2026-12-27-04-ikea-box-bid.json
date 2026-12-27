@@ -1,0 +1,300 @@
+{
+ "id": "ikea-box-bid",
+ "case": "THE SELF-BUILT BOX",
+ "title": "The box that felt worth more",
+ "caption": "Ever felt weirdly proud of furniture you built yourself?\nThat feeling changes what you would pay.",
+ "source": "Norton, Mochon & Ariely, J. Consumer Psychology (2012)",
+ "beats": [
+  {
+   "say": "Ever felt weirdly proud of furniture you built yourself?",
+   "scene": "Hero",
+   "props": {
+    "art": "hammer",
+    "tag": {
+     "text": "YOUR WORK",
+     "tone": "yellow"
+    },
+    "title": "YOU BUILT IT!",
+    "sub": "IS IT WORTH MORE?"
+   }
+  },
+  {
+   "say": "The shelf wobbles. You love it anyway.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "YOUR SHELF",
+    "text": "IT WOBBLES. YOU LOVE IT."
+   }
+  },
+  {
+   "say": "Researchers tested that with a plain IKEA storage box.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "NORTON, MOCHON AND ARIELY",
+    "text": "ONE PLAIN BOX"
+   }
+  },
+  {
+   "say": "Some people got the box already built.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Others had to build it.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package"
+     },
+     {
+      "title": "Built it yourself",
+      "sub": "Same storage box",
+      "art": "hammer"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then everyone could bid their own money on it.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package",
+      "tags": [
+       {
+        "text": "YOUR BID?",
+        "tone": "blue"
+       }
+      ]
+     },
+     {
+      "title": "Built it yourself",
+      "sub": "Same storage box",
+      "art": "hammer",
+      "tags": [
+       {
+        "text": "YOUR BID?",
+        "tone": "blue"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Without the work, bids averaged 48 cents.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package",
+      "price": "48 cents"
+     },
+     {
+      "title": "Built it yourself",
+      "sub": "Same storage box",
+      "art": "hammer"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The builders bid 78 cents. For an identical box!",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package",
+      "price": "48 cents"
+     },
+     {
+      "title": "Built it yourself",
+      "sub": "Same storage box",
+      "art": "hammer",
+      "price": "78 cents"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "The box wasn't better. They bid extra for their own work.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Already built",
+      "sub": "IKEA storage box",
+      "art": "package",
+      "price": "48 cents"
+     },
+     {
+      "title": "Built it yourself",
+      "sub": "Same storage box",
+      "art": "hammer",
+      "price": "78 cents",
+      "tags": [
+       {
+        "text": "63% MORE",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's like a cake you baked. Lopsided, but yours.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE YOUR OWN CAKE",
+    "text": "LOPSIDED, BUT YOURS"
+   }
+  },
+  {
+   "say": "In another test, unfinished boxes got far lower bids.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Had to stop early",
+      "sub": "Last 2 steps missing",
+      "price": "59 cents",
+      "art": "wrench"
+     },
+     {
+      "title": "Finished the box",
+      "sub": "Every step done",
+      "price": "$1.46",
+      "art": "package"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "Researchers named it the IKEA effect.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "YOUR WORK ADDS THE VALUE",
+    "text": "THE IKEA EFFECT"
+   }
+  },
+  {
+   "say": "A ready-made lamp costs $15. It's just a lamp.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Lamp",
+      "sub": "Ready-made",
+      "price": "$15",
+      "art": "lamp"
+     },
+     {
+      "title": "You",
+      "sub": "Just a lamp",
+      "art": "heart"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "READY-MADE",
+     "IN PARTS"
+    ]
+   }
+  },
+  {
+   "say": "Same price, but in parts. You build it. Now it's special.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Lamp",
+      "sub": "Ready-made",
+      "price": "$15",
+      "art": "lamp"
+     },
+     {
+      "title": "You",
+      "sub": "Just a lamp",
+      "art": "heart"
+     }
+    ],
+    "after": [
+     {
+      "title": "Lamp",
+      "sub": "In parts",
+      "price": "$15",
+      "art": "lamp",
+      "badge": {
+       "text": "SAME PRICE",
+       "tone": "plain"
+      }
+     },
+     {
+      "title": "You",
+      "sub": "You built it",
+      "art": "heart",
+      "badge": {
+       "text": "MY LAMP!",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "READY-MADE",
+     "IN PARTS"
+    ]
+   }
+  },
+  {
+   "say": "Ask what you'd pay if a stranger had built it.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "PROUD OF IT?",
+    "text": "WHAT IF A STRANGER BUILT IT?"
+   }
+  },
+  {
+   "say": "What have you built and never thrown away?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

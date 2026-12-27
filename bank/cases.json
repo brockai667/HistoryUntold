@@ -1496,6 +1496,143 @@
    },
    "source": "FTC press release, 'FTC Sues LA Fitness for Making it Difficult for Consumers to Cancel Gym Memberships' (Aug 20, 2025)",
    "confidence": "high"
+  },
+  {
+   "id": "coffee-card-stamps",
+   "case": "THE FREE STAMPS",
+   "trick": "head start on a loyalty card (illusion of progress)",
+   "subject": "A cafe field experiment comparing an empty 10-stamp coffee card with a 12-stamp card that already had two stamps",
+   "year": 2006,
+   "names": [
+    "Ran Kivetz",
+    "Kivetz",
+    "Oleg Urminsky",
+    "Urminsky",
+    "Yuhuang Zheng",
+    "Zheng",
+    "Journal of Marketing Research",
+    "Columbia"
+   ],
+   "facts": [
+    "Researchers Ran Kivetz, Oleg Urminsky and Yuhuang Zheng gave 108 customers of a real cafe one of two coffee cards.",
+    "One card needed 10 stamps for a free coffee and started empty.",
+    "The other card needed 12 stamps, but came with two bonus stamps already on it.",
+    "Both groups had to buy the same 10 coffees to earn the free one.",
+    "On average, the empty card was completed in 15.6 days and the card with bonus stamps in 12.7 days.",
+    "The researchers call this effect the illusion of progress toward the goal; the study was published in 2006."
+   ],
+   "lesson": "Count what is left to buy, not what is already stamped.",
+   "icons": {
+    "hero": "coffee",
+    "bait": "ticket",
+    "real": "coffee"
+   },
+   "source": "Kivetz, Urminsky & Zheng, J. of Marketing Research (2006)",
+   "confidence": "high"
+  },
+  {
+   "id": "celtics-cash-or-card",
+   "case": "CASH OR CARD",
+   "trick": "paying by card hurts less (pain of paying)",
+   "subject": "An MIT auction of Celtics tickets where one half of the bidders expected to pay in cash and the other half by credit card",
+   "year": 2001,
+   "names": [
+    "MIT",
+    "Drazen Prelec",
+    "Prelec",
+    "Duncan Simester",
+    "Simester",
+    "Celtics",
+    "Boston Celtics",
+    "Marketing Letters",
+    "George Loewenstein",
+    "Loewenstein"
+   ],
+   "facts": [
+    "Drazen Prelec and Duncan Simester of MIT held a sealed-bid auction for one pair of Celtics tickets among master's students.",
+    "Half of the students expected to pay in cash and half by credit card; both groups would pay the next day.",
+    "The average bid was $29 with cash and $61 with a credit card.",
+    "Prelec said a dollar spent by credit card had a psychological cost of about 50 cents.",
+    "In a separate test with a restaurant dinner, the card effect did not always appear.",
+    "Prelec and George Loewenstein wrote about the 'pain of paying' in 1998; the ticket study was published in 2001."
+   ],
+   "lesson": "A card makes the same price hurt less.",
+   "icons": {
+    "hero": "credit-card",
+    "bait": "credit-card",
+    "real": "banknote"
+   },
+   "source": "Prelec & Simester, Marketing Letters (2001)",
+   "confidence": "high"
+  },
+  {
+   "id": "hoover-free-flights",
+   "case": "THE FREE FLIGHTS",
+   "trick": "gift with purchase (gift worth more than the product)",
+   "subject": "Hoover's 1992 UK offer of two free flights to the US with any purchase of at least £100",
+   "year": 1992,
+   "names": [
+    "Hoover",
+    "Hoover's",
+    "Maytag",
+    "UK",
+    "US",
+    "Britain",
+    "America",
+    "Vacuum"
+   ],
+   "facts": [
+    "In 1992, Hoover in the UK offered two free return flights to the US to customers who spent at least £100 on its products.",
+    "The two flights were worth about £600, while Hoover vacuum cleaners sold for as little as £100.",
+    "Many customers bought a Hoover product only to get the flights.",
+    "To claim, customers had to mail in a receipt and an application, then a registration form, each by a deadline.",
+    "Hoover sold far more appliances than it expected, and its travel agents could not meet the demand for flights.",
+    "In 1993, Hoover's US owner Maytag set up a $30 million fund for the promised flights and fired three top Hoover executives.",
+    "About 220,000 people reportedly got their flights; Hoover never released official figures.",
+    "In December 1996, customers who never got to fly sued Hoover."
+   ],
+   "lesson": "If you only want the gift, you are not buying the product.",
+   "icons": {
+    "hero": "gift",
+    "bait": "plane",
+    "real": "washing-machine"
+   },
+   "source": "Time (1993); Spokesman-Review (1996); The Hustle",
+   "confidence": "high"
+  },
+  {
+   "id": "ikea-box-bid",
+   "case": "THE SELF-BUILT BOX",
+   "trick": "IKEA effect (your own work raises the value)",
+   "subject": "Norton, Mochon and Ariely's test of what people bid for an IKEA storage box they built versus an identical one already built",
+   "year": 2012,
+   "names": [
+    "IKEA",
+    "Michael Norton",
+    "Norton",
+    "Daniel Mochon",
+    "Mochon",
+    "Dan Ariely",
+    "Ariely",
+    "Journal of Consumer Psychology"
+   ],
+   "facts": [
+    "Michael Norton, Daniel Mochon and Dan Ariely tested a plain black IKEA storage box with 52 people at a US university.",
+    "Some people built the box from its instructions; others got an identical box already built.",
+    "Everyone could then bid their own money to keep the box.",
+    "Builders bid 78 cents on average; people with the already built box bid 48 cents.",
+    "That is a 63% premium for the box they built themselves.",
+    "In another test, people who had to stop before the last two steps bid 59 cents; those who finished the box bid $1.46.",
+    "The researchers named it the IKEA effect; the paper was published in 2012."
+   ],
+   "lesson": "Your own work makes a thing feel worth more than it is.",
+   "icons": {
+    "hero": "hammer",
+    "bait": "hammer",
+    "real": "package"
+   },
+   "source": "Norton, Mochon & Ariely, J. Consumer Psychology (2012)",
+   "confidence": "high"
   }
  ]
 }

@@ -1,0 +1,266 @@
+{
+ "id": "celtics-cash-or-card",
+ "case": "CASH OR CARD",
+ "title": "Same tickets, paid by card",
+ "caption": "Why does tapping your card feel like spending nothing?\nOne ticket auction shows what a card does to a price.",
+ "source": "Prelec & Simester, Marketing Letters (2001)",
+ "beats": [
+  {
+   "say": "Why does tapping your card feel like spending nothing?",
+   "scene": "Hero",
+   "props": {
+    "art": "credit-card",
+    "tag": {
+     "text": "TAP",
+     "tone": "yellow"
+    },
+    "title": "TAP. DONE.",
+    "sub": "DID YOU FEEL THAT?"
+   }
+  },
+  {
+   "say": "You're buying game tickets. One tap, and it's over.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "GAME TICKETS",
+    "text": "ONE TAP AND IT'S OVER"
+   }
+  },
+  {
+   "say": "MIT researchers auctioned one pair of Celtics tickets to students.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "PRELEC AND SIMESTER, MIT",
+    "text": "ONE PAIR OF CELTICS TICKETS"
+   }
+  },
+  {
+   "say": "Half expected to pay in cash.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Cash group",
+      "sub": "Pays the next day",
+      "art": "banknote"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The other half, by credit card.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Cash group",
+      "sub": "Pays the next day",
+      "art": "banknote"
+     },
+     {
+      "title": "Card group",
+      "sub": "Pays the next day",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cash bids averaged $29.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Cash group",
+      "sub": "Pays the next day",
+      "art": "banknote",
+      "price": "$29"
+     },
+     {
+      "title": "Card group",
+      "sub": "Pays the next day",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Card bids? $61. For the same tickets!",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Cash group",
+      "sub": "Pays the next day",
+      "art": "banknote",
+      "price": "$29"
+     },
+     {
+      "title": "Card group",
+      "sub": "Pays the next day",
+      "art": "credit-card",
+      "price": "$61"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "The seats didn't get better. The card made paying hurt less.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Cash group",
+      "sub": "Pays the next day",
+      "art": "banknote",
+      "price": "$29"
+     },
+     {
+      "title": "Card group",
+      "sub": "Pays the next day",
+      "art": "credit-card",
+      "price": "$61",
+      "tags": [
+       {
+        "text": "HURTS LESS",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "With cash, you watch the money leave your hand.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "PAYING IN CASH",
+    "text": "YOU WATCH IT LEAVE"
+   }
+  },
+  {
+   "say": "By card, Prelec said, a dollar feels like about 50 cents.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "Dollar in cash",
+      "sub": "How it feels",
+      "price": "$1",
+      "art": "banknote"
+     },
+     {
+      "title": "Dollar by card",
+      "sub": "How it feels",
+      "price": "50 cents",
+      "art": "credit-card"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "So you skip the question: would I pay this in cash?",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE QUESTION YOU SKIP",
+    "text": "WOULD I PAY THIS IN CASH?"
+   }
+  },
+  {
+   "say": "Cash stings more. That's called the pain of paying.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "CASH STINGS MORE",
+    "text": "THE PAIN OF PAYING"
+   }
+  },
+  {
+   "say": "Lunch is $12 in cash. You stop there.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Lunch",
+      "sub": "Paid in cash",
+      "price": "$12",
+      "art": "sandwich"
+     },
+     null
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "CASH",
+     "CARD"
+    ]
+   }
+  },
+  {
+   "say": "Now you tap instead. A $5 dessert? Sure, why not.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "Lunch",
+      "sub": "Paid in cash",
+      "price": "$12",
+      "art": "sandwich"
+     },
+     null
+    ],
+    "after": [
+     {
+      "title": "Lunch",
+      "sub": "Paid by card",
+      "price": "$12",
+      "art": "sandwich"
+     },
+     {
+      "title": "Dessert",
+      "sub": "Paid by card",
+      "price": "$5",
+      "art": "cake-slice",
+      "badge": {
+       "text": "WHY NOT?",
+       "tone": "yellow"
+      }
+     }
+    ],
+    "labels": [
+     "CASH",
+     "CARD"
+    ]
+   }
+  },
+  {
+   "say": "Before you tap, picture handing over the bills.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "BEFORE YOU TAP",
+    "text": "PICTURE THE BILLS"
+   }
+  },
+  {
+   "say": "What did you tap for this week?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}
