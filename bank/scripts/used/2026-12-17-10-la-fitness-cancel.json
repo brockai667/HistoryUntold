@@ -1,0 +1,289 @@
+{
+ "id": "la-fitness-cancel",
+ "case": "THE HARD EXIT",
+ "title": "The gym that's hard to leave",
+ "caption": "Ever kept paying for a gym you stopped visiting?\nHere's what the FTC says about leaving.",
+ "source": "FTC press release on LA Fitness (Aug 20, 2025)",
+ "beats": [
+  {
+   "say": "Have you ever kept paying for a gym you stopped visiting?",
+   "scene": "Hero",
+   "props": {
+    "art": "dumbbell",
+    "tag": {
+     "text": "NEW YEAR",
+     "tone": "yellow"
+    },
+    "title": "EASY TO JOIN?",
+    "sub": "TRY TO LEAVE."
+   }
+  },
+  {
+   "say": "New year, new gym card.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "NEW YEAR",
+    "text": "NEW GYM CARD",
+    "tags": [
+     {
+      "text": "SIGNED UP FAST",
+      "tone": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2025, the FTC sued the companies behind LA Fitness.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "FTC lawsuit",
+      "sub": "LA Fitness, 2025",
+      "art": "landmark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Their memberships cost up to $299 a month.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 3,
+    "cards": [
+     {
+      "title": "FTC lawsuit",
+      "sub": "LA Fitness, 2025",
+      "art": "landmark"
+     },
+     {
+      "title": "Membership",
+      "sub": "Per month, up to",
+      "price": "$299",
+      "art": "credit-card"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The FTC says several employees could sign you up.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE FTC SAYS",
+    "text": "SEVERAL STAFF SIGN YOU UP"
+   }
+  },
+  {
+   "say": "But only one specific employee could cancel you.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "To join",
+      "sub": "FTC complaint",
+      "price": "SEVERAL",
+      "art": "key"
+     },
+     {
+      "title": "To cancel",
+      "sub": "FTC complaint",
+      "price": "ONLY ONE",
+      "priceRed": true,
+      "art": "mail"
+     }
+    ],
+    "point": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "say": "The FTC says cancelling meant a printed form, by mail or in person.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "To join",
+      "sub": "FTC complaint",
+      "price": "SEVERAL",
+      "art": "key"
+     },
+     {
+      "title": "To cancel",
+      "sub": "FTC complaint",
+      "price": "ONLY ONE",
+      "priceRed": true,
+      "art": "mail",
+      "tags": [
+       {
+        "text": "PRINTED FORM",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And only during hours when people are usually at work.",
+   "scene": "PriceList",
+   "mode": "blueprint",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "To join",
+      "sub": "FTC complaint",
+      "price": "SEVERAL",
+      "art": "key"
+     },
+     {
+      "title": "To cancel",
+      "sub": "FTC complaint",
+      "price": "ONLY ONE",
+      "priceRed": true,
+      "art": "mail",
+      "tags": [
+       {
+        "text": "PRINTED FORM",
+        "tone": "yellow"
+       },
+       {
+        "text": "WORK HOURS ONLY",
+        "tone": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Like a wide door in and a tiny door out.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "LIKE THIS",
+    "text": "WIDE DOOR IN, TINY DOOR OUT"
+   }
+  },
+  {
+   "say": "These are claims. The court will decide the case.",
+   "scene": "PriceList",
+   "props": {
+    "slots": 2,
+    "cards": [
+     {
+      "title": "FTC lawsuit",
+      "sub": "LA Fitness, 2025",
+      "art": "landmark",
+      "tags": [
+       {
+        "text": "FTC CLAIMS",
+        "tone": "dark"
+       },
+       {
+        "text": "COURT DECIDES",
+        "tone": "dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you keep paying instead of quitting. Easy in, hard out.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "THE TRAP",
+    "text": "EASY IN, HARD OUT"
+   }
+  },
+  {
+   "say": "A $10 app trial. One tap to start.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "App trial",
+      "sub": "One tap to start",
+      "price": "$10",
+      "art": "smartphone"
+     },
+     {
+      "title": "To cancel",
+      "sub": "Call to cancel",
+      "art": "phone"
+     }
+    ],
+    "after": [
+     null,
+     null
+    ],
+    "labels": [
+     "SIGN UP",
+     "CANCEL"
+    ]
+   }
+  },
+  {
+   "say": "To quit, you must call during work hours.",
+   "scene": "Compare",
+   "props": {
+    "before": [
+     {
+      "title": "App trial",
+      "sub": "One tap to start",
+      "price": "$10",
+      "art": "smartphone"
+     },
+     {
+      "title": "To cancel",
+      "sub": "Call to cancel",
+      "art": "phone"
+     }
+    ],
+    "after": [
+     {
+      "title": "App trial",
+      "sub": "One tap to start",
+      "price": "$10",
+      "art": "smartphone",
+      "badge": {
+       "text": "STILL PAYING",
+       "tone": "yellow"
+      }
+     },
+     {
+      "title": "To cancel",
+      "sub": "Call to cancel",
+      "art": "phone",
+      "badge": {
+       "text": "WORK HOURS",
+       "tone": "plain"
+      }
+     }
+    ],
+    "labels": [
+     "SIGN UP",
+     "CANCEL"
+    ]
+   }
+  },
+  {
+   "say": "Before you join, ask how you leave.",
+   "scene": "Statement",
+   "props": {
+    "kicker": "NEW YEAR, NEW GYM?",
+    "text": "ASK HOW YOU LEAVE"
+   }
+  },
+  {
+   "say": "What's the hardest thing you ever cancelled?",
+   "scene": "Outro",
+   "props": {}
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "next_ep": 49,
+ "next_ep": 50,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -48,7 +48,8 @@
   "free-shipping-threshold",
   "kfc-christmas-japan",
   "deadweight-christmas",
-  "sale-sign-rochester"
+  "sale-sign-rochester",
+  "la-fitness-cancel"
  ],
  "episodes": {
   "1": {
@@ -773,7 +774,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-27T07:19:00+00:00"
+  },
+  "49": {
+   "id": "la-fitness-cancel",
+   "title": "The gym that's hard to leave",
+   "posted_at": "2026-12-27T00:55:49+00:00",
+   "release": "ep-049",
+   "author": "claude-bank",
+   "text": "Ever kept paying for a gym you stopped visiting?\nHere's what the FTC says about leaving.\n\n#psychology #pricing #marketing #money #didyouknow\n\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com) · Licensed under CC BY 4.0",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-049/049-la-fitness-cancel.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-28T07:22:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-27T07:19:00+00:00"
+ "buffer_last_due": "2026-12-28T07:22:00+00:00"
 }
