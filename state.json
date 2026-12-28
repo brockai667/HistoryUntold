@@ -1,5 +1,5 @@
 {
- "next_ep": 51,
+ "next_ep": 52,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -805,7 +805,21 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-29T07:02:00+00:00"
+  },
+  "51": {
+   "id": "road-001-almost-home",
+   "title": "Almost Home on a Rainy Night",
+   "posted_at": "2026-12-28T22:12:19+01:00",
+   "release": "ep-051",
+   "author": "nove-video",
+   "text": "City rain, and one quiet moment under a bridge.\nComputer-made scene, not real footage.\n#rain #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-051/051-road-001-almost-home.mp4",
+   "buffer": [
+    "instagram"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-29T17:24:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-29T07:02:00+00:00"
+ "buffer_last_due": "2026-12-29T17:24:00+00:00"
 }
