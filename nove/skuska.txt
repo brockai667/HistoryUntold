@@ -1,13 +1,6 @@
 road-005-lighthouse
 road-035-above-the-clouds
 road-026-beside-the-train
-road-043-low-moon
-road-004-far-fireworks
-road-007-wind-farm
-road-010-forest-moon
-road-012-big-wheel
-road-013-silent-storm
-road-015-blue-hour
 road-017-northern-lights
 road-019-blue-cavern
 road-021-first-light

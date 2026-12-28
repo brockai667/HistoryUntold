@@ -229,10 +229,12 @@ class Sky:
         bt = math.tan(bw * DEG); d = 5. * 1.022 ** np.arange(0, 290); X0, Y0 = float(s.c(az)), float(s.rw(el))
         def turn(t): x = (t * per / DUR + ph) % 1; return 2 * math.pi * (x - 1 if x > .5 else x)
         def f(t):
-            th = turn(t); phi = az * DEG + math.pi + th; x = D * math.sin(az * DEG) + d * math.sin(phi); z = D * math.cos(az * DEG) + d * math.cos(phi); h = np.hypot(x, z); h = np.maximum(h, 1.); a = np.arctan2(x, z); e = np.arctan2(math.tan(el * DEG) * D + d * .012, h); r = (1.4 + d * bt); B = np.zeros((NE, NA), np.float32)
-            v = np.stack([x / h, np.zeros_like(x), z / h]); sn = np.abs(v[0] * math.cos(phi) - v[2] * math.sin(phi)); R = np.arctan(r / h) / ST; val = .30 * I / (r * np.maximum(sn, .10)) * np.exp(-d / 1300.); u = np.unwrap(a); ok = (R < 260) & (z > -40)
-            V = np.column_stack([(u - s.a0) / ST, (e - E0) / ST, R, np.where(ok, val, 0.)]); V = V[(V[:, 0] > -400) & (V[:, 0] < NA + 400) & (V[:, 1] < NE + 300)]
-            if len(V) > 1: strip(B, V.astype(np.float64), True)
+            th = turn(t); B = np.zeros((NE, NA), np.float32)
+            for q in (-1.5, -.5, .5, 1.5):                                          # the lamp turns on while the shutter is open: no single bright frame
+                phi = az * DEG + math.pi + turn(t + q / 30); x = D * math.sin(az * DEG) + d * math.sin(phi); z = D * math.cos(az * DEG) + d * math.cos(phi); h = np.maximum(np.hypot(x, z), 1.); a = np.arctan2(x, z); e = np.arctan2(math.tan(el * DEG) * D + d * .012, h); r = (1.4 + d * bt)
+                sn = np.abs(x / h * math.cos(phi) - z / h * math.sin(phi)); R = np.arctan(r / h) / ST; val = .075 * I / (r * np.maximum(sn, .10)) * np.exp(-d / 1300.); u = np.unwrap(a); ok = (R < 260) & (z > -40)
+                V = np.column_stack([(u - s.a0) / ST, (e - E0) / ST, R, np.where(ok, val, 0.)]); V = V[(V[:, 0] > -400) & (V[:, 0] < NA + 400) & (V[:, 1] < NE + 300)]
+                if len(V) > 1: b = np.zeros((NE, NA), np.float32); strip(b, V.astype(np.float64), True); B += b
             fl = 1 / (1 + (th / .155) ** 4) * (.35 + .65 * math.exp(-(th / .10) ** 2)); im = np.minimum(B, .5)[..., None] * col
             yy, xx = np.ogrid[:NE, :NA]; q = np.hypot(xx - X0, yy - Y0).astype(np.float32); im += ((.30 * np.exp(-q / 3.) + .035 * np.exp(-q / 22.)) * (.35 + 5. * fl) * I + fl * .045 * np.exp(-q / 170.) * I)[..., None] * col; return im
         s.move(f); s.ambs.append(lambda t: col * .020 * amb * math.exp(-(turn(t) / .16) ** 2)); s.flash = [((k - ph) % per) * DUR / per for k in range(per)]
