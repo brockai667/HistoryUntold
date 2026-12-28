@@ -1,8 +1,9 @@
 name: Plain Sight Daily
 
 on:
-  schedule:   # neplatný BUFFER_TOKEN = beh skončí pred renderom (červený, prípad ostáva)
-    - cron: "17 13 * * *"   # DEŇ DOPREDU (user 27. 12.): 14:17 Bratislava + meškanie cronu (do 7 h) -> v appke pred nočným nahrávaním o 4:00; Buffer 8:00
+  # VYPNUTE 28. 12. 2026 (user: od 29. 12. idu nove 9:16 formaty, stary format konci) - denne video robi nove-video.yml; rucne spustenie ostava
+  # schedule:
+  #   - cron: "17 13 * * *"
   workflow_dispatch:
     inputs:
       case:
