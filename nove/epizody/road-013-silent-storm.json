@@ -2,6 +2,7 @@
   "title": "A Storm With the Sound Turned Off",
   "caption": "Too far away to hear. Close enough to watch.\nComputer-made scene, not real footage.\n#lightning #storm #nightdrive #calm",
   "event": "lightning far away lights the clouds without a sound",
+  "cover": 6.55,
   "film": {
     "seed": 133, "speed": 17, "bend": [[5, 1, 0.6]], "start": 6.35, "coc": 1.3, "rain": 0, "drops": 260, "beam": 8, "headl": 10, "wet": 1.0, "fog": 0.005, "fogc": [0.016, 0.018, 0.026],
     "sky": [0.009, 0.011, 0.018],

@@ -1,6 +1,8 @@
 road-005-lighthouse
 road-035-above-the-clouds
 road-026-beside-the-train
+road-012-big-wheel
+road-013-silent-storm
 road-017-northern-lights
 road-019-blue-cavern
 road-021-first-light

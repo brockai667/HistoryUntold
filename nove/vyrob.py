@@ -173,7 +173,8 @@ def vyrob(slug, out, procesy, vlakna):
     vstup, x264 = ["-f", "concat", "-i", prac / "casti.txt"], ["-vf", f"trim=start_frame={k % NF}:end_frame={k % NF + NF},setpts=PTS-STARTPTS", *x264]
     ff(*vstup, *x264, "-pass", "1", "-an", "-f", "mp4", os.devnull)
     ff(*vstup, "-i", prac / "zvuk.wav", "-map", "0:v", "-map", "1:a", *x264, "-pass", "2", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", "14", "-movflags", "+faststart", video)
-    ff("-i", video, "-frames:v", "1", "-vf", "scale=out_color_matrix=bt601:out_range=pc", "-q:v", "2", out / f"{slug}.jpg")
+    c = round((ep.get("cover", ep["film"]["start"]) - ep["film"]["start"]) % 14 * FPS) % NF        # "cover" = cas vo filme, ak prvy obrazok nie je najlepsi
+    ff("-ss", f"{c / FPS:.3f}", "-i", video, "-frames:v", "1", "-vf", "scale=out_color_matrix=bt601:out_range=pc", "-q:v", "2", out / f"{slug}.jpg")
     (out / f"{slug}.txt").write_text(ep["title"].strip() + "\n\n" + ep["caption"].strip() + "\n", encoding="utf-8", newline="\n")
     prehlad(video, out / f"{slug}-prehlad.jpg")
     t3 = time.time()
