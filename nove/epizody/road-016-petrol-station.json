@@ -15,5 +15,6 @@
       ["wires", {"x": -7.5}],
       ["posts", {"side": -1}]
     ]
-  }
+  },
+  "sound": {"music": {"mood": "guitar", "beats": 18, "chords": "Dadd9 Bm7 Gmaj7 Em9 A9sus D6", "scale": "D major", "seed": 16, "lo": 62, "hi": 78, "db": -2.5}}
 }

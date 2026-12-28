@@ -82,9 +82,9 @@ def snimky(slug, casy, out):
     cv2.imwrite(str(out / f"{slug}-snimky.jpg"), np.hstack([F.frame(st + int(round(t * FPS))) for t in casy]), [cv2.IMWRITE_JPEG_QUALITY, 92])
 
 
-def citaj(video, w, h, fmt="bgr24", krok=1):
+def citaj(video, w, h, fmt="bgr24", krok=1, vstup=("-i",)):
     import numpy as np
-    r = ff("-i", video, "-vf", f"select=not(mod(n\\,{krok})),scale={w}:{h}:flags=area", "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", fmt, "-", capture_output=True)
+    r = ff(*vstup, video, "-vf", f"select=not(mod(n\\,{krok})),scale={w}:{h}:flags=area", "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", fmt, "-", capture_output=True)
     return np.frombuffer(r.stdout, np.uint8).reshape((-1, h, w, 3) if fmt == "bgr24" else (-1, h, w))
 
 
@@ -101,6 +101,17 @@ def prehlad(video, kam):
         return cv2.copyMakeBorder(a, 2, 2, 2, 2, cv2.BORDER_CONSTANT)
     B = [bunka(i * 15, f"{i / 2:.1f} s") for i in range(28)] + [bunka(i % len(G), f"spoj {i:+d}") for i in (-3, -2, -1, 0, 1, 2, 3)]
     cv2.imwrite(str(kam), np.vstack([np.hstack(B[r * 7:r * 7 + 7]) for r in range(5)]), [cv2.IMWRITE_JPEG_QUALITY, 88])
+
+
+def posun(casti, okno=20):
+    """Okruh je uzavrety, preto video moze zacat aj o par obrazkov skor alebo neskor. Vyberie najpokojnejsi spoj slucky v okoli ziadaneho zaciatku."""
+    import numpy as np
+    G = citaj(casti, 270, 480, "gray", vstup=("-f", "concat", "-i")).astype(np.float32)
+    if len(G) != NF:
+        raise SystemExit(f"::error::spocitanych obrazkov je {len(G)}, ma ich byt {NF}")
+    k = min(range(-okno, okno + 1), key=lambda k: np.abs(G[k % NF] - G[(k - 2) % NF]).mean() + .02 * abs(k))
+    print(f"zaciatok posunuty o {k / FPS:+.2f} s, rozdiel na spoji {np.abs(G[k % NF] - G[(k - 2) % NF]).mean():.1f}", flush=True)
+    return k
 
 
 def kontrola(video):
@@ -120,11 +131,11 @@ def kontrola(video):
     d = np.array([np.abs(G[i] - G[(i + 1) % len(G)]).mean() for i in range(len(G))])
     okolie = float(np.r_[d[-9:-1], d[:8]].max())
     ok("spoj_obrazu", round(float(d[-1]), 2), d[-1] <= max(1.3 * okolie, .8), f"najviac 1.3 x susedne kroky, tie maju do {okolie:.2f}")
-    # blik na jeden obrazok: obrazok sa lisi od oboch susedov, ktori su si podobni (blesk trva viac obrazkov, preto prejde)
-    m = np.stack([g.reshape(12, 40, 9, 30).mean((1, 3)) for g in G])
+    # blik: polovica obrazu na jediny obrazok zosvetlie alebo stmavne a hned sa vrati (auto, stierac ani blesk to nespravia)
+    m = np.stack([g.reshape(2, 240, 270).mean((1, 2)) for g in G])
     blik = np.minimum(np.abs(m - np.roll(m, 1, 0)), np.abs(m - np.roll(m, -1, 0))) - np.abs(np.roll(m, 1, 0) - np.roll(m, -1, 0))
-    i = int(blik.max((1, 2)).argmax())
-    ok("blik", round(float(blik.max()), 1), blik.max() <= 14, f"najviac 14 urovni; najsilnejsi v case {i / FPS:.2f} s")
+    i = int(blik.max(1).argmax())
+    ok("blik", round(float(blik.max()), 1), blik.max() <= 3, f"najviac 3 urovne; najsilnejsi v case {i / FPS:.2f} s")
     x = np.frombuffer(ff("-i", video, "-vn", "-ac", "2", "-ar", "48000", "-f", "f32le", "-", capture_output=True).stdout, np.float32).reshape(-1, 2)
     y = x[:14 * 48000]
     s = np.abs(np.diff(np.concatenate([y[-4800:], y[:4800]]), axis=0)).max(1)
@@ -147,18 +158,22 @@ def vyrob(slug, out, procesy, vlakna):
     P = [subprocess.Popen([sys.executable, "-X", "utf8", "-u", __file__, slug, "--cast", f"{k}/{procesy}", "--out", str(prac)], env={**os.environ, "VLAKNA": str(vlakna)}) for k in range(procesy)]
     if any([p.wait() for p in P]):
         raise SystemExit(f"::error::{slug}: obraz sa nepodarilo spocitat")
+    casti = "".join(f"file 'cast{k}.mp4'\n" for k in range(procesy))
+    (prac / "okruh.txt").write_text(casti, encoding="utf-8")
+    (prac / "casti.txt").write_text(casti * 2, encoding="utf-8")
+    k = posun(prac / "okruh.txt")
+    ep["film"]["start"] = (round(ep["film"].get("start", 0) * FPS) + k) % NF / FPS
     t1 = time.time()
     import scene
     import sound
     L, _, _ = sound.build(ep, scene.World(ep["film"]), str(prac / "zvuk.wav"))
     t2 = time.time()
-    (prac / "casti.txt").write_text("".join(f"file 'cast{k}.mp4'\n" for k in range(procesy)), encoding="utf-8")
     video = out / f"{slug}.mp4"
     x264 = ["-c:v", "libx264", "-preset", "medium", "-b:v", OBRAZ, "-maxrate", "19500k", "-bufsize", "24M", "-g", "30", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv", "-passlogfile", str(prac / "x264")]
-    vstup = ["-f", "concat", "-i", prac / "casti.txt"]
+    vstup, x264 = ["-f", "concat", "-i", prac / "casti.txt"], ["-vf", f"trim=start_frame={k % NF}:end_frame={k % NF + NF},setpts=PTS-STARTPTS", *x264]
     ff(*vstup, *x264, "-pass", "1", "-an", "-f", "mp4", os.devnull)
     ff(*vstup, "-i", prac / "zvuk.wav", "-map", "0:v", "-map", "1:a", *x264, "-pass", "2", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", "14", "-movflags", "+faststart", video)
-    ff("-i", video, "-frames:v", "1", "-q:v", "2", out / f"{slug}.jpg")
+    ff("-i", video, "-frames:v", "1", "-vf", "scale=out_color_matrix=bt601:out_range=pc", "-q:v", "2", out / f"{slug}.jpg")
     (out / f"{slug}.txt").write_text(ep["title"].strip() + "\n\n" + ep["caption"].strip() + "\n", encoding="utf-8", newline="\n")
     prehlad(video, out / f"{slug}-prehlad.jpg")
     t3 = time.time()

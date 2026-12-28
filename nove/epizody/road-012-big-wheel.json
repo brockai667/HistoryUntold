@@ -17,5 +17,6 @@
       ["belt", {"side": 1, "x0": 9, "x1": 14, "n": 14, "kind": ["palm"], "h0": 8, "h1": 11}]
     ],
     "look": -9, "focus": 0.55, "drops": 300
-  }
+  },
+  "sound": {"road": "dry", "wind": 0.3, "add": [["laps", {"lev": -38}]], "music": {"mood": "box", "beats": 18, "chords": "Dadd9 Bm7 Gmaj7 A7sus D6 Gmaj7", "scale": "D major", "seed": 12, "lo": 69, "hi": 85, "db": 0.0}}
 }

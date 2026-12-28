@@ -15,5 +15,6 @@
     ],
     "cars": [[-5.4, 0.2, -1, "car", 0.9, 0], [-5.4, 0.5, -1, "car", 0.9, 1], [-2.0, 0.7, -1, "car", 0.8, 0]],
     "ahead": [[5.4, 34, "car"], [1.9, 60, "car"]]
-  }
+  },
+  "sound": {"music": {"mood": "lofi", "beats": 20, "chords": "F#m9 Dmaj7 Bm9 E9sus Amaj7", "scale": "F# minor", "seed": 14, "lo": 66, "hi": 81, "db": -2.0}}
 }

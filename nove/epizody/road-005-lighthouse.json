@@ -13,7 +13,7 @@
       ["clouds", {"cover": 0.42, "col": [0.014, 0.016, 0.022], "edge": 0.10}],
       ["hills", {"h": 2.6, "var": 0.35, "cut": [-30, 26, 0.97], "col": [0.004, 0.005, 0.007]}],
       ["lights", {"az0": 6, "az1": 40, "n": 60, "I": 1.6, "slope": true}],
-      ["lighthouse", {"az": -9, "el": 2.3, "per": 2, "I": 1.0}]
+      ["lighthouse", {"az": -9, "el": 2.3, "per": 2, "I": 1.6, "bw": 2.1}]
     ],
     "world": [
       ["road", {"half": 4.4, "verge": 40, "wide_l": 8.5}],

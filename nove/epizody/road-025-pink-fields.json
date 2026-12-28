@@ -14,5 +14,6 @@
       ["belt", {"side": 1, "x0": 40, "x1": 56, "n": 26, "kind": ["bare", "fir"], "h0": 8, "h1": 12}],
       ["posts", {"side": -1}]
     ]
-  }
+  },
+  "sound": {"road": "snow", "wind": 0.4, "music": {"mood": "box", "beats": 12, "chords": "F#add9 D#m7 Bmaj7 C#9sus", "scale": "F# major", "seed": 25, "lo": 70, "hi": 86, "db": 0.0}}
 }

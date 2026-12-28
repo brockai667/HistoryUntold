@@ -1,0 +1,24 @@
+{
+  "title": "We Could Almost Drive to the Moon",
+  "caption": "It was right there, at the end of the road.\nComputer-made scene, not real footage.\n#moonrise #fullmoon #nightdrive #calm",
+  "event": "a huge moon hangs over the end of the road and a cloud crosses it",
+  "film": {
+    "seed": 183, "speed": 16, "bend": [[2, 1, 0.6]], "start": 0.4,
+    "coc": 1.0, "rain": 0, "beam": 6, "headl": 9, "wet": 0.5, "fog": 0.0025, "fogc": [0.030, 0.025, 0.026], "sky": [0.011, 0.012, 0.019],
+    "grad": [[0, 0.060, 0.042, 0.034], [6, 0.036, 0.031, 0.036], [16, 0.017, 0.019, 0.030], [40, 0.007, 0.009, 0.018]],
+    "far": [
+      ["stars", {"n": 500}],
+      ["moon", {"az": 1, "el": 7.5, "rad": 3.0, "I": 0.80, "halo": 0.8, "col": [1.0, 0.80, 0.54], "hc": [1.0, 0.70, 0.42]}],
+      ["clouds", {"cover": 0.34, "col": [0.020, 0.017, 0.018], "under": [0.030, 0.022, 0.016], "op": 0.8, "stretch": 3}],
+      ["hills", {"h": 1.8, "var": 0.5, "col": [0.006, 0.006, 0.008], "rough": 4}]
+    ],
+    "world": [
+      ["road", {"half": 4.0, "verge": 80, "furrow": 1}],
+      ["belt", {"side": 0, "x0": 8.5, "x1": 9.5, "n": 26, "kind": ["poplar"], "h0": 11, "h1": 15}],
+      ["grass", {"side": 0, "x": 5.2, "n": 140, "h": 0.6}],
+      ["posts", {"side": 0}]
+    ],
+    "moon": [1, 7.5, 0.030, 0.024, 0.016]
+  },
+  "sound": {"road": "dry", "wind": 0.3, "music": {"mood": "choir", "beats": 16, "chords": "Cadd9 Am9 Fmaj9 G6", "scale": "C major", "seed": 43, "lo": 64, "hi": 79, "db": 1.0}}
+}

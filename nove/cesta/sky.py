@@ -106,7 +106,9 @@ class Sky:
         b = np.exp(-(y / w) ** 2) * (.45 + .9 * n) * (1 - .85 * np.exp(-((y - 1.2 + 5 * (n - .5)) / 2.6) ** 2) * (.3 + m)); s.P += (np.clip(b, 0, 2) * np.clip(E / 12, 0, 1))[..., None].astype(np.float32) * np.array([.92, .86, 1.0], np.float32) * I
     def moon(s, az=8, el=30, rad=.42, I=5., halo=1., col=(1., .93, .80), hc=None):
         A, E = (s.az[None] / DEG - az) * math.cos(el * DEG), s.el[:, None] / DEG - el; d = np.hypot(A, E); col = np.array(col, np.float32); hc = np.array(col if hc is None else hc, np.float32)
-        s.P += (np.clip((rad - d) / .1 + .5, 0, 1) * I)[..., None].astype(np.float32) * col + ((.055 * np.exp(-d / 1.6) + .022 * np.exp(-d / 6.) + .010 * np.exp(-d / 17.)) * halo)[..., None].astype(np.float32) * hc; s.mz = (az, el)
+        face = 1.
+        if rad > 1: T = tile(s.ep["seed"] + 71, 256, 2.6, 2); q = 34. / rad; face = (1 - .42 * sm(.46, .80, cv2.remap(T, ((A * q + 0 * E + 128) % 256).astype(np.float32), ((E * q + 0 * A + 128) % 256).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP))) * (1 - .22 * np.clip(d / rad, 0, 1) ** 4)
+        s.P += (np.clip((rad - d) / .1 + .5, 0, 1) * I * face)[..., None].astype(np.float32) * col + ((.055 * np.exp(-d / 1.6) + .022 * np.exp(-d / 6.) + .010 * np.exp(-d / 17.)) * halo)[..., None].astype(np.float32) * hc; s.mz = (az, el)
     def clouds(s, cover=.5, soft=.22, K=70., col=(.02, .02, .025), op=.95, under=(0, 0, 0), ue=6., edge=0., beta=2.7, seed=0, stretch=1.):
         """a layer of cloud above us, seen in perspective; `under` = light of towns from below near the horizon, `edge` = moon light through thin parts"""
         T = tile(s.ep["seed"] * 7 + seed, 1024, beta, 3); el = np.maximum(s.el, .7 * DEG)[:, None]; ct = 1 / np.tan(el); u = ct * np.sin(s.az[None]) * K * stretch; v = ct * np.cos(s.az[None]) * K
@@ -123,9 +125,10 @@ class Sky:
         if cut is not None: a, b, k = cut; e *= 1 - k * np.exp(-((s.az / DEG - a) / b) ** 2)                 # a gap in the ridge, where the road goes
         E = s.el[:, None] / DEG; al = np.clip((e[None] - E) / .1 + .5, 0, 1); c = np.ones((NE, NA, 1), np.float32) * np.array(col, np.float32)
         if snow:
-            T = tile(s.ep["seed"] + 71 + seed, 1024, 2.9, 4); X, Y = np.meshgrid(np.arange(NA), np.arange(NE)); dep = (e[None] - E)
-            m1 = ((X * 1.3 + dep * 26 + 40 * np.sin(X / 60.)) % 1024).astype(np.float32); m2 = ((dep * 34 + X * .25) % 1024).astype(np.float32); a = cv2.remap(T, m1, m2, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP); b = cv2.remap(T, (m1 + 5) % 1024, m2, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
-            sh = np.clip(.42 + (a - b) * 9., 0, 1.) * sm(.25, .62, a + .22 * np.exp(-dep / (h * .35))); c = c + (snow * sh)[..., None].astype(np.float32) * np.array(lit, np.float32)
+            # ribs and gullies that run downhill, one side in the light; the snow thins out towards the foot
+            T = tile(s.ep["seed"] + 71 + seed, 1024, 2.6, 3); X, Y = np.meshgrid(np.arange(NA, dtype=np.float32), np.arange(NE)); dep = np.maximum(e[None] - E, 0).astype(np.float32); W = lambda u, v: cv2.remap(T, (u % 1024).astype(np.float32), (v % 1024).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+            wp = W(X * .45, dep * 5 + 300) - .5; rib = lambda x: (1 - np.abs(2 * W(x * 1.5 + 330 * wp + 9 * dep, dep * 7) - 1)) + .45 * (1 - np.abs(2 * W(x * 3.7 + 520 * wp - 12 * dep, dep * 17 + 500) - 1)); a = rib(X - 1.5); b = rib(X + 1.5)
+            sh = np.clip(.40 + cv2.GaussianBlur(a - b, (0, 0), 1.1) * 3.2, .05, 1.) * np.clip(1.15 - dep / (h * 1.25) + .5 * (W(X * .9, dep * 11 + 700) - .5), .12, 1); c = c + (snow * sh)[..., None].astype(np.float32) * np.array(lit, np.float32)
         c = c + np.exp(-np.maximum(E, 0) / mw)[..., None].astype(np.float32) * np.array(mist, np.float32); s.front(al, c); s.ridge = e; return e
     def lights(s, az0=-60, az1=60, el0=.05, el1=.5, n=120, I=.6, warm=.7, rad=.7, clump=0., cols=None, slope=False):
         """a town far away: many small lamps; slope = they climb up the last ridge"""
@@ -211,7 +214,7 @@ class Sky:
             x, h = P[r.integers(len(P))]; X = (s.az[None] / DEG - x); Y = np.maximum(s.el[:, None] / DEG - h, 0); w = .30 + .42 * Y; n_ = cv2.remap(T, ((X * 26 + Y * 12 + 90 * k) % 512).astype(np.float32), ((Y * 22 + 37 * k) % 512 * np.ones((1, NA))).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP); d = np.exp(-((X - .5 * Y - .12 * np.sin(Y * 2 + k)) / w) ** 2) * np.exp(-Y / 3.4) * (Y > 0) * sm(.2, .7, n_); s.front(d * .55, np.array([.16, .10, .055]) * I)
         s.dots(a, e, np.full(len(a), .62), np.array(c), np.array(i) * .75 * I)
         if flare:
-            x, h = flare; A = np.zeros((NE, NA), np.float32); strip(A, np.array([[s.c(x), s.rw(0), .8, 1.], [s.c(x), s.rw(h), .5, 1.]]), False); s.front(A, (.012, .010, .009)); X0, Y0 = float(s.c(x)), float(s.rw(h)); p = r.uniform(0, 6.28, 9); w = 2 * math.pi / DUR; r0, r1, c0, c1 = max(0, int(Y0) - 30), int(Y0) + 70, max(0, int(X0) - 60), int(X0) + 60; yy, xx = np.mgrid[r0:r1, c0:c1]; g = np.exp(-np.hypot(xx - X0, yy - Y0) / 17.)[..., None].astype(np.float32) * np.array([.30, .12, .025], np.float32) * I
+            x, h = flare; A = np.zeros((NE, NA), np.float32); strip(A, np.array([[s.c(x), s.rw(0), .8, 1.], [s.c(x), s.rw(h), .5, 1.]]), False); s.front(A, (.012, .010, .009)); X0, Y0 = float(s.c(x)), float(s.rw(h)); p = r.uniform(0, 6.28, 9); w = 2 * math.pi / DUR; r0, r1, c0, c1 = max(0, int(Y0) - 110), int(Y0) + 170, max(0, int(X0) - 170), int(X0) + 170; yy, xx = np.mgrid[r0:r1, c0:c1]; d = np.hypot(xx - X0, yy - Y0); g = ((np.exp(-d / 17.) + .22 * np.exp(-d / 60.)) * np.clip((165 - d) / 80, 0, 1) * np.clip((yy - r0) / 60., 0, 1))[..., None].astype(np.float32) * np.array([.30, .12, .025], np.float32) * I
             fl = lambda t: .78 + .10 * math.sin(w * 9 * t + p[0]) + .09 * math.sin(w * 23 * t + p[1]) + .07 * math.sin(w * 41 * t + p[2]) + (burst[2] * math.exp(-(((t - burst[0] + 7) % DUR - 7) / burst[1]) ** 2) if burst else 0.)
             def f(t):
                 im = g * fl(t); q = np.linspace(0, 1, 9); L = 13. * (.8 + .5 * (fl(t) - .7)); sx = X0 + 4.5 * q ** 1.4 * L / 9 + q * 2.4 * np.array([math.sin(w * (13 + 2 * j) * t + p[j] - 3 * v) for j, v in enumerate(q)]); splat(im, np.column_stack([sx, Y0 + 1.5 + q * L, 2.3 * (1 - q) ** .7 + .8, (1.9 * (1 - .5 * q))[:, None] * np.array([[1., .46, .10]]) * I * fl(t)]), r0, c0); return im
@@ -230,9 +233,9 @@ class Sky:
             v = np.stack([x / h, np.zeros_like(x), z / h]); sn = np.abs(v[0] * math.cos(phi) - v[2] * math.sin(phi)); R = np.arctan(r / h) / ST; val = .30 * I / (r * np.maximum(sn, .10)) * np.exp(-d / 1300.); u = np.unwrap(a); ok = (R < 260) & (z > -40)
             V = np.column_stack([(u - s.a0) / ST, (e - E0) / ST, R, np.where(ok, val, 0.)]); V = V[(V[:, 0] > -400) & (V[:, 0] < NA + 400) & (V[:, 1] < NE + 300)]
             if len(V) > 1: strip(B, V.astype(np.float64), True)
-            fl = math.exp(-(th / (bw * DEG * 2.2)) ** 2); im = np.minimum(B, .5)[..., None] * col
-            yy, xx = np.ogrid[:NE, :NA]; q = np.hypot(xx - X0, yy - Y0).astype(np.float32); im += ((.30 * np.exp(-q / 3.) + .035 * np.exp(-q / 22.)) * (.35 + 5. * fl) * I + fl * .05 * np.exp(-q / 170.) * I)[..., None] * col; return im
-        s.move(f); s.ambs.append(lambda t: col * .020 * amb * math.exp(-(turn(t) / (bw * DEG * 3.2)) ** 2)); s.flash = [((k - ph) % per) * DUR / per for k in range(per)]
+            fl = 1 / (1 + (th / .155) ** 4) * (.35 + .65 * math.exp(-(th / .10) ** 2)); im = np.minimum(B, .5)[..., None] * col
+            yy, xx = np.ogrid[:NE, :NA]; q = np.hypot(xx - X0, yy - Y0).astype(np.float32); im += ((.30 * np.exp(-q / 3.) + .035 * np.exp(-q / 22.)) * (.35 + 5. * fl) * I + fl * .045 * np.exp(-q / 170.) * I)[..., None] * col; return im
+        s.move(f); s.ambs.append(lambda t: col * .020 * amb * math.exp(-(turn(t) / .16) ** 2)); s.flash = [((k - ph) % per) * DUR / per for k in range(per)]
     def lightning(s, ev, K=60.):
         """silent flashes far away, clouds lit from inside. ev rows = time, azimuth, elevation, width deg, strength, bolt 0/1"""
         T = tile(s.ep["seed"] * 3 + 9, 1024, 2.7, 3); el = np.maximum(s.el, 1.2 * DEG)[:, None]; ct = 1 / np.tan(el); n = cv2.remap(T, ((ct * np.sin(s.az[None]) * K) % 1024).astype(np.float32), ((ct * np.cos(s.az[None]) * K) % 1024).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP); n2 = cv2.remap(T, ((s.az[None] / DEG * 9 + 400) * np.ones((NE, 1)) % 1024).astype(np.float32), ((s.el[:, None] / DEG * 15) * np.ones((1, NA)) % 1024).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP); n = .4 * n + .6 * n2; r = s.r
@@ -303,14 +306,30 @@ class Sky:
                 strip(B, np.array([[x - h * math.cos(a), y + h * math.sin(a), .22, .55], [x, y, .62, 1.], [x + h * math.cos(a), y + h * math.sin(a), .22, .55]]), False)
             return B * fd * .92, col
         s.move(f, r0, r1, c0, c1)
-    def shooting(s, t0=8., az0=16, el0=40, az1=2, el1=27, dur=.75, I=2.2):
+    def shooting(s, t0=8., az0=16, el0=40, az1=2, el1=27, dur=.75, I=2.2, wd=1.):
         """one shooting star"""
         r0, r1, c0, c1 = int(s.rw(min(el0, el1)) - 12), int(s.rw(max(el0, el1)) + 12), int(s.c(min(az0, az1)) - 12), int(s.c(max(az0, az1)) + 12); c0 = max(0, c0)
         def f(t):
             u = (t - t0) % DUR
             if u > dur + .5: return None
-            B = np.zeros((r1 - r0, c1 - c0), np.float32); q = np.linspace(0, 1, 26); h = min(1.15, u / dur); p = h - .42 * q; k = np.where((p > 0) & (p < 1), (1 - q) ** 1.6 * np.sin(np.pi * np.clip(p, 0, 1)) ** .6, 0) * (1 if u < dur else max(0., 1 - (u - dur) / .5)); strip(B, np.column_stack([s.c(az0 + (az1 - az0) * p) - c0, s.rw(el0 + (el1 - el0) * p) - r0, 1.1 - .5 * q, k * I]), True); return B[..., None] * np.array([.92, 1., .95], np.float32)
+            B = np.zeros((r1 - r0, c1 - c0), np.float32); q = np.linspace(0, 1, 26); h = min(1.15, u / dur); p = h - .42 * q; k = np.where((p > 0) & (p < 1), (1 - q) ** 1.6 * np.sin(np.pi * np.clip(p, 0, 1)) ** .6, 0) * (1 if u < dur else max(0., 1 - (u - dur) / .5)); strip(B, np.column_stack([s.c(az0 + (az1 - az0) * p) - c0, s.rw(el0 + (el1 - el0) * p) - r0, wd * (1.1 - .5 * q), k * I]), True); return B[..., None] * np.array([.92, 1., .95], np.float32)
         s.move(f, r0, r1, c0, c1)
+    def satellite(s, t0=.6, t1=12.4, az0=-17., el0=8.5, az1=13., el1=21., I=1.7, col=(1., .97, .90)):
+        """the space station: a steady bright dot that does not blink, crosses the sky and goes out in the shadow of the Earth"""
+        r0, r1, c0, c1 = int(s.rw(min(el0, el1)) - 40), int(s.rw(max(el0, el1)) + 60), max(0, int(s.c(min(az0, az1)) - 40)), int(s.c(max(az0, az1)) + 40); col = np.array(col)
+        def f(t):
+            u = ((t - t0) % DUR) / (t1 - t0)
+            if u >= 1: return None
+            k = float(sm(0, .10, u) * (1 - sm(.80, 1., u))); im = np.zeros((r1 - r0, c1 - c0, 3), np.float32); x, y = float(s.c(az0 + (az1 - az0) * u)), float(s.rw(el0 + (el1 - el0) * u + 4. * math.sin(math.pi * u))); q = col * np.array([1., 1 - .35 * sm(.80, 1., u), 1 - .6 * sm(.80, 1., u)])
+            splat(im, np.array([[x, y, 1.05, *(q * I * k)], [x, y, 3.2, *(q * .10 * I * k)], [x, y, 9., *(q * .020 * I * k)]]), r0, c0); return im
+        s.move(f, r0, r1, c0, c1)
+    def fogsea(s, top=1.2, var=.45, col=(.150, .172, .225), dark=.55, seed=0):
+        """the top of a sea of fog at the horizon: soft billows, brighter where the moon stands"""
+        T = tile(s.ep["seed"] + 90 + seed, 1024, 2.4, 3); az = (s.az / DEG).astype(np.float32); W = lambda x, y: cv2.remap(T, (np.ones((NE, 1)) * (x % 1024)[None]).astype(np.float32), ((y % 1024)[:, None] * np.ones((1, NA))).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+        E = (s.el / DEG).astype(np.float32); ln = cv2.remap(T, (az * 7 % 1024)[None], np.full((1, NA), 200, np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)[0]; ln2 = cv2.remap(T, (az * 17 % 1024)[None], np.full((1, NA), 640, np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)[0]
+        ln, ln2 = cv2.GaussianBlur(ln[None], (0, 0), 5)[0], cv2.GaussianBlur(ln2[None], (0, 0), 3)[0]; e = top * (1 + var * (2.2 * ln - 1.1) + .35 * var * (2 * ln2 - 1)); a = sm(.55, -.35, (E[:, None] - e[None]) / max(.35, .30 * top)); dep = np.maximum(e[None] - E[:, None], 0); n = W(az * 13, E * 95) * .6 + W(az * 34 + 300, E * 210 + 90) * .4
+        k = (1 - dark) + dark * (.35 + 1.1 * n) * (.75 + .45 * np.exp(-dep / .8)); m = 1. if not hasattr(s, "mz") else .72 + .60 * np.exp(-((az - s.mz[0]) / 13) ** 2)[None]
+        s.front(a, (k * m)[..., None].astype(np.float32) * np.array(col, np.float32))
     def funnel(s, az=0, el=0, w=20, h=6, col=(.05, .05, .06), seed=3, soft=.35):
         """low fog bank with a ragged top"""
         T = tile(s.ep["seed"] + 50 + seed, 1024, 3., 3); X = (s.az[None] / DEG * 14 % 1024 * np.ones((NE, 1))).astype(np.float32); Y = (s.el[:, None] / DEG * 40 % 1024 * np.ones((1, NA))).astype(np.float32); n = cv2.remap(T, X, Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP); E = s.el[:, None] / DEG - el; a = np.exp(-(np.maximum(E, 0) / (h * (.35 + n))) ** 2) * np.exp(-((s.az[None] / DEG - az) / w) ** 4); s.front(a * (1 - soft * (1 - n)), np.array(col))

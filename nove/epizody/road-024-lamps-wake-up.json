@@ -12,5 +12,6 @@
       ["belt", {"side": 0, "x0": 10, "x1": 22, "n": 30, "kind": ["oak", "bare"], "h0": 7, "h1": 12}],
       ["grass", {"x": 4.9, "n": 120}]
     ]
-  }
+  },
+  "sound": {"road": "dry", "wind": 0.15, "music": {"mood": "kalimba", "beats": 16, "chords": "Gadd9 Em7 Cmaj9 D9sus", "scale": "G major", "seed": 24, "lo": 67, "hi": 83, "db": 0.0}}
 }

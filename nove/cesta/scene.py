@@ -40,7 +40,10 @@ class World:
         s.cd = np.array(s.cd, np.float64).reshape(-1, 10); s.wr = np.array(s.wr, np.float64).reshape(-1, 11); w = []
         if ep.get("sea"):
             r = np.random.default_rng(ep["seed"] + 9); st = ep.get("waves", 1.)
-            for lam, am, n in ((9., .030, 5), (4., .045, 7), (1.9, .055, 8), (.9, .050, 7)):
+            if st < 0:                                                                 # a sea of fog: a few long swells, marked by the minus sign
+                for lam, am, n in ((260., .50, 4), (130., .32, 5), (70., .18, 5)):
+                    for _ in range(n): th = r.uniform(0, math.pi); k = 2 * math.pi / (lam * r.uniform(.75, 1.35)); w.append([k * math.sin(th), round(k * math.cos(th) * s.L / 2 / math.pi) * 2 * math.pi / s.L, r.uniform(0, 6.28), am * st, 0.])
+            for lam, am, n in () if st < 0 else ((9., .030, 5), (4., .045, 7), (1.9, .055, 8), (.9, .050, 7)):
                 for _ in range(n): th = r.normal() * .75 + ep.get("wave_dir", 2.6); k = 2 * math.pi / (lam * r.uniform(.7, 1.4)); kz = round(k * math.cos(th) * s.L / 2 / math.pi) * 2 * math.pi / s.L; w.append([k * math.sin(th), kz, r.uniform(0, 6.28), am * st, max(1, round(math.sqrt(9.81 * k) / W1)) * W1])
         s.WV = np.array(w).reshape(-1, 5)
     # ---- time and place
@@ -91,7 +94,7 @@ class World:
                 s.box(CAR, o, X - 1.25, X + 1.25, .5, 3.3, zz, zz + 2.2); s.front(GLASS, o, zz - .02, X - 1.1, X + 1.1, 1.75, 2.8); s.box(CAR, o, X - 1.27, X + 1.27, 1.1, 3.95, zz + 2.6, zz + 13.)
                 for dx in (-1.1, -.55, 0., .55, 1.1): r(X + dx, 3.42, zz - .05, .85 * I, .62 * I, .30 * I, .05, 0)
         elif kind == "bus":
-            w, y = 1.05, .92; hb = 2.9; o = s.o(.10, .10, .11, 1.45, .86, -(zz + s.z0now) if False else -zz, 1.25, 2.55, 1.0, .86, .95 * I, 0); s.box(TRAIN, o, X - 1.27, X + 1.27, .45, 3.1, zz, zz + 11.5); k = s.o(.9 * I, .74 * I, .50 * I); s.front(EMIT, k, zz - .03, X - 1.02, X + 1.02, 1.55, 2.5); k = s.o(1.1 * I, .50 * I, .08 * I); s.front(EMIT, k, zz - .03, X - .55, X + .55, 2.66, 2.92); s.box(DARK, s.o(0), X - 1.2, X + 1.2, .2, .45, zz + .1, zz + 11.4)
+            w, y = 1.05, .92; hb = 2.9; o = s.o(.10, .10, .11, 1.45, .86, -(zz + s.z0now) if False else -zz, 1.25, 2.55, 1.0, .86, .95 * I, 0); s.box(TRAIN, o, X - 1.27, X + 1.27, .45, 3.1, zz, zz + 11.5); s.front(CAR, s.o(.16, .035, .03), zz - .015, X - 1.27, X + 1.27, .45, 3.1); [s.front(EMIT, s.o(q * I, q * .80 * I, q * .52 * I), zz - .03, X - 1.0, X + 1.0, a, b) for q, a, b in ((.20, 1.62, 1.86), (.30, 1.86, 2.10), (.40, 2.10, 2.32), (.50, 2.32, 2.46))]; k = s.o(1.15 * I, .95 * I, .64 * I); [s.front(EMIT, k, zz - .035, X + q - .17, X + q + .17, 2.33, 2.42) for q in (-.52, .52)]; k = s.o(.035 * I, .029 * I, .022 * I); [s.front(EMIT, k, zz - .035, X + q - .18, X + q + .18, 1.62, 1.92) for q in (-.74, -.27, .27, .74)]; [s.front(EMIT, k, zz - .036, X + q - .02, X + q + .02, 1.62, 2.46) for q in (-.42, .46)]; k = s.o(1.1 * I, .50 * I, .08 * I); s.front(EMIT, k, zz - .03, X - .55, X + .55, 2.66, 2.92); s.box(DARK, s.o(0), X - 1.2, X + 1.2, .2, .45, zz + .1, zz + 11.4)
             ls.append([X, 2., zz - .1, 1.6 * I, 1.25 * I, .8 * I, .9]); ld.append([X, 1.9, zz - .7, 2.2 * I, 1.7 * I, 1.1 * I, 9.]); r(X, 2., zz - .06, .10 * I, .08 * I, .05 * I, .7, 0)
         if d > 0:
             for dx in (-w, w):
@@ -238,11 +241,12 @@ class World:
                 k = next((b for a, b in skip if u1 > a and u0 < b), None)
                 if k: z = k * s.L + .1; continue
                 s.house(sd, x + r.uniform(0, 1.3), z, z1_, r.uniform(hmin, hmax), r.uniform(2., 3.4), np.array(C_[r.integers(len(C_))]) * r.uniform(.8, 1.1), lit, r.random() < .32, shop=.9 if r.random() < shop else 0.); z = z1_ + (r.uniform(1.5, 5.) if r.random() < gap else .1)
-    def church(s, X=-15., Z=60., h=19., I=1., col=(1., .72, .40), clock=True, snowroof=False):
-        o = s.o(.46, .42, .35, 9., 99., 1., 0, 0, 0, 0, 0, 90.); t = s.o(.07, .075, .07); w = 2.6; s.box(CONC, o, X - w, X + w, 0, h, Z - w, Z + w); s.box(CONC, o, X - w + .3, X + 9, 0, 7.5, Z + w, Z + 16)
+    def church(s, X=-15., Z=60., h=19., I=1., col=(1., .72, .40), clock=True, flip=False):
+        """tower with a clock and a nave behind it; flip = the nave stands on the far side, away from the road"""
+        o = s.o(.46, .42, .35, 9., 99., 1., 0, 0, 0, 0, 0, 90.); t = s.o(.07, .075, .07); w = 2.6; s.box(CONC, o, X - w, X + w, 0, h, Z - w, Z + w); m = -1. if flip else 1.; s.box(CONC, o, *sorted((X + m * (.3 - w), X + m * 9)), 0, 7.5, Z + w, Z + 16)
         for a, b in (((-w - .3, -w - .3), (w + .3, -w - .3)), ((w + .3, -w - .3), (w + .3, w + .3)), ((w + .3, w + .3), (-w - .3, w + .3)), ((-w - .3, w + .3), (-w - .3, -w - .3))): s.q(ROOF, t, (X + a[0], h, Z + a[1]), (X + b[0], h, Z + b[1]), (X, h + 10.5, Z), (X, h + 10.5, Z))
-        s.q(ROOF, t, (X - w, 7.3, Z + w), (X - w, 7.3, Z + 16), (X + 3, 11.5, Z + 16), (X + 3, 11.5, Z + w)); c = np.array(col) * I
-        for dx, dz in ((-1.5, -5.5), (4.5, -5.), (-6., 0.), (6.5, 3.)): s.ld.append([X + dx, .6, Z + dz, *(c * 34), 24., 0])
+        s.q(ROOF, t, (X - m * w, 7.3, Z + w), (X - m * w, 7.3, Z + 16), (X + m * 3, 11.5, Z + 16), (X + m * 3, 11.5, Z + w)); c = np.array(col) * I
+        for dx, dz in ((-1.5, -5.5), (4.5, -5.), (-6., 0.), (6.5, 3.)): s.ld.append([X + m * dx, .6, Z + dz, *(c * 34), 24., 0])
         if clock: s.sp.append([X, h - 3., Z - w - .15, *(np.array([1., .86, .58]) * .55 * I), .62, 0, 0])
         s.lv.append([X, 6., Z - 4., *(c * 22), 0, 0])
     def gate(s, depth=6., hw=3.7, h=10.5, lean=1.9, col=(.40, .33, .25), lamp=(1., .62, .28), I=1.):

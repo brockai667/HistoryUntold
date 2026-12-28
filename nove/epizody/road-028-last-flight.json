@@ -1,0 +1,23 @@
+{
+  "title": "The Last Flight Comes In",
+  "caption": "Someone up there is already thinking about their own bed.\nComputer-made scene, not real footage.\n#airplane #landing #nightdrive #calm",
+  "event": "a plane comes in low over the road and lands behind the trees",
+  "film": {
+    "seed": 123, "speed": 18, "bend": [[6, 1, 0.6]], "start": 3.4,
+    "coc": 1.4, "focus": 0.35, "rain": 0.5, "wiper": [12.2], "film": 0.4, "wet": 1.0, "beam": 9, "headl": 11, "fog": 0.0055, "fogc": [0.024, 0.026, 0.038], "sky": [0.012, 0.014, 0.022], "air": 0.004,
+    "grad": [[0, 0.050, 0.048, 0.062], [6, 0.032, 0.036, 0.054], [16, 0.018, 0.022, 0.037], [40, 0.009, 0.012, 0.021]],
+    "far": [
+      ["clouds", {"cover": 0.62, "col": [0.016, 0.018, 0.028], "under": [0.050, 0.036, 0.030], "soft": 0.30}],
+      ["lights", {"az0": -50, "az1": 50, "n": 130, "I": 1.6, "el1": 0.8}]
+    ],
+    "world": [
+      ["road", {"half": 4.4, "verge": 80}],
+      ["runway", {"z": 0.6}],
+      ["plane", {"t0": 1.6, "t1": 9.4}],
+      ["posts", {"side": 1}],
+      ["rail", {"side": 1, "x": 6.0}]
+    ],
+    "cars": [[-2.0, 0.72, -1, "car", 0.8, 1]]
+  },
+  "sound": {"road": "wet", "wind": 0.3, "add": [["plane", {"t": 8.7, "lev": -27}]], "music": {"mood": "rhodes", "beats": 16, "chords": "Emaj9 C#m9 Amaj9 B9sus", "scale": "E major", "seed": 28, "lo": 64, "hi": 80, "db": -1.0}}
+}

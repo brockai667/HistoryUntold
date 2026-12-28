@@ -92,6 +92,12 @@ def shade(zb, ab, mb, qb, NO, obj, T, LD, LS, NT, S, WV, out, wet, U):
                 dx = (x + .5 - cx) / f; dy = (cy - y - .5) / f - pit; az = yaw + math.atan(dx); el = math.atan(dy / math.sqrt(1 + dx * dx))
                 if sea > 0 and el < 0:                                        # water down to the horizon: waves near, spread of slopes far away
                     dn = max(-el, 2e-4); zz = min(sea / math.tan(dn), 6000.); sa = math.sin(az); ca = math.cos(az); X = crv + Xc + zz * sa; Z = z0 + zz * ca; foot = zz * zz / (sea * f); fl = zz / f; sx = sz = lost = 0.
+                    if WV.shape[0] > 0 and WV[0, 3] < 0:                      # not water but the top of fog: swells with soft creases, bright towards the moon
+                        ma = math.atan2(sx_, sz_); mx = math.sin(ma); mz = math.cos(ma); q0 = q1 = 0.
+                        for k in range(WV.shape[0]):
+                            kx, kz, p, am = WV[k]; kv = kx * sa + kz * ca; kl = kx * ca - kz * sa; q = math.exp(-((kv * foot) ** 2 + (kl * fl) ** 2) * .30) * -am; p += kx * X + kz * Z; q0 += math.sin(p) * q; q1 += math.cos(p) * q * (kx * mx + kz * mz) * 30.
+                        q2 = .70 + .34 * (1 - math.exp(-abs(q0) * 1.6)) + .16 * math.tanh(q1 * 1.4); q2 *= .80 + .55 * math.exp(-((az - ma) / .24) ** 2); fg = 1 - math.exp(-zz * fog)
+                        out[y, x, 0] = U[uSC] * q2 * (1 - fg) + fc0 * fg; out[y, x, 1] = U[uSC1] * q2 * (1 - fg) + fc1 * fg; out[y, x, 2] = U[uSC2] * q2 * (1 - fg) + fc2 * fg; continue
                     for k in range(WV.shape[0]):
                         kx, kz, p, am = WV[k]; kv = kx * sa + kz * ca; kl = kx * ca - kz * sa; q = math.exp(-((kv * foot) ** 2 + (kl * fl) ** 2) * .30); kk = 1 / math.sqrt(kx * kx + kz * kz); c = math.cos(kx * X + kz * Z + p) * am * q; sx += c * kv * kk; sz += c * kl * kk; lost += am * am * .5 * (1 - q * q)
                     sg_ = math.sqrt(lost + 1e-7); r = g = b = 0.
@@ -100,7 +106,7 @@ def shade(zb, ab, mb, qb, NO, obj, T, LD, LS, NT, S, WV, out, wet, U):
                     Fr = .02 + .98 * (1 - math.sin(min(1.2, dn + .6 * sg_ + max(sx, 0.)))) ** 5
                     if sr + sg + sb > 0:                                      # path of the moon: how many facets are tilted right
                         vx = -sa * math.cos(dn); vy = math.sin(dn); vz = -ca * math.cos(dn); hx = sx_ + vx; hy = sy_ + vy; hz = sz_ + vz; pv = (hx * sa + hz * ca) / hy; pl = (hx * ca - hz * sa) / hy
-                        s2v = lost + .0035; e = ((pv + sx) ** 2 + (pl + sz) ** 2) / (2 * s2v); D = math.exp(-min(e, 40.)) / (6.283 * s2v); hh_ = math.sqrt(hx * hx + hy * hy + hz * hz); vh = (vx * hx + vy * hy + vz * hz) / hh_; F_ = .02 + .98 * (1 - vh) ** 5; k = D * F_ / (4 * max(vy, .035)) * .30
+                        s2v = lost + .0035; e = ((pv + sx) ** 2 + (pl + sz) ** 2) / (2 * s2v); D = math.exp(-min(e, 40.)) / (6.283 * s2v); hh_ = math.sqrt(hx * hx + hy * hy + hz * hz); vh = (vx * hx + vy * hy + vz * hz) / hh_; F_ = .02 + .98 * (1 - vh) ** 5; k = D * F_ / (4 * max(vy, .035)) * .80
                         r += sr * k / Fr; g += sg * k / Fr; b += sb * k / Fr
                     fg = 1 - math.exp(-zz * fog); r = r * Fr + U[uSC]; g = g * Fr + U[uSC1]; b = b * Fr + U[uSC2]
                     out[y, x, 0] = r * (1 - fg) + fc0 * fg; out[y, x, 1] = g * (1 - fg) + fc1 * fg; out[y, x, 2] = b * (1 - fg) + fc2 * fg; continue

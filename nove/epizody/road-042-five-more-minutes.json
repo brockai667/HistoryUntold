@@ -1,0 +1,13 @@
+{
+  "title": "Five More Minutes in the Car",
+  "caption": "You are home already. You just don't go in yet.\nComputer-made scene, not real footage.\n#rainynight #raindrops #parked #calm",
+  "event": "the car is parked, a stranger drives by and lights up the rain on the glass",
+  "film": {
+    "seed": 182, "speed": 0, "length": 260, "start": 0.4, "look": -3, "lane": 3.2,
+    "coc": 6.0, "focus": 1.0, "rain": 1.0, "wind": 0.05, "wiper": [12.6], "film": 0.4, "wet": 1.0, "headl": 0, "beam": 0, "fog": 0.006, "fogc": [0.026, 0.021, 0.024], "sky": [0.011, 0.011, 0.017],
+    "lamp": [1.0, 0.68, 0.36],
+    "world": [["city", {"lights": "green", "trees": 0.5, "park": 0.45, "lit": [0.12, 0.30], "shops": 0.3, "signs": 0.3, "floors": [2, 4]}]],
+    "cars": [[-2.2, 0.50, -1, "car", 1.0, 1], [0.2, 0.92, 1, "car", 0.8, 0]]
+  },
+  "sound": {"music": {"mood": "rhodes", "beats": 12, "chords": "Abmaj9 Fm9 Bbm9 Eb9sus", "scale": "Ab major", "seed": 42, "lo": 63, "hi": 79, "db": -2.0}}
+}

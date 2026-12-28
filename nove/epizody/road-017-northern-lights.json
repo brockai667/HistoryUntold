@@ -16,5 +16,6 @@
       ["snowpoles", {"x": 5.0, "step": 24}],
       ["belt", {"side": 0, "x0": 9, "x1": 26, "n": 36, "kind": ["fir", "slim"], "h0": 6, "h1": 12}]
     ]
-  }
+  },
+  "sound": {"road": "snow", "wind": 0.35, "music": {"mood": "drone", "beats": 10, "chords": "Emaj9 Amaj9", "scale": "E major", "seed": 17, "lo": 64, "hi": 80, "db": 2.0}}
 }

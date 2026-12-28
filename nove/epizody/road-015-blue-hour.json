@@ -18,5 +18,6 @@
       ["posts", {"side": 0}],
       ["grass", {"x": 5}]
     ]
-  }
+  },
+  "sound": {"road": "dry", "wind": 0.25, "music": {"mood": "strings", "beats": 12, "chords": "Gadd9 Em9 Cmaj7 D6", "scale": "G major", "seed": 15, "lo": 67, "hi": 83, "db": 1.5}}
 }

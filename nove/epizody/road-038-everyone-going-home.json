@@ -1,0 +1,19 @@
+{
+  "title": "Everyone Is Going Home",
+  "caption": "Red one way, white the other.\nComputer-made scene, not real footage.\n#traffic #citylights #bokeh #eveningdrive",
+  "event": "the view moves from the lights of the evening traffic to the drops on the glass and back",
+  "film": {
+    "seed": 178, "speed": 14, "bend": [[4, 1, 0.6]], "start": 0.4, "lane": 1.8,
+    "coc": 7.5, "pull": [[0, 0.95], [5.0, 0.25], [9.4, 0.95]], "rain": 0.9, "wiper": [3.4, 11.0], "film": 0.5, "wet": 1.0, "headl": 9, "fog": 0.006, "fogc": [0.030, 0.022, 0.028], "sky": [0.013, 0.012, 0.020],
+    "far": [["skyline", {"az0": -60, "az1": 60, "n": 120, "hmin": 1.2, "hmax": 8.0, "peak": 6}]],
+    "world": [
+      ["road", {"half": 7.6, "verge": 40}],
+      ["lamps", {"side": 0, "step": 44, "x": 9.0, "h": 11, "arm": 3.0, "I": 0.8}],
+      ["gantry", {"at": 0.62, "hw": 9.5}],
+      ["barrier", {"side": 0, "x": 8.6}]
+    ],
+    "ahead": [[1.8, 16, "car"], [1.9, 34, "van"], [5.4, 25, "car"], [5.5, 48, "car"], [1.8, 62, "car"], [5.3, 74, "truck"]],
+    "cars": [[-2.4, 0.05, -1, "car", 1, 1], [-2.5, 0.22, -1, "car", 1, 0], [-5.9, 0.34, -1, "van", 1, 1], [-2.4, 0.46, -1, "car", 1, 1], [-5.8, 0.60, -1, "car", 1, 0], [-2.5, 0.71, -1, "car", 1, 1], [-5.9, 0.86, -1, "truck", 1, 1]]
+  },
+  "sound": {"music": {"mood": "lofi", "beats": 20, "chords": "Em9 Cmaj9 Am9 D9sus Gmaj7", "scale": "E minor", "seed": 38, "lo": 64, "hi": 79, "db": -1.5}}
+}

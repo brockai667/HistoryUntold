@@ -12,5 +12,6 @@
       ["lights", {"az0": -40, "az1": 40, "n": 40, "I": 1.2, "el1": 0.4}]
     ],
     "world": [["road", {"half": 4.2, "verge": 80, "land": [0.05, 0.04, 0.022]}], ["wires", {"x": -8.5}], ["posts", {"side": 0}], ["grass", {"x": 5.2, "n": 200}]]
-  }
+  },
+  "sound": {"road": "dry", "wind": 0.7, "music": {"mood": "choir", "beats": 12, "chords": "Cm9 Abmaj7 Fm9 Bb6", "scale": "C minor", "seed": 13, "lo": 63, "hi": 77, "db": 1.0}}
 }

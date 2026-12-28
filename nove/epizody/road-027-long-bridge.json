@@ -13,5 +13,6 @@
       ["rope", {"at": 0.5, "hw": 6.6, "h": 44}]
     ],
     "ahead": [[2.0, 40, "car"]]
-  }
+  },
+  "sound": {"road": "dry", "wind": 0.5, "add": [["joints", {"n": 14}]], "music": {"mood": "strings", "beats": 12, "chords": "Dadd9 Bm9 Gmaj9 A6", "scale": "D major", "seed": 27, "lo": 62, "hi": 78, "db": 1.0}}
 }

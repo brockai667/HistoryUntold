@@ -1,0 +1,17 @@
+{
+  "title": "Follow the Little Lights",
+  "caption": "Someone put them here so we would not get lost.\nComputer-made scene, not real footage.\n#roadworks #rainynight #nightdrive #calm",
+  "event": "a row of running amber lamps leads the car around the roadworks",
+  "film": {
+    "seed": 125, "speed": 11, "bend": [[3, 1, 0.6]], "start": 1.4, "lane": 1.6,
+    "coc": 1.8, "focus": 0.4, "rain": 0.8, "wiper": [5.0, 12.0], "film": 0.5, "film_blur": 6, "beam": 8, "headl": 10, "wet": 1.0, "fog": 0.007, "fogc": [0.022, 0.020, 0.024], "sky": [0.010, 0.010, 0.014], "air": 0.008,
+    "world": [
+      ["road", {"half": 5.6, "verge": 40}],
+      ["blinkers", {"n": 16, "z0": 0.12, "step": 4.5, "x0": 5.2, "x1": 3.3}],
+      ["barrier", {"side": -1, "x": 6.0}],
+      ["belt", {"side": 1, "x0": 12, "x1": 26, "n": 36, "kind": ["bare", "oak"], "h0": 7, "h1": 12}],
+      ["lamps", {"side": -1, "x": 7.0, "step": 40, "I": 0.5}]
+    ]
+  },
+  "sound": {"music": {"mood": "guitar", "beats": 20, "chords": "Cadd9 Am9 Fmaj7 Dm9 G9sus", "scale": "C major", "seed": 31, "lo": 64, "hi": 79, "db": -2.0}}
+}

@@ -1,0 +1,18 @@
+{
+  "title": "The Rain Just Stopped",
+  "caption": "Every drop keeps a small lamp inside.\nComputer-made scene, not real footage.\n#afterrain #raindrops #bokeh #nightdrive",
+  "event": "the lights of a passing car run through a thousand drops on the glass",
+  "film": {
+    "seed": 176, "speed": 9, "bend": [[5, 1, 0.6]], "start": 0.6,
+    "coc": 6.0, "focus": 1.0, "rain": 0, "drops": 1500, "haze": 0.6, "wet": 1.0, "beam": 4, "headl": 9, "fog": 0.007, "fogc": [0.020, 0.022, 0.034], "sky": [0.009, 0.011, 0.020],
+    "lamp": [1.0, 0.62, 0.28],
+    "world": [
+      ["road", {"half": 4.4, "verge": 40, "kerb": 0.12}],
+      ["lamps", {"side": 1, "step": 24, "x": 6.0, "h": 7.0, "arm": 1.8, "I": 0.8}],
+      ["belt", {"side": 0, "x0": 9, "x1": 16, "n": 34, "kind": ["bare", "oak"], "h0": 8, "h1": 13}],
+      ["village", {"x": 17, "half": 4, "lit": 0.3}]
+    ],
+    "cars": [[-2.2, 0.52, -1, "car", 1.2, 0]]
+  },
+  "sound": {"road": "wet", "music": {"mood": "kalimba", "beats": 18, "chords": "Eadd9 C#m7 Amaj7 F#m9 B9sus E6", "scale": "E major", "seed": 36, "lo": 64, "hi": 80, "db": 0.0}}
+}

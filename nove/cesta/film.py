@@ -71,6 +71,9 @@ class Film:
         slot = np.clip(1.5 - np.abs(d - 92) / 9., 0, 1) * np.clip((np.abs(xx - 560) < 420) * 1., 0, 1); fins = .55 + .45 * (np.sin(xx / 8.5) > -.2)
         rel = .30 + 1.2 * n + .35 * np.exp(-((d - 112) / 7.) ** 2) * (np.abs(xx - 560) < 425) + .30 * np.exp(-((d - 214) / 5.) ** 2) - .15 * np.exp(-((d - 224) / 6.) ** 2); rel = rel * (1 - slot * (1 - .25 * fins)) * np.exp(-d / 420.)
         s.rel = cv2.GaussianBlur(rel.astype(np.float32), (0, 0), 4.); s.grade = np.array(ep.get("grade", [1., 1., 1.]), float)
+        xx, yy = np.meshgrid(np.arange(RW, dtype=np.float32), np.arange(RH, dtype=np.float32)); s.cock = (np.exp(-((xx - 300) / 470) ** 2) * np.clip((yy - 1590) / 330, 0, 1) ** .8 * .75 + .25)[..., None] * np.array(ep.get("cockpit", [.0068, .0078, .0094]), np.float32)          # the instruments shine on the dashboard from below
+        s.heat = None                                                                     # rear window: the thin heating wires in the glass, out of focus
+        if ep.get("rear"): d = (yy - 60 - 15 * ((xx - 560) / 560) ** 2) % 112; s.heat = (1 - .40 * np.exp(-((d - 56) / 2.6) ** 2) * np.clip((np.abs(xx - 560) < 900) * 1., 0, 1))[..., None].astype(np.float32)
         s.exp = s.exposure(); s.DE = s.dash_all() if s.has_dash else None
     def spring(s, tgt, k=34., d=7.6):
         """a lens that hunts a little: small overshoot, closed circle"""
@@ -117,11 +120,12 @@ class Film:
             out = np.empty((RH, RW, 3), np.float32); W2 = cv2.GaussianBlur(wd, (0, 0), 2.5)
             glass.compose(B, Bm.astype(np.float32), wd, W2, h, r, s.g.mist, s.g.mth if not s.g.dry else s.g.mth * .15, s.g.clr, float(s.g.wet(f / FPS)) if not s.g.dry else 0., age, wr, FR, s.g.fx, s.g.fy, float(ep.get('film_decay', 2.)), FR, WCX, WCY, WF, OX, OY, out)
         so = cv2.resize(cv2.GaussianBlur(cv2.resize(out, (RW // 2, RH // 2), interpolation=cv2.INTER_AREA), (0, 0), 1.5), (RW, RH), interpolation=cv2.INTER_LINEAR); dof = np.clip(s.dof + (0. if s.clean else (1 - min(fo, 1.))), 0, 1); out = out * (1 - dof) + so * dof
+        if s.heat is not None: out = out * s.heat
         bl = s.g.blade(tm, 1 / 32.) if not s.g.dry else None
         if bl is not None: out *= (1 - .96 * bl[..., None])
         if s.has_dash:                                                                # inside of the car
             y0 = 1560 + ep.get("dash_y", 0); Ef = cv2.resize(s.DE[i], (RW, RH - y0), interpolation=cv2.INTER_CUBIC); hz = B[600:760].mean((0, 1))                    # soft light from outside on the edge
-            ds = np.zeros((RH, RW, 3), np.float32); dd = s.dd[y0:]; ds[y0:] = (np.maximum(Ef, 0) * ep.get('dash', .075) + hz * (.012 + .07 * np.exp(-dd / 16.))[..., None] + np.array([.0011, .0012, .0015])) * s.grainy[y0:, :, None]
+            ds = np.zeros((RH, RW, 3), np.float32); dd = s.dd[y0:]; ds[y0:] = (np.maximum(Ef, 0) * ep.get('dash', .075) + hz * (.012 + .07 * np.exp(-dd / 16.))[..., None] + np.array([.0011, .0012, .0015]) + s.cock[y0:]) * s.grainy[y0:, :, None]
             ds[y0:] *= s.rel[y0:, :, None]; m = s.dm[..., None]; out = out * (1 - m) + ds * m
         # hand: the phone floats a little against the glass
         w = W1; tx = 5.5 * math.sin(w * 2 * t) + 2.4 * math.sin(w * 5 * t + 1) + .7 * math.sin(w * 23 * t); ty = 6 * math.sin(w * t + 1) + 2.6 * math.sin(w * 6 * t) + .8 * math.sin(w * 29 * t + 2); ro = .0035 * math.sin(w * t + 2) + .0012 * math.sin(w * 4 * t)
