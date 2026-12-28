@@ -1,0 +1,19 @@
+{
+  "title": "Safe Behind the Snowplough",
+  "caption": "One amber light turns in the snow, and the road opens up.\nComputer-made scene, not real footage.\n#snow #winterdrive #mountains #calm",
+  "event": "the amber lamp of a snowplough sweeps over the falling snow",
+  "film": {
+    "seed": 144, "speed": 10, "bend": [[6, 1, 0.6], [2, 2, 0.3]], "start": 0,
+    "coc": 1.6, "focus": 0.2, "rain": 0.15, "wiper": [5.0], "film": 0.4, "film_blur": 6, "film_decay": 3,
+    "snow": 0.85, "beam": 10, "headl": 12, "wet": 0.6, "fog": 0.013, "fogc": [0.040, 0.044, 0.054], "sky": [0.020, 0.023, 0.031], "amb": [0.012, 0.014, 0.019], "air": 0.012, "glare": 0.5,
+    "flakes": {"n": 5200},
+    "world": [
+      ["road", {"half": 4.0, "verge": 40}],
+      ["bank", {"side": 0, "x": 4.4, "h": 1.0}],
+      ["snowpoles", {"x": 4.9}],
+      ["belt", {"side": 0, "x0": 9, "x1": 24, "n": 40, "kind": ["fir", "slim"], "h0": 8, "h1": 15}]
+    ],
+    "ahead": [[1.4, 24, "plough"]]
+  },
+  "sound": {"road": "snow", "wind": 0.6, "fan": 0.6, "add": [["plough", {}]], "music": {"mood": "cello", "beats": 12, "chords": "Gm9 Ebmaj7 Bbadd9 Fsus2", "scale": "G minor", "seed": 8, "lo": 62, "hi": 77, "db": 1.0}}
+}

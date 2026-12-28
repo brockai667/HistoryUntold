@@ -1,0 +1,25 @@
+{
+  "title": "They All Blink at the Same Time",
+  "caption": "A wind farm at the end of the day, breathing in red.\nComputer-made scene, not real footage.\n#windfarm #dusk #motorway #calm",
+  "event": "the red lamps of all the wind turbines go on and off together",
+  "film": {
+    "seed": 103, "speed": 24, "bend": [[9, 1, 0.6], [2.2, 2, 0.3]], "start": 0.5,
+    "coc": 1.3, "rain": 0, "beam": 8, "headl": 10, "wet": 0.7, "fog": 0.0030, "fogc": [0.020, 0.018, 0.024],
+    "grad": [[-4, 0.02, 0.018, 0.025], [0, 0.120, 0.066, 0.050], [3, 0.075, 0.050, 0.056], [8, 0.036, 0.032, 0.052], [18, 0.016, 0.018, 0.036], [40, 0.008, 0.009, 0.020]],
+    "far": [
+      ["stars", {"n": 400}],
+      ["hills", {"h": 1.3, "var": 0.3, "col": [0.006, 0.006, 0.009]}],
+      ["turbines", {"n": 14, "az0": -30, "az1": 34, "el0": 2.6, "el1": 12, "cyc": 4, "blades": true, "I": 3.4}],
+      ["lights", {"az0": -40, "az1": 40, "n": 40, "I": 1.0, "el1": 0.5}]
+    ],
+    "world": [
+      ["road", {"half": 7.5, "verge": 60, "mark": 1, "edge": 7.0}],
+      ["rail", {"side": 0, "x": 8.6}],
+      ["posts", {"side": 0, "x": 8.3}],
+      ["belt", {"side": 0, "x0": 20, "x1": 40, "n": 16, "kind": ["bare", "bush"], "h0": 4, "h1": 8}]
+    ],
+    "cars": [[-6.0, 0.2, -1, "car", 1.0, 1], [-6.0, 0.55, -1, "truck", 0.9, 0], [-6.2, 0.8, -1, "car", 0.9, 0]],
+    "ahead": [[2.0, 46, "truck"]]
+  },
+  "sound": {"road": "dry", "wind": 0.8, "music": {"mood": "synth", "beats": 16, "chords": "Cmaj9 Am9 Fmaj9 G6", "scale": "C major", "seed": 7, "lo": 64, "hi": 79, "db": 1.0}}
+}

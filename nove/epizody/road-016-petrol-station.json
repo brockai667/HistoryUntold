@@ -1,0 +1,19 @@
+{
+  "title": "The Only Light for Miles",
+  "caption": "A petrol station in the rain. It looks warm in there, but we keep going.\nComputer-made scene, not real footage.\n#rain #gasstation #latenight #nightdrive",
+  "event": "a bright petrol station comes out of the dark and slides past",
+  "film": {
+    "seed": 115, "speed": 12, "bend": [[4, 1, 0.6], [1.5, 2, 0.3]], "start": 1.0,
+    "coc": 4.2, "focus": 0.6, "rain": 1.0, "wiper": [3.4, 11.6], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "beam": 8, "headl": 10, "wet": 1.0, "fog": 0.007, "fogc": [0.024, 0.022, 0.026], "sky": [0.009, 0.009, 0.013], "air": 0.008,
+    "far": [["hills", {"h": 1.6, "col": [0.004, 0.004, 0.006]}]],
+    "world": [
+      ["road", {"half": 4.4, "verge": 50}],
+      ["station", {"at": 0.55, "x": 8}],
+      ["belt", {"side": -1, "x0": 9, "x1": 18, "n": 26, "kind": ["bare", "oak"], "h0": 7, "h1": 12}],
+      ["belt", {"side": 1, "x0": 30, "x1": 44, "n": 20, "kind": ["bare", "fir"], "h0": 8, "h1": 13}],
+      ["wires", {"x": -7.5}],
+      ["posts", {"side": -1}]
+    ]
+  }
+}

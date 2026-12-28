@@ -1,0 +1,21 @@
+{
+  "title": "Over the Harbour in the Rain",
+  "caption": "The bridge goes up into the dark, and the rain does not mind.\nComputer-made scene, not real footage.\n#bridge #rain #citylights #nightdrive",
+  "event": "the lit tower of the bridge passes over the car",
+  "film": {
+    "seed": 112, "speed": 18, "bend": [[2, 1, 0.6]], "start": 2.6,
+    "coc": 4.0, "focus": 0.5, "rain": 1.0, "wiper": [1.2, 9.4], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "beam": 6, "headl": 10, "wet": 1.0, "fog": 0.0045, "fogc": [0.026, 0.030, 0.040], "sky": [0.010, 0.012, 0.018], "sea": 30, "waves": 0.6, "lamp": [0.8, 0.92, 1.0], "air": 0.003,
+    "far": [
+      ["skyline", {"az0": -70, "az1": 70, "n": 90, "hmin": 0.8, "hmax": 5.0, "el": 0.0}],
+      ["ship", {"az": -26, "w": 4}]
+    ],
+    "world": [
+      ["bridge", {}],
+      ["pylon", {"at": 0.45, "hw": 6.9}],
+      ["stays", {"at": 0.45, "hw": 6.9}]
+    ],
+    "cars": [[-2.4, 0.3, -1, "car", 0.9, 0], [-2.4, 0.8, -1, "car", 0.9, 1]]
+  },
+  "sound": {"wind": 0.3, "add": [["joints", {"n": 16}], ["horn", {"t": 11.0, "note": "D2", "lev": -36}]], "music": {"mood": "vibes", "beats": 16, "chords": "Dm9 G9 Cmaj9 A7sus", "scale": "D dorian", "seed": 9, "lo": 65, "hi": 81, "db": -2.0}}
+}

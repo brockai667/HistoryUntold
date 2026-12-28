@@ -1,0 +1,19 @@
+{
+  "title": "Only the Moon Knows This Road",
+  "caption": "Fog between the trees. Then one other car, and it is quiet again.\nComputer-made scene, not real footage.\n#forest #fog #moon #nightdrive",
+  "event": "the lights of one car come through the fog and pass",
+  "film": {
+    "seed": 102, "speed": 13, "bend": [[5, 1, 0.6], [2.2, 2, 0.3]], "start": 0, "coc": 1.1, "rain": 0, "beam": 10, "headl": 10, "wet": 0.6, "fog": 0.016, "fogc": [0.02, 0.026, 0.034],
+    "sky": [0.012, 0.016, 0.022], "air": 0.022, "glare": 0.5, "moon": [4, 24, 0.02, 0.024, 0.03],
+    "far": [["stars", {"n": 400}], ["moon", {"az": 4, "el": 24, "I": 4, "halo": 2.4}], ["hills", {"h": 5, "var": 0.2, "rough": 6, "col": [0.01, 0.013, 0.017]}]],
+    "world": [
+      ["road", {"half": 3.6, "verge": 30, "mark": 2}],
+      ["belt", {"side": 0, "x0": 8.0, "x1": 12, "n": 44, "kind": ["fir", "slim"], "h0": 11, "h1": 19}],
+      ["belt", {"side": 0, "x0": 10, "x1": 20, "n": 50, "kind": ["fir", "pine"], "h0": 14, "h1": 22}],
+      ["posts", {"side": 0, "x": 4.6}],
+      ["grass", {"x": 4.6}]
+    ],
+    "cars": [[-1.9, 0.72, -1, "car", 1.0, 1]]
+  },
+  "sound": {"road": "dry", "wind": 0.45, "music": {"mood": "drone", "beats": 12, "chords": "Am9 Fmaj7 Am9 Em7", "scale": "A minor", "seed": 10, "lo": 64, "hi": 79, "db": 2.0}}
+}

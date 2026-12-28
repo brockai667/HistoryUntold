@@ -1,0 +1,17 @@
+{
+  "title": "We Were Never Going to Win",
+  "caption": "The night train is faster. It was still nice to have company.\nComputer-made scene, not real footage.\n#nighttrain #nightdrive #stars #calm",
+  "event": "a lit night train catches up with the car and leaves it behind",
+  "film": {
+    "seed": 122, "speed": 16, "bend": [[2, 1, 0.6]], "start": 0.2, "look": -5,
+    "coc": 1.4, "rain": 0, "beam": 9, "headl": 10, "wet": 0.7, "fog": 0.006, "fogc": [0.018, 0.020, 0.028], "sky": [0.010, 0.012, 0.019],
+    "grad": [[-4, 0.02, 0.02, 0.03], [0, 0.045, 0.040, 0.055], [6, 0.024, 0.024, 0.040], [20, 0.010, 0.012, 0.024], [40, 0.006, 0.008, 0.016]],
+    "far": [["stars", {"n": 700}], ["hills", {"h": 2.4, "col": [0.004, 0.004, 0.006]}], ["lights", {"az0": 10, "az1": 40, "n": 40, "I": 1.0, "slope": true}]],
+    "world": [
+      ["road", {"half": 4.2, "verge": 50}],
+      ["train", {"x": -13, "y": 1.4, "t0": 1.0, "t1": 12.0, "rel": 22}],
+      ["belt", {"side": 1, "x0": 9, "x1": 22, "n": 34, "kind": ["bare", "fir", "oak"], "h0": 7, "h1": 12}],
+      ["posts", {"side": 1}]
+    ]
+  }
+}

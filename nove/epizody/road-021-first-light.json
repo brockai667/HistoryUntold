@@ -1,0 +1,22 @@
+{
+  "title": "First Light on the Mountain",
+  "caption": "Around the next bend the night is over.\nComputer-made scene, not real footage.\n#sunrise #mountains #snow #morningdrive",
+  "event": "the road turns and the first light of the day appears behind the peaks",
+  "film": {
+    "seed": 104, "speed": 12, "bend": [[13, 1, 0.6], [2.0, 2, 0.3]], "start": 0,
+    "coc": 1.0, "rain": 0, "snow": 0.6, "beam": 6, "headl": 9, "wet": 0.6, "fog": 0.005, "fogc": [0.110, 0.095, 0.120],
+    "grad": [[-4, 0.08, 0.08, 0.12], [0, 0.40, 0.27, 0.25], [5, 0.30, 0.24, 0.29], [12, 0.14, 0.16, 0.26], [24, 0.055, 0.080, 0.170], [42, 0.022, 0.036, 0.095]], "amb": [0.075, 0.085, 0.130],
+    "glows": [[24, 1, 17, 9, [0.95, 0.42, 0.16]]],
+    "far": [
+      ["stars", {"n": 24}],
+      ["hills", {"h": 15, "var": 0.35, "col": [0.055, 0.060, 0.100], "snow": 0.6, "lit": [0.42, 0.30, 0.31], "cut": [14, 16, 0.62]}],
+      ["hills", {"h": 6, "var": 0.3, "seed": 5, "col": [0.040, 0.045, 0.075], "snow": 0.6, "lit": [0.20, 0.17, 0.21], "cut": [10, 14, 0.6]}]
+    ],
+    "world": [
+      ["road", {"half": 4.0, "verge": 40}],
+      ["bank", {"side": 0, "x": 4.4, "h": 1.1}],
+      ["snowpoles", {"x": 5.0}],
+      ["belt", {"side": 0, "x0": 10, "x1": 26, "n": 26, "kind": ["fir", "slim"], "h0": 7, "h1": 13}]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "There Is a Blue Room Inside the Mountain",
+  "caption": "Long tunnels have one for a reason. It wakes you up a little.\nComputer-made scene, not real footage.\n#tunnel #mountain #nightdrive #calm",
+  "event": "the tunnel opens into a wide cave full of blue light",
+  "film": {
+    "seed": 141, "speed": 21, "bend": [[4, 1, 0.6]], "start": 0,
+    "coc": 1.4, "rain": 0, "headl": 10, "wet": 0.7, "cover": [0.0, 14.0], "gain": 1.1, "fog": 0.0035, "fogc": [0.020, 0.022, 0.030], "air": 0.004,
+    "world": [["tunnel", {"open_": false, "ceil": [1.0, 0.62, 0.30], "cavern": {"at": [[0.46, 0.62]]}}]],
+    "ahead": [[2.6, 46, "car"]]
+  }
+}

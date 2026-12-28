@@ -1,0 +1,20 @@
+{
+  "title": "The Night the Sky Would Not Sit Still",
+  "caption": "No music on the radio, only this.\nComputer-made scene, not real footage.\n#northernlights #aurora #winter #nightdrive",
+  "event": "the northern lights grow bright for a few seconds",
+  "film": {
+    "seed": 132, "speed": 12, "bend": [[6, 1, 0.6]], "start": 0.5,
+    "coc": 1.1, "rain": 0, "snow": 0.5, "beam": 8, "headl": 10, "wet": 0.6, "fog": 0.004, "fogc": [0.012, 0.022, 0.022], "sky": [0.006, 0.010, 0.017], "amb": [0.006, 0.018, 0.014],
+    "far": [
+      ["stars", {"n": 1400}],
+      ["aurora", {"bands": [[260, 60, 0.012, 0.4, 1, 30, 0.03, 1.1, -1, 14, 1.0], [420, 90, 0.008, 2.1, -1, 40, 0.021, 0.3, 1, 22, 0.8], [170, 30, 0.02, 3.3, 1, 14, 0.05, 2.2, -2, 8, 0.5]], "I": 1.0, "peak": [8.0, 2.0, 0.8]}],
+      ["hills", {"h": 6, "var": 0.35, "col": [0.006, 0.009, 0.011], "snow": 0.4, "lit": [0.03, 0.06, 0.055], "cut": [-4, 14, 0.5]}]
+    ],
+    "world": [
+      ["road", {"half": 4.0, "verge": 50}],
+      ["bank", {"side": 0, "x": 4.5, "h": 0.8}],
+      ["snowpoles", {"x": 5.0, "step": 24}],
+      ["belt", {"side": 0, "x0": 9, "x1": 26, "n": 36, "kind": ["fir", "slim"], "h0": 6, "h1": 12}]
+    ]
+  }
+}
