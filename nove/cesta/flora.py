@@ -35,13 +35,29 @@ def conifer(r, W, H, snow=0., wide=.40, dense=1.):
     return im.astype(np.float32) / 255, sn.astype(np.float32) / 255
 
 def pine(r, W, H):
-    """tall bare trunk, crown only on top"""
-    im = np.zeros((H, W), np.uint8); c = W / 2; x = c; pts = [(c, H - 1)]
-    for k in range(1, 9): x += r.normal() * W * .010; pts.append((x, H - 1 - H * .93 * k / 8))
-    for i in range(8): _line(im, *pts[i], *pts[i + 1], W * .034 * (1 - i / 11), 255)
+    """Scots pine: a long bare trunk, boughs that rise and carry flat clouds of needles, a rounded top"""
+    for _ in range(8): r.normal()                                             # as many draws as the first version of this tree took, so that grass and bushes of finished episodes stay the same
     for _ in range(11):
-        k = r.uniform(4.3, 8); i = int(min(k, 7)); f = k - i; bx = pts[i][0] * (1 - f) + pts[i + 1][0] * f; by = pts[i][1] * (1 - f) + pts[i + 1][1] * f; sd = r.choice([-1, 1]); L = W * r.uniform(.12, .36) * (1.15 - .07 * k); ex, ey = bx + sd * L, by - L * r.uniform(-.1, .5); _line(im, bx, by, ex, ey, 3, 255)
-        for _k in range(70): u = r.uniform(.35, 1.1); px = bx + (ex - bx) * u + r.normal() * L * .15; py = by + (ey - by) * u - abs(r.normal()) * L * .14; a = r.uniform(0, math.pi); _line(im, px, py, px + math.cos(a) * 9, py - math.sin(a) * 7, 1.4, 190)
+        r.uniform(); r.choice([-1, 1]); r.uniform(); r.uniform()
+        for _k in range(70): r.uniform(); r.normal(); r.normal(); r.uniform()
+    r = np.random.default_rng(int(abs(r.bit_generator.state["state"]["state"]) % 2 ** 32)); im = np.zeros((H, W), np.uint8); c = W / 2; N = 14; x = c; pts = [(c, H - 1.)]; lean = r.normal() * .005
+    for k in range(1, N + 1): x += (lean + r.normal() * .006) * W; pts.append((x, H - 1 - H * .85 * k / N))
+    for k in range(N): _line(im, *pts[k], *pts[k + 1], W * .036 * (1 - .78 * k / N), 255)
+    def at(f): k = min(N - 1e-3, max(0., f) * N); i = int(k); f = k - i; return pts[i][0] * (1 - f) + pts[i + 1][0] * f, pts[i][1] * (1 - f) + pts[i + 1][1] * f
+    def cloud(x, y, rx, ry):                                                  # loose tufts, thicker below, frayed at the edge
+        for _ in range(int(5 + rx * .55)):
+            tx = x + r.normal() * rx * .52; ty = y - abs(r.normal()) * ry * .85 + ry * .35; v = r.uniform(150, 240)
+            for _k in range(17): b = r.uniform(-1.75, 1.75); l = r.uniform(4, 11) * (1.15 - .25 * abs(b)); _line(im, tx, ty, tx + math.sin(b) * l * 1.25, ty - math.cos(b) * l, 1.2, v * r.uniform(.75, 1.05))
+    sd = r.choice([-1, 1])
+    for k in range(15):
+        f = .47 + .50 * (k + r.uniform(-.45, .45)) / 14; sd = -sd if r.random() < .78 else sd; u = (f - .47) / .50; bx, by = at(f); L = W * r.uniform(.45, 1.10) * (.17 + .23 * math.sin(math.pi * min(1, u * .75 + .22))); a = r.uniform(.80, 1.35) - .50 * u; px, py = bx, by; n = 7; bow = r.uniform(-.15, .55)
+        for i in range(n):
+            g = a + bow * (i / n) ** 2 + r.normal() * .09; nx = px + sd * math.sin(g) * L / n; ny = py - math.cos(g) * L / n; _line(im, px, py, nx, ny, W * .011 * (1 - .6 * i / n) * (1.2 - .5 * u), 245); px, py = nx, ny
+            if i >= 2 and r.random() < .75: q = r.uniform(.5, 1.1); tw = r.choice([-1, 1]) * L * .13 * q; _line(im, px, py, px + sd * abs(tw) * .8, py - tw * .7 - 3, 1.6, 230); cloud(px + sd * abs(tw) * .8, py - tw * .7 - 4, W * .050 * q, H * .020 * q)
+        cloud(px, py - 2, W * r.uniform(.045, .080), H * r.uniform(.015, .028))
+    tx, ty = pts[-1]
+    for _ in range(8): cloud(tx + r.normal() * W * .060, ty + r.uniform(-.045, .050) * H, W * r.uniform(.045, .085), H * r.uniform(.018, .032))
+    for _ in range(4): bx, by = at(r.uniform(.26, .48)); q = r.choice([-1, 1]); l = W * r.uniform(.03, .08); _line(im, bx, by, bx + q * l, by + l * r.uniform(-.1, .45), 2., 215)                             # dead stubs under the crown
     return im.astype(np.float32) / 255, None
 
 def round_(r, W, H):

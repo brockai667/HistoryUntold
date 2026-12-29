@@ -2,6 +2,7 @@
   "title": "Make a Wish, Keep Driving",
   "caption": "It lasts less than a second, so look up.\nComputer-made scene, not real footage.\n#shootingstar #milkyway #stars #nightdrive",
   "event": "a falling star crosses the sky in front of the car",
+  "cover": 8.7,
   "film": {
     "seed": 173, "speed": 21, "bend": [[2, 1, 0.6]], "start": 5.4,
     "coc": 1.0, "rain": 0, "beam": 12, "headl": 14, "wet": 0.25, "fog": 0.0014, "fogc": [0.016, 0.017, 0.026], "sky": [0.009, 0.011, 0.020],

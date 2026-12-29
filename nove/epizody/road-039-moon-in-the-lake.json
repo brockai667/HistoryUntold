@@ -2,6 +2,7 @@
   "title": "The Moon Was in the Lake Too",
   "caption": "Wait for the gap in the trees.\nComputer-made scene, not real footage.\n#lake #fullmoon #nightdrive #calm",
   "event": "the trees open and the moon shines on the lake",
+  "cover": 5.6,
   "film": {
     "seed": 179, "speed": 13, "bend": [[4, 1, 0.6]], "start": 0.6, "look": -8,
     "coc": 1.0, "rain": 0, "beam": 7, "headl": 10, "wet": 0.4, "fog": 0.0028, "fogc": [0.020, 0.026, 0.040], "sky": [0.012, 0.016, 0.028], "amb": [0.006, 0.008, 0.013],

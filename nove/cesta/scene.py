@@ -247,7 +247,10 @@ class World:
         for a, b in (((-w - .3, -w - .3), (w + .3, -w - .3)), ((w + .3, -w - .3), (w + .3, w + .3)), ((w + .3, w + .3), (-w - .3, w + .3)), ((-w - .3, w + .3), (-w - .3, -w - .3))): s.q(ROOF, t, (X + a[0], h, Z + a[1]), (X + b[0], h, Z + b[1]), (X, h + 10.5, Z), (X, h + 10.5, Z))
         s.q(ROOF, t, (X - m * w, 7.3, Z + w), (X - m * w, 7.3, Z + 16), (X + m * 3, 11.5, Z + 16), (X + m * 3, 11.5, Z + w)); c = np.array(col) * I
         for dx, dz in ((-1.5, -5.5), (4.5, -5.), (-6., 0.), (6.5, 3.)): s.ld.append([X + m * dx, .6, Z + dz, *(c * 34), 24., 0])
-        if clock: s.sp.append([X, h - 3., Z - w - .15, *(np.array([1., .86, .58]) * .55 * I), .62, 0, 0])
+        if clock:                                                            # lit face with dark hands, one o'clock
+            y = h - 3.; z = Z - w - .12; e = s.o(*(np.array([1., .86, .58]) * .60 * I)); k = s.o(0); P = lambda u, r, q=0.: (X + r * math.sin(u) + q * math.cos(u), y + r * math.cos(u) - q * math.sin(u), z - .04)
+            for i in range(8): s.q(EMIT, e, (X, y, z), *[(X + .72 * math.sin(math.pi * j / 8), y + .72 * math.cos(math.pi * j / 8), z) for j in (2 * i, 2 * i + 1, 2 * i + 2)])
+            for u, r0, r1, q in ((0., -.12, .56, .045), (math.pi / 6, -.12, .38, .060), *((math.pi / 2 * i, .58, .69, .035) for i in range(4))): s.q(DARK, k, P(u, r0, -q), P(u, r0, q), P(u, r1, q), P(u, r1, -q))
         s.lv.append([X, 6., Z - 4., *(c * 22), 0, 0])
     def gate(s, depth=6., hw=3.7, h=10.5, lean=1.9, col=(.40, .33, .25), lamp=(1., .62, .28), I=1.):
         """a tower over the road with an arched passage: the place where the rain stops for a moment"""
@@ -650,14 +653,14 @@ class World:
         else: acc = cv2.GaussianBlur(acc, (0, 0), 1.0)
         # light sources as discs
         t0, t1 = t - shutter / 2, t + shutter / 2; A = []; dz = (float(s.z(t1)) - float(s.z(t0))) / 2
-        def add(a, tt0, b, tt1):
+        def add(a, tt0, b, tt1, own=False):                                                 # own = lamps of moving vehicles: tested at their nearest point, otherwise a fast oncoming car hides its own headlights
             x0, y0, za = s.project(a[:, :3], tt0, f, cx, cy); x1, y1, zc = s.project(b[:, :3], tt1, f, cx, cy); z = za; ty = a[:, 7]; ok = np.minimum(za, zc) > 1.
             zq = np.maximum(z, .5); k = np.where(ty == 4, (30. / (zq + 4)) ** .7 * np.exp(-zq * s.fog * .5), (30. / (zq + 6)) ** .55 * np.exp(-zq * s.fog * .6))
             if (ty == 5).any(): g = np.abs(a[:, 0] - s.Xc) / np.maximum(a[:, 2], 1.); k = np.where(ty == 5, np.exp(-zq * s.fog * 1.4) * np.exp(-(g * 2.2) ** 2) / (1 + (zq / 60.) ** 2.4) * np.clip(zq / 9., 0, 1) * 1.7 * (s.dir > 0), k)
-            for i in np.nonzero(ok)[0]: A.append([x0[i], y0[i], x1[i], y1[i], z[i], *(a[i, 3:6] * k[i] * (1.0 if not wide else 5.)), min(a[i, 6] * f / z[i], 40)])
+            for i in np.nonzero(ok)[0]: A.append([x0[i], y0[i], x1[i], y1[i], min(z[i], zc[i]) if own else z[i], *(a[i, 3:6] * k[i] * (1.0 if not wide else 5.)), min(a[i, 6] * f / z[i], 40)])
         if len(s.sp): a = s.rel(s.sp, t, 8); b = a.copy(); a[:, 2] += dz; b[:, 2] -= dz; add(a, t0, b, t1)
         d0 = s.cars_dyn(t0); d1 = s.cars_dyn(t1)
-        if len(d0[4]) and len(d0[4]) == len(d1[4]): add(np.array(d0[4], np.float64), t0, np.array(d1[4], np.float64), t1)
+        if len(d0[4]) and len(d0[4]) == len(d1[4]): add(np.array(d0[4], np.float64), t0, np.array(d1[4], np.float64), t1, True)
         if s.fl is not None and not (s.cover and s.under(t)): q = s.flakes(t, f, cx, cy, wide, LDf); sprites(acc, zb, q, f, cx, cy, (.9 if not wide else .5) * ep.get("flake_blur", 1.), 0., 1.4)
         if A: sprites(acc, zb, np.array(A, np.float64), f, cx, cy, Rc if not wide else .9, (.22 if Rc > 3 else .10) if not wide else 0., 1.6 if not wide else 1.2)
         return acc

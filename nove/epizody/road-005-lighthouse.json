@@ -2,6 +2,7 @@
   "title": "The Lighthouse Says Good Night",
   "caption": "Every few seconds the light comes round and finds the car.\nComputer-made scene, not real footage.\n#lighthouse #coast #nightdrive #calm",
   "event": "the beam of the lighthouse sweeps over the car twice",
+  "cover": 7.1,
   "film": {
     "seed": 101, "speed": 15, "bend": [[7, 1, 0.6], [2, 2, 0.3]], "start": 5.6,
     "coc": 1.1, "rain": 0, "beam": 9, "headl": 14, "wet": 0.8,

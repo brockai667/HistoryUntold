@@ -2,6 +2,7 @@
   "title": "The Only Light for Miles",
   "caption": "A petrol station in the rain. It looks warm in there, but we keep going.\nComputer-made scene, not real footage.\n#rain #gasstation #latenight #nightdrive",
   "event": "a bright petrol station comes out of the dark and slides past",
+  "cover": 4.1,
   "film": {
     "seed": 115, "speed": 12, "bend": [[4, 1, 0.6], [1.5, 2, 0.3]], "start": 1.0,
     "coc": 4.2, "focus": 0.6, "rain": 1.0, "wiper": [3.4, 11.6], "film": 0.5, "film_blur": 6, "film_decay": 3,

@@ -118,17 +118,17 @@ class Sky:
         d = sm(1 - cover - soft, 1 - cover + soft, n); c = np.array(col, np.float32)[None, None] * (.55 + .9 * n[..., None]) + (np.array(under, np.float32) * np.exp(-np.maximum(s.el, 0) / DEG / ue)[:, None])[:, None] * (.35 + .9 * n[..., None])
         if edge and hasattr(s, "mz"): D_ = np.hypot((s.az[None] / DEG - s.mz[0]) * math.cos(s.mz[1] * DEG), s.el[:, None] / DEG - s.mz[1]); c = c + (edge * (np.exp(-D_ / 3.2) + .30 * np.exp(-D_ / 11)) * (1.15 - d) * (.4 + n))[..., None].astype(np.float32) * np.array([1., .95, .85], np.float32)
         s.cn = n; s.front(d * op * np.clip(s.el[:, None] / DEG / 1.2, 0, 1), c)
-    def hills(s, h=4., var=.5, col=(.004, .005, .007), rough=1., seed=1, snow=0., lit=(.05, .06, .08), mist=(0, 0, 0), mw=1.2, cut=None, tilt=0., beta=2.0):
-        """a ridge against the sky; snow > 0 paints lit and dark faces under it. Returns the height of the ridge per column in degrees"""
+    def hills(s, h=4., var=.5, col=(.004, .005, .007), rough=1., seed=1, snow=0., lit=(.05, .06, .08), mist=(0, 0, 0), mw=1.2, cut=None, tilt=0., beta=2.0, rs=1., con=3.2):
+        """a ridge against the sky; snow > 0 paints lit and dark faces under it (rs = how fine the ribs are, con = their contrast). Returns the height of the ridge per column in degrees"""
         r = np.random.default_rng(s.ep["seed"] * 31 + seed); n = 4096; f = np.fft.rfftfreq(n) * n; f[0] = 1; q = np.fft.irfft(np.fft.rfft(r.normal(size=n)) * f ** (-beta / 2 - .15) * (f > 1), n); q /= q.std(); x = (np.arange(NA) * rough + 900) % n; q = np.interp(x, np.arange(n), q)
         e = h * (1 + var * q) + tilt * s.az / DEG; e = np.maximum(e, .25)
         if cut is not None: a, b, k = cut; e *= 1 - k * np.exp(-((s.az / DEG - a) / b) ** 2)                 # a gap in the ridge, where the road goes
         E = s.el[:, None] / DEG; al = np.clip((e[None] - E) / .1 + .5, 0, 1); c = np.ones((NE, NA, 1), np.float32) * np.array(col, np.float32)
         if snow:
             # ribs and gullies that run downhill, one side in the light; the snow thins out towards the foot
-            T = tile(s.ep["seed"] + 71 + seed, 1024, 2.6, 3); X, Y = np.meshgrid(np.arange(NA, dtype=np.float32), np.arange(NE)); dep = np.maximum(e[None] - E, 0).astype(np.float32); W = lambda u, v: cv2.remap(T, (u % 1024).astype(np.float32), (v % 1024).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
-            wp = W(X * .45, dep * 5 + 300) - .5; rib = lambda x: (1 - np.abs(2 * W(x * 1.5 + 330 * wp + 9 * dep, dep * 7) - 1)) + .45 * (1 - np.abs(2 * W(x * 3.7 + 520 * wp - 12 * dep, dep * 17 + 500) - 1)); a = rib(X - 1.5); b = rib(X + 1.5)
-            sh = np.clip(.40 + cv2.GaussianBlur(a - b, (0, 0), 1.1) * 3.2, .05, 1.) * np.clip(1.15 - dep / (h * 1.25) + .5 * (W(X * .9, dep * 11 + 700) - .5), .12, 1); c = c + (snow * sh)[..., None].astype(np.float32) * np.array(lit, np.float32)
+            T = tile(s.ep["seed"] + 71 + seed, 1024, 2.6, 3); X, Y = np.meshgrid(np.arange(NA, dtype=np.float32), np.arange(NE)); dep = np.maximum(e[None] - E, 0).astype(np.float32); du = dep; dep = dep * rs; W = lambda u, v: cv2.remap(T, (u % 1024).astype(np.float32), (v % 1024).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+            wp = W(X * .45, dep * 5 + 300) - .5; rib = lambda x: (1 - np.abs(2 * W(x * 1.5 + 330 * wp + 9 * dep, dep * 7) - 1)) + .45 * (1 - np.abs(2 * W(x * 3.7 + 520 * wp - 12 * dep, dep * 17 + 500) - 1)); a = rib((X - 1.5 / rs) * rs); b = rib((X + 1.5 / rs) * rs)
+            sh = np.clip(.40 + cv2.GaussianBlur(a - b, (0, 0), 1.1 / rs) * con, .05, 1.) * np.clip(1.15 - du / (h * 1.25) + .5 * (W(X * .9, dep * 11 + 700) - .5), .12, 1); c = c + (snow * sh)[..., None].astype(np.float32) * np.array(lit, np.float32)
         c = c + np.exp(-np.maximum(E, 0) / mw)[..., None].astype(np.float32) * np.array(mist, np.float32); s.front(al, c); s.ridge = e; return e
     def lights(s, az0=-60, az1=60, el0=.05, el1=.5, n=120, I=.6, warm=.7, rad=.7, clump=0., cols=None, slope=False):
         """a town far away: many small lamps; slope = they climb up the last ridge"""

@@ -2,6 +2,7 @@
   "title": "Letting the Big Truck Go First",
   "caption": "One wave of water, one wipe, and the road is ours again.\nComputer-made scene, not real footage.\n#truck #motorway #rain #nightdrive",
   "event": "a truck overtakes and throws a sheet of water over the windscreen",
+  "cover": 5.7,
   "film": {
     "seed": 145, "speed": 22, "bend": [[8, 1, 0.6]], "start": 1.2,
     "coc": 4.0, "focus": 0.62, "rain": 1.1, "wiper": [5.0, 12.2], "splash": [[4.1, 0.9]], "film": 0.5, "film_blur": 6, "film_decay": 3,

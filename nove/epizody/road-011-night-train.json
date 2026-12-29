@@ -2,8 +2,9 @@
   "title": "Waiting for the Last Train",
   "caption": "Nobody is in a hurry here. The train goes by, then the bells again.\nComputer-made scene, not real footage.\n#train #rain #latenight #calm",
   "event": "a lit train crosses the road in front of the car",
+  "cover": 6.25,
   "film": {
-    "seed": 121, "speed": 0, "length": 160, "bend": [[0.0, 1, 0.6]], "start": 1.0, "coc": 3.6, "focus": 0.5, "rain": 0.8, "wiper": [1.6, 11.0], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "seed": 121, "speed": 0, "length": 160, "bend": [[0.0, 1, 0.6]], "start": 6.06, "coc": 3.6, "focus": 0.5, "rain": 0.8, "wiper": [1.6, 11.0], "film": 0.5, "film_blur": 6, "film_decay": 3,
     "beam": 7, "headl": 10, "wet": 1.0, "fog": 0.006, "fogc": [0.018, 0.02, 0.028], "sky": [0.008, 0.01, 0.016], "air": 0.0025, "glare": 0.15,
     "far": [["hills", {"h": 1.6, "col": [0.004, 0.004, 0.006]}], ["lights", {"az0": -40, "az1": 40, "n": 30, "I": 1.2, "el1": 0.6}]],
     "world": [
