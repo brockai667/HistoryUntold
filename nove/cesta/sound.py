@@ -130,12 +130,12 @@ def lufs(p): return float(re.search(r"I:\s+(-?[\d.]+)", subprocess.run(["ffmpeg"
 def limit(x, top=.66):
     """gentle peak limiter that works on the circle: the gain curve closes too, so there is no step at the seam"""
     n = SR // 1000; p = np.abs(x).max(1).reshape(-1, n).max(1); g = np.minimum(1., top / np.maximum(p, 1e-9)); m = len(g); k = 9; g = np.min([np.roll(g, i) for i in range(-k, k + 1)], axis=0); h = np.hanning(2 * k + 3)[1:-1]; h /= h.sum(); g = np.fft.irfft(np.fft.rfft(g) * np.fft.rfft(np.roll(np.pad(h, (0, m - len(h))), -k)), m); return x * np.interp(np.arange(N) / n, np.arange(m + 1) + .5, np.append(g, g[0]), period=m)[:, None]
-def master(x, path, target=-15.3):
+def master(x, path, target=-15.3, top=.66):
     """one gain for the whole lap; measured, limited, measured again"""
     write(path, x / np.abs(x).max() * .5); g = target - lufs(path) + 20 * math.log10(.5 / np.abs(x).max())
-    for _ in range(3): write(path, limit(x * db(g))); g += target - lufs(path)
-    write(path, limit(x * db(g))); return lufs(path)
+    for _ in range(3): write(path, limit(x * db(g), top)); g += target - lufs(path)
+    write(path, limit(x * db(g), top)); return lufs(path)
 def build(ep, w, path):
     f, s = ep["film"], ep.get("sound", {}); st = f.get("start", 0.); m = dict(s.get("music", {})); lev = m.pop("db", 0.); a = np.roll(ambience(ep, w), -int(round(st * SR)), axis=0); y = music.play(**m) if m else np.zeros((N, 2)); y = y / loud(y) * loud(a) * db(lev)
     if s.get("dip"): t0, t1, d = s["dip"]; y = y * db(-d * (1 - gate((t0 - st) % 14 - .02, (t0 - st) % 14 - .02 + t1 - t0, .22, .30)))      # the music leans back while the pause is heard
-    return master(a + y, path), a, y
+    return master(a + y, path, top=s.get("top", .66)), a, y                     # "top" = lower ceiling when the encoder overshoots on a drop

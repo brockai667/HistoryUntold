@@ -3,7 +3,7 @@
   "caption": "It still slows down at every stop, just in case.\nComputer-made scene, not real footage.\n#citybus #rainynight #citynight #nightdrive",
   "event": "the bus in front brakes at an empty stop, waits and drives on",
   "film": {
-    "seed": 174, "speed": 9, "pace": [[0, 1.45], [3.6, 1.4], [6.2, 0.12], [8.0, 0.10], [10.6, 1.35]], "brake": [[3.9, 8.1]], "start": 4.7,
+    "seed": 174, "speed": 9, "pace": [[0, 1.45], [3.6, 1.4], [6.2, 0.12], [8.0, 0.10], [10.6, 1.35]], "brake": [[3.9, 8.1]], "start": 5.25,
     "coc": 5.0, "focus": 0.75, "rain": 0.9, "wiper": [2.4, 10.8], "film": 0.5, "film_blur": 6, "wet": 1.0, "headl": 11,
     "lamp": [1.0, 0.72, 0.42], "sky": [0.010, 0.011, 0.017], "fogc": [0.022, 0.020, 0.024],
     "world": [["city", {"lights": "green", "trees": 0.7, "park": 0.25, "lit": [0.06, 0.18], "shops": 0.35, "signs": 0.35, "floors": [2, 5]}]],
