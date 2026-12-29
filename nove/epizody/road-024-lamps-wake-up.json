@@ -1,0 +1,17 @@
+{
+  "title": "The Lamps Wake Up When You Come",
+  "caption": "They sleep when the road is empty. One by one they say hello.\nComputer-made scene, not real footage.\n#streetlights #fog #village #nightdrive",
+  "event": "street lamps light up one after another as the car comes closer",
+  "film": {
+    "seed": 146, "speed": 11, "bend": [[5, 1, 0.6], [2, 2, 0.3]], "start": 0,
+    "coc": 1.4, "rain": 0, "beam": 7, "headl": 10, "wet": 0.8, "fog": 0.010, "fogc": [0.022, 0.020, 0.022], "sky": [0.009, 0.010, 0.015], "air": 0.016, "lamp": [1.0, 0.72, 0.42],
+    "far": [["stars", {"n": 300}], ["hills", {"h": 2.0, "col": [0.004, 0.004, 0.006]}]],
+    "world": [
+      ["road", {"half": 4.0, "verge": 50}],
+      ["wake", {"side": 1, "step": 26, "x": 5.6, "h": 6.5, "arm": 1.4, "near": 40, "far": 52}],
+      ["belt", {"side": 0, "x0": 10, "x1": 22, "n": 30, "kind": ["oak", "bare"], "h0": 7, "h1": 12}],
+      ["grass", {"x": 4.9, "n": 120}]
+    ]
+  },
+  "sound": {"road": "dry", "wind": 0.15, "music": {"mood": "kalimba", "beats": 16, "chords": "Gadd9 Em7 Cmaj9 D9sus", "scale": "G major", "seed": 24, "lo": 67, "hi": 83, "db": 0.0}}
+}

@@ -1,0 +1,24 @@
+{
+  "title": "That Moving Star Has People in It",
+  "caption": "A bright dot that does not blink is the space station.\nComputer-made scene, not real footage.\n#spacestation #dusk #stars #nightdrive",
+  "event": "the space station crosses the evening sky and fades into the shadow of the Earth",
+  "film": {
+    "seed": 181, "speed": 15, "bend": [[2, 1, 0.6]], "start": 0.2,
+    "coc": 1.0, "rain": 0, "beam": 6, "headl": 10, "wet": 0.5, "fog": 0.002, "fogc": [0.034, 0.030, 0.042], "sky": [0.012, 0.016, 0.030],
+    "grad": [[0, 0.170, 0.088, 0.050], [3, 0.118, 0.080, 0.066], [8, 0.058, 0.058, 0.076], [18, 0.026, 0.034, 0.060], [40, 0.011, 0.016, 0.036]],
+    "far": [
+      ["stars", {"n": 500, "I": 0.8}],
+      ["satellite", {}],
+      ["hills", {"h": 1.6, "var": 0.5, "col": [0.008, 0.008, 0.012], "rough": 3}],
+      ["lights", {"n": 40, "I": 0.7}]
+    ],
+    "world": [
+      ["road", {"half": 4.2, "verge": 80, "furrow": 1}],
+      ["wires", {"x": 9, "h": 8, "step": 42}],
+      ["belt", {"side": -1, "x0": 26, "x1": 50, "n": 16, "kind": ["bare", "poplar"], "h0": 8, "h1": 14}],
+      ["grass", {"side": 0, "x": 5.2, "n": 140, "h": 0.6}],
+      ["posts", {"side": 1}]
+    ]
+  },
+  "sound": {"road": "dry", "wind": 0.25, "music": {"mood": "synth", "beats": 16, "chords": "Gadd9 Em9 Cmaj9 D6", "scale": "G major", "seed": 41, "lo": 67, "hi": 83, "db": 1.0}}
+}

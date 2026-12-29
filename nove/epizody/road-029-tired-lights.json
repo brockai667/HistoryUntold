@@ -1,0 +1,12 @@
+{
+  "title": "After Midnight Even the Traffic Lights Get Tired",
+  "caption": "They only blink now, and nobody minds.\nComputer-made scene, not real footage.\n#foggy #citynight #emptystreets #nightdrive",
+  "event": "all the traffic lights of an empty street blink amber in the fog",
+  "film": {
+    "seed": 171, "speed": 12, "start": 0.2,
+    "coc": 3.2, "rain": 0, "drops": 90, "focus": 0.5, "beam": 5, "headl": 8, "wet": 1.0, "fog": 0.021, "fogc": [0.064, 0.049, 0.034], "sky": [0.024, 0.020, 0.018], "air": 0.030,
+    "lamp": [1.0, 0.62, 0.26],
+    "world": [["city", {"lights": "amber", "trees": 0.5, "park": 0.2, "lit": [0.02, 0.10], "shops": 0.12, "signs": 0.1, "floors": [3, 5]}]]
+  },
+  "sound": {"road": "wet", "music": {"mood": "piano", "beats": 12, "chords": "Cm9 Abmaj7 Fm9 Gm7", "scale": "C minor", "seed": 29, "lo": 63, "hi": 79, "db": 0.0}}
+}

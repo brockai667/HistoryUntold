@@ -1,0 +1,19 @@
+{
+  "title": "Why Is That Field Pink?",
+  "caption": "Greenhouses. Inside it is summer all night long.\nComputer-made scene, not real footage.\n#greenhouse #winter #pinklight #nightdrive",
+  "event": "a row of glowing pink greenhouses passes by in the snow",
+  "film": {
+    "seed": 124, "speed": 13, "bend": [[5, 1, 0.6]], "start": 0,
+    "coc": 1.4, "rain": 0, "snow": 0.45, "beam": 9, "headl": 10, "wet": 0.8, "fog": 0.008, "fogc": [0.036, 0.018, 0.034], "sky": [0.013, 0.010, 0.018], "air": 0.006,
+    "far": [["stars", {"n": 200}], ["hills", {"h": 1.8, "col": [0.006, 0.005, 0.008]}]],
+    "world": [
+      ["road", {"half": 4.0, "verge": 60}],
+      ["greenhouses", {"side": 1, "x": 11, "z0": 0.25, "z1": 0.75, "I": 0.7}],
+      ["bank", {"side": 0, "x": 4.5, "h": 0.6}],
+      ["belt", {"side": -1, "x0": 9, "x1": 24, "n": 30, "kind": ["bare", "fir"], "h0": 7, "h1": 12}],
+      ["belt", {"side": 1, "x0": 40, "x1": 56, "n": 26, "kind": ["bare", "fir"], "h0": 8, "h1": 12}],
+      ["posts", {"side": -1}]
+    ]
+  },
+  "sound": {"road": "snow", "wind": 0.4, "music": {"mood": "box", "beats": 12, "chords": "F#add9 D#m7 Bmaj7 C#9sus", "scale": "F# major", "seed": 25, "lo": 70, "hi": 86, "db": 0.0}}
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Letting the Big Truck Go First",
+  "caption": "One wave of water, one wipe, and the road is ours again.\nComputer-made scene, not real footage.\n#truck #motorway #rain #nightdrive",
+  "event": "a truck overtakes and throws a sheet of water over the windscreen",
+  "cover": 5.7,
+  "film": {
+    "seed": 145, "speed": 22, "bend": [[8, 1, 0.6]], "start": 1.2,
+    "coc": 4.0, "focus": 0.62, "rain": 1.1, "wiper": [5.0, 12.2], "splash": [[4.1, 0.9]], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "beam": 7, "headl": 12, "wet": 1.0, "fog": 0.007, "fogc": [0.022, 0.022, 0.028], "sky": [0.010, 0.010, 0.014], "lamp": [0.8, 0.92, 1.0],
+    "world": [
+      ["road", {"half": 7.5, "verge": 60, "edge": 7.0}],
+      ["rail", {"side": 0, "x": 8.4}],
+      ["gantry", {"at": 0.7, "hw": 8.4}],
+      ["lamps", {"side": 1, "x": 9.0, "step": 44, "h": 10, "I": 0.8}],
+      ["belt", {"side": 0, "x0": 18, "x1": 36, "n": 40, "kind": ["bare", "oak"], "h0": 7, "h1": 12}]
+    ],
+    "moves": [{"kind": "truck", "t0": 2.0, "t1": 13.0, "path": [[2.0, -1.8, -6], [5.0, -1.8, 8], [9.0, -0.8, 30], [13.0, 1.9, 90]], "face": 1}],
+    "cars": [[-12.0, 0.2, -1, "car", 0.9, 0], [-12.0, 0.5, -1, "car", 0.9, 1]]
+  },
+  "sound": {"music": {"mood": "cello", "beats": 12, "chords": "Dm9 Bbmaj7 Fadd9 C6", "scale": "D minor", "seed": 22, "lo": 60, "hi": 76, "db": -1.5}}
+}

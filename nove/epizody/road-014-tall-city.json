@@ -1,0 +1,21 @@
+{
+  "title": "Midnight Between the Towers",
+  "caption": "Somebody up there is still awake too.\nComputer-made scene, not real footage.\n#citynight #rain #skyline #nightdrive",
+  "event": "a car ahead changes lanes under the road signs",
+  "film": {
+    "seed": 114, "speed": 18, "bend": [[7.4, 1, 0.6], [2.5, 2, 0.3]], "pace": [[0.4, 0.7], [5, 1.1], [8.6, 1.1], [12.6, 0.7]],
+    "start": 13.0,
+    "coc": 4.6, "focus": 0.55, "rain": 1.1, "wiper": [2.4, 9.6], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "beam": 5, "headl": 10, "wet": 1.0, "fog": 0.0045, "fogc": [0.034, 0.026, 0.032], "sky": [0.018, 0.013, 0.018], "lamp": [1.0, 0.5, 0.16],
+    "world": [
+      ["road", {"half": 7.6, "verge": 7.6, "edge": 7.0}],
+      ["barrier", {"x": 7.7, "screen": 1.6}],
+      ["towers", {"n": 26}],
+      ["gantry", {"at": 0.5, "hw": 8.2}],
+      ["lamps", {"side": 0, "step": 34, "x": 8.2, "h": 9.5}]
+    ],
+    "cars": [[-5.4, 0.2, -1, "car", 0.9, 0], [-5.4, 0.5, -1, "car", 0.9, 1], [-2.0, 0.7, -1, "car", 0.8, 0]],
+    "ahead": [[5.4, 34, "car"], [1.9, 60, "car"]]
+  },
+  "sound": {"music": {"mood": "lofi", "beats": 20, "chords": "F#m9 Dmaj7 Bm9 E9sus Amaj7", "scale": "F# minor", "seed": 14, "lo": 66, "hi": 81, "db": -2.0}}
+}

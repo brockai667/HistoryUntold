@@ -1,0 +1,17 @@
+{
+  "title": "Through the Old Town Gate",
+  "caption": "Rain, lit windows, and one dry second under the old gate.\nComputer-made scene, not real footage.\n#rain #oldtown #nightdrive #cozy",
+  "event": "the car drives through a town gate and the rain stops for a moment",
+  "film": {
+    "seed": 111, "speed": 10, "bend": [[4, 1, 0.6], [1.5, 2, 0.3]], "start": 3.4, "cover": [8.0, 8.6],
+    "coc": 6.0, "focus": 0.62, "rain": 0.95, "wiper": [2.2, 11.2], "film": 0.5, "film_blur": 6, "film_decay": 3,
+    "beam": 6, "headl": 10, "wet": 1.0, "fog": 0.006, "fogc": [0.030, 0.022, 0.018], "sky": [0.010, 0.010, 0.015], "lamp": [1.0, 0.45, 0.12], "air": 0.006,
+    "world": [
+      ["road", {"half": 3.6, "verge": 3.6, "mark": 0, "kerb": 0.12}],
+      ["village", {"x": 5.0, "half": 3.6, "lit": 0.3, "skip": [[0.535, 0.66]], "shop": 0.2}],
+      ["gate", {"hw": 3.7}],
+      ["lamps", {"side": 0, "step": 26, "x": 4.9, "h": 4.8, "arm": 0.7, "I": 0.45}]
+    ]
+  },
+  "sound": {"music": {"mood": "guitar", "beats": 16, "chords": "Em9 Cmaj7 G6 Dadd9", "scale": "E minor", "seed": 6, "lo": 64, "hi": 79, "db": -2.5}, "dip": [8.0, 9.1, 4.0]}
+}

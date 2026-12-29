@@ -1,0 +1,24 @@
+{
+  "title": "First Drive of the New Year",
+  "caption": "Just after midnight, an empty road, and fireworks too far away to hear.\nComputer-made scene, not real footage.\n#newyear #nightdrive #calm",
+  "event": "silent fireworks over a far town, all through the clip",
+  "film": {
+    "seed": 131, "speed": 13, "bend": [[4, 1, 0.6]], "start": 1.5,
+    "coc": 1.2, "rain": 0, "drops": 0, "snow": 0.35, "beam": 9, "headl": 10, "wet": 0.8,
+    "fog": 0.005, "fogc": [0.022, 0.020, 0.026],
+    "grad": [[-4, 0.02, 0.018, 0.022], [0, 0.060, 0.038, 0.030], [5, 0.030, 0.024, 0.032], [14, 0.012, 0.013, 0.022], [40, 0.006, 0.007, 0.014]],
+    "far": [
+      ["stars", {"n": 300}],
+      ["hills", {"h": 1.5, "col": [0.006, 0.006, 0.008]}],
+      ["fireworks", {"ev": [[0.2, -9, 9.5, 3.4, 0, 90], [1.4, 3, 12.5, 4.2, 2, 120], [2.6, -13, 9, 3.0, 1, 80], [3.9, 8, 11, 3.6, 4, 100], [5.2, -4, 13, 4.4, 3, 120], [6.7, 12, 9, 2.8, 5, 80], [8.0, -8, 12, 4.0, 0, 110], [9.2, 3, 10, 3.0, 6, 90], [10.4, -14, 11, 3.2, 2, 90], [11.5, 6, 13, 4.2, 4, 120], [12.6, -3, 9.5, 3.2, 1, 90]]}],
+      ["lights", {"az0": -30, "az1": 30, "n": 130, "I": 1.6, "el1": 1.4, "clump": 3}]
+    ],
+    "world": [
+      ["road", {"half": 4.2, "verge": 60}],
+      ["bank", {"side": 0, "x": 4.8, "h": 0.5}],
+      ["belt", {"side": 0, "x0": 14, "x1": 40, "n": 30, "kind": ["bare", "oak"], "h0": 6, "h1": 11}],
+      ["posts", {"side": 0}]
+    ]
+  },
+  "sound": {"road": "snow", "wind": 0.5, "fan": 0.4, "music": {"mood": "waltz", "beats": 18, "chords": "Fadd9 C/E Dm7 Bbmaj7 F/A C9sus", "scale": "F major", "seed": 4, "lo": 65, "hi": 81, "db": 1.5}}
+}

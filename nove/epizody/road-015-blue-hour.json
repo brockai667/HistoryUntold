@@ -1,0 +1,23 @@
+{
+  "title": "Ten Minutes Before the Sun",
+  "caption": "The geese are already on their way.\nComputer-made scene, not real footage.\n#bluehour #dawn #birds #morningdrive",
+  "event": "wild geese cross the morning sky",
+  "film": {
+    "seed": 136, "speed": 13, "bend": [[6, 1, 0.6]], "start": 6.0, "coc": 1.2, "rain": 0, "beam": 5, "headl": 10, "wet": 0.8, "fog": 0.006, "fogc": [0.075, 0.07, 0.09], "grad": [[-4, 0.06, 0.06, 0.09], [0, 0.46, 0.26, 0.17], [2.5, 0.34, 0.24, 0.2], [7, 0.15, 0.16, 0.21], [16, 0.055, 0.085, 0.155], [40, 0.018, 0.034, 0.085]],
+    "amb": [0.03, 0.038, 0.062],
+    "far": [
+      ["stars", {"n": 30}],
+      ["hills", {"h": 3.4, "var": 0.3, "col": [0.04, 0.04, 0.06], "seed": 3, "mist": [0.1, 0.075, 0.075]}],
+      ["birds", {"t0": 5.5, "t1": 14.5, "n": 17, "size": 1.25, "gap": 1.15, "el0": 16, "el1": 21, "col": [0.006, 0.007, 0.011]}],
+      ["hills", {"h": 1.7, "var": 0.3, "col": [0.016, 0.018, 0.028], "seed": 4, "mist": [0.05, 0.042, 0.048]}],
+      ["lights", {"az0": -20, "az1": 30, "n": 40, "I": 1.3, "slope": true}]
+    ],
+    "world": [
+      ["road", {"half": 4.2, "verge": 60, "land": [0.034, 0.036, 0.026]}],
+      ["belt", {"side": 0, "x0": 7.5, "x1": 9, "n": 16, "kind": ["poplar"], "h0": 10, "h1": 14}],
+      ["posts", {"side": 0}],
+      ["grass", {"x": 5}]
+    ]
+  },
+  "sound": {"road": "dry", "wind": 0.25, "music": {"mood": "strings", "beats": 12, "chords": "Gadd9 Em9 Cmaj7 D6", "scale": "G major", "seed": 15, "lo": 67, "hi": 83, "db": 1.5}}
+}

@@ -1,0 +1,28 @@
+{
+  "title": "The Lighthouse Says Good Night",
+  "caption": "Every few seconds the light comes round and finds the car.\nComputer-made scene, not real footage.\n#lighthouse #coast #nightdrive #calm",
+  "event": "the beam of the lighthouse sweeps over the car twice",
+  "cover": 7.1,
+  "film": {
+    "seed": 101, "speed": 15, "bend": [[7, 1, 0.6], [2, 2, 0.3]], "start": 5.6,
+    "coc": 1.1, "rain": 0, "beam": 9, "headl": 14, "wet": 0.8,
+    "fog": 0.0035, "fogc": [0.014, 0.017, 0.024], "sky": [0.010, 0.013, 0.021],
+    "sea": 14, "waves": 1.0, "moon": [-24, 24, 0.020, 0.022, 0.028],
+    "far": [
+      ["stars", {"n": 1300}],
+      ["moon", {"az": -24, "el": 24, "I": 4}],
+      ["clouds", {"cover": 0.42, "col": [0.014, 0.016, 0.022], "edge": 0.10}],
+      ["hills", {"h": 2.6, "var": 0.35, "cut": [-30, 26, 0.97], "col": [0.004, 0.005, 0.007]}],
+      ["lights", {"az0": 6, "az1": 40, "n": 60, "I": 1.6, "slope": true}],
+      ["lighthouse", {"az": -9, "el": 2.3, "per": 2, "I": 1.6, "bw": 2.1}]
+    ],
+    "world": [
+      ["road", {"half": 4.4, "verge": 40, "wide_l": 8.5}],
+      ["rail", {"side": -1, "x": 5.6}],
+      ["cliff", {"side": 1, "x": 7.5, "h": 13}],
+      ["posts", {"side": 1, "x": 5.3}],
+      ["eyes", {}]
+    ]
+  },
+  "sound": {"road": "dry", "wind": 0.7, "sea": 1.0, "music": {"mood": "harp", "beats": 12, "chords": "Am9 Fmaj7 C69 Em7", "scale": "A minor", "seed": 5, "lo": 64, "hi": 79, "db": -0.5}}
+}
