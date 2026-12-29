@@ -3,8 +3,8 @@
   "caption": "The village gets smaller, and so does the day.\nComputer-made scene, not real footage.\n#rearwindow #village #rainynight #calm",
   "event": "a village slips away through the rear window",
   "film": {
-    "seed": 143, "speed": 13, "rear": true, "bend": [[5, 1, 0.6], [2, 2, 0.3]], "start": 0.5,
-    "coc": 1.6, "focus": 0.4, "rain": 0.6, "wiper": [5.0, 12.0], "film": 0.5, "wet": 1.0, "dashboard": false, "fog": 0.007, "fogc": [0.026, 0.022, 0.026], "sky": [0.011, 0.011, 0.017], "lamp": [1.0, 0.68, 0.36],
+    "seed": 143, "speed": 9, "rear": true, "bend": [[5, 1, 0.6], [2, 2, 0.3]], "start": 4.6,
+    "coc": 1.6, "focus": 0.4, "rain": 0.6, "wiper": [2.2, 9.2], "film": 0.5, "wet": 1.0, "dashboard": false, "fog": 0.007, "fogc": [0.026, 0.022, 0.026], "sky": [0.011, 0.011, 0.017], "lamp": [1.0, 0.68, 0.36],
     "world": [
       ["road", {"half": 4.0, "verge": 4.0, "mark": 0, "kerb": 0.12}],
       ["village", {"x": 6.0, "half": 4.0, "lit": 0.24}],
