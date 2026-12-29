@@ -9,5 +9,5 @@
     "world": [["city", {"lights": "green", "trees": 0.5, "park": 0.45, "lit": [0.12, 0.30], "shops": 0.3, "signs": 0.3, "floors": [2, 4]}]],
     "cars": [[-2.2, 0.50, -1, "car", 1.0, 1], [0.2, 0.92, 1, "car", 0.8, 0]]
   },
-  "sound": {"top": 0.5, "music": {"mood": "rhodes", "beats": 12, "chords": "Abmaj9 Fm9 Bbm9 Eb9sus", "scale": "Ab major", "seed": 42, "lo": 63, "hi": 79, "db": -2.0}}
+  "sound": {"music": {"mood": "rhodes", "beats": 12, "chords": "Abmaj9 Fm9 Bbm9 Eb9sus", "scale": "Ab major", "seed": 42, "lo": 63, "hi": 79, "db": -2.0}}
 }
