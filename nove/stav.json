@@ -1,7 +1,10 @@
 {
  "fronta": [
-  "road-002-long-way-home",
-  "road-003-wait-for-the-rain"
+  "road-003-wait-for-the-rain",
+  "road-004-far-fireworks",
+  "road-005-lighthouse",
+  "road-006-old-town-gate",
+  "road-007-wind-farm"
  ],
  "vydane": [
   {
@@ -12,12 +15,25 @@
    "popis": "City rain, and one quiet moment under a bridge.\nComputer-made scene, not real footage.\n#rain #nightdrive #calm",
    "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-051/051-road-001-almost-home.mp4",
    "sluzby": {
-    "instagram": "6b32d0b59efd29bb473cc31d"
+    "instagram": "6b32d0b59efd29bb473cc31d",
+    "youtube": "6b3373207cf40506c88bb1c3"
    },
    "pokusy": {},
-   "chyby": {
-    "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
-   }
+   "chyby": {}
+  },
+  {
+   "slug": "road-002-long-way-home",
+   "den": "2026-12-30",
+   "due": "2026-12-30T09:07:00+01:00",
+   "titulok": "The Long Way Home in the Snow",
+   "popis": "Snow on the motorway and one car passing by.\nComputer-made scene, not real footage.\n#snow #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-052/052-road-002-long-way-home.mp4",
+   "sluzby": {
+    "youtube": "6b3373335a6ad1030a34f0bf",
+    "instagram": "6b3373342e0f5d2fa069bae6"
+   },
+   "chyby": {},
+   "pokusy": {}
   }
  ]
 }

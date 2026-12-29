@@ -1,5 +1,5 @@
 {
- "next_ep": 52,
+ "next_ep": 53,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -819,7 +819,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-29T17:24:00+00:00"
+  },
+  "52": {
+   "id": "road-002-long-way-home",
+   "title": "The Long Way Home in the Snow",
+   "posted_at": "2026-12-29T09:45:38+01:00",
+   "release": "ep-052",
+   "author": "nove-video",
+   "text": "Snow on the motorway and one car passing by.\nComputer-made scene, not real footage.\n#snow #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-052/052-road-002-long-way-home.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-30T08:07:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-29T17:24:00+00:00"
+ "buffer_last_due": "2026-12-30T08:07:00+00:00"
 }
