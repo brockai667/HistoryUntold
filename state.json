@@ -1,5 +1,5 @@
 {
- "next_ep": 53,
+ "next_ep": 54,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -834,7 +834,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-30T08:07:00+00:00"
+  },
+  "53": {
+   "id": "road-003-wait-for-the-rain",
+   "title": "Out of the Tunnel, Into the Rain",
+   "posted_at": "2026-12-30T09:26:18+01:00",
+   "release": "ep-053",
+   "author": "nove-video",
+   "text": "A quiet tunnel, then rain on the windscreen again.\nComputer-made scene, not real footage.\n#rain #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-053/053-road-003-wait-for-the-rain.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2026-12-31T08:14:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-30T08:07:00+00:00"
+ "buffer_last_due": "2026-12-31T08:14:00+00:00"
 }
