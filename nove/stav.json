@@ -1,9 +1,9 @@
 {
  "fronta": [
-  "road-004-far-fireworks",
   "road-005-lighthouse",
   "road-006-old-town-gate",
-  "road-007-wind-farm"
+  "road-007-wind-farm",
+  "road-008-snowplough"
  ],
  "vydane": [
   {
@@ -46,6 +46,20 @@
    "sluzby": {
     "youtube": "yt:04Cvi8IMiF8",
     "instagram": "6b34c02f131484acae673f3a"
+   },
+   "chyby": {},
+   "pokusy": {}
+  },
+  {
+   "slug": "road-004-far-fireworks",
+   "den": "2027-01-01",
+   "due": "2027-01-01T09:21:00+01:00",
+   "titulok": "First Drive of the New Year",
+   "popis": "Just after midnight, an empty road, and fireworks too far away to hear.\nComputer-made scene, not real footage.\n#newyear #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-054/054-road-004-far-fireworks.mp4",
+   "sluzby": {
+    "youtube": "yt:29FOl_-EA-4",
+    "instagram": "6b361253bb0f54f22dc13eb1"
    },
    "chyby": {},
    "pokusy": {}

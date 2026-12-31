@@ -1,5 +1,5 @@
 {
- "next_ep": 54,
+ "next_ep": 55,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -849,7 +849,22 @@
    ],
    "buffer_tries": 1,
    "due": "2026-12-31T08:14:00+00:00"
+  },
+  "54": {
+   "id": "road-004-far-fireworks",
+   "title": "First Drive of the New Year",
+   "posted_at": "2026-12-31T09:29:03+01:00",
+   "release": "ep-054",
+   "author": "nove-video",
+   "text": "Just after midnight, an empty road, and fireworks too far away to hear.\nComputer-made scene, not real footage.\n#newyear #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-054/054-road-004-far-fireworks.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2027-01-01T08:21:00+00:00"
   }
  },
- "buffer_last_due": "2026-12-31T08:14:00+00:00"
+ "buffer_last_due": "2027-01-01T08:21:00+00:00"
 }
