@@ -1,9 +1,9 @@
 {
  "fronta": [
-  "road-005-lighthouse",
   "road-006-old-town-gate",
   "road-007-wind-farm",
-  "road-008-snowplough"
+  "road-008-snowplough",
+  "road-009-harbour-bridge"
  ],
  "vydane": [
   {
@@ -60,6 +60,20 @@
    "sluzby": {
     "youtube": "yt:29FOl_-EA-4",
     "instagram": "6b361253bb0f54f22dc13eb1"
+   },
+   "chyby": {},
+   "pokusy": {}
+  },
+  {
+   "slug": "road-005-lighthouse",
+   "den": "2027-01-02",
+   "due": "2027-01-02T09:37:00+01:00",
+   "titulok": "The Lighthouse Says Good Night",
+   "popis": "Every few seconds the light comes round and finds the car.\nComputer-made scene, not real footage.\n#lighthouse #coast #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-055/055-road-005-lighthouse.mp4",
+   "sluzby": {
+    "youtube": "yt:5UwhWXgdv00",
+    "instagram": "6b3768df85d68a419c19e3e9"
    },
    "chyby": {},
    "pokusy": {}

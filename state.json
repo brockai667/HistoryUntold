@@ -1,5 +1,5 @@
 {
- "next_ep": 55,
+ "next_ep": 56,
  "used": [
   "economist-decoy",
   "apple-watch-edition",
@@ -864,7 +864,22 @@
    ],
    "buffer_tries": 1,
    "due": "2027-01-01T08:21:00+00:00"
+  },
+  "55": {
+   "id": "road-005-lighthouse",
+   "title": "The Lighthouse Says Good Night",
+   "posted_at": "2027-01-01T09:50:36+01:00",
+   "release": "ep-055",
+   "author": "nove-video",
+   "text": "Every few seconds the light comes round and finds the car.\nComputer-made scene, not real footage.\n#lighthouse #coast #nightdrive #calm",
+   "video": "https://github.com/brockai667/HistoryUntold/releases/download/ep-055/055-road-005-lighthouse.mp4",
+   "buffer": [
+    "instagram",
+    "youtube"
+   ],
+   "buffer_tries": 1,
+   "due": "2027-01-02T08:37:00+00:00"
   }
  },
- "buffer_last_due": "2027-01-01T08:21:00+00:00"
+ "buffer_last_due": "2027-01-02T08:37:00+00:00"
 }
